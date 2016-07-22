@@ -1,0 +1,88 @@
+gdrive 2.8 is included but you can
+optionally install gdrive binary from github source see release notes here.
+https://github.com/odeke-em/drive/releases/tag/v0.2.8-arm-binary or alternatively
+compile from source.  I believe it is easier just to use my binary and you can
+shasum my gdrive file if you wish.
+
+Setup gdrive security for secure access to your google drive.
+Note: This assumes you have a google drive with a google account eg gmail
+and you are using a SSH terminal session logged into your Raspberry Pi computer.
+for additional details see https://github.com/odeke-em/drive
+From a windows PC that has the Chrome browser installed and logged into your google account eg gmail.
+
+    cd ~
+    cd pi-timolo
+    gdrive init
+    
+- command above will display a long url in the RPI SSH session.
+- in SSH window use mouse left button to highlight the url (do NOT press enter)
+- On the PC Chrome Browser window open a new tab and right click in the top url box
+- Make sure you are logged into your google account eg gmail
+- Right mouse click in the new tab url box and select paste and go
+- This will display a google message to confirm access
+- After you Accept a security code box will be displayed
+- Use left mouse to highlight security code then right click and copy
+- Return to RPI SSH session and right click gdrive init prompt to paste security code
+- Press enter to accept code. If OK no errors will be displayed. 
+A hidden .gd subfolder will be created in the pi-timolo folder.
+.gd contains gdrive security files. For syncing purposes the pi-timolo folder
+will be considered as root.
+
+To see the hidden files and folders
+
+    cd ~
+    cd pi-timolo
+    ls -al
+
+To list gdrive help type gdrive command with no parameters
+
+    gdrive 
+
+To confirm access to your google drive perform the following. 
+This should display the contents of your google drive root folder.
+either command will work
+
+    gdrive list
+    gdrive ls
+
+If you have multiple cameras syncing to google drive
+it is advised to change the motion folder name to something unique.  You will
+also need to change the config.py motionDir= setting and sync.sh accordingly.
+     
+Verify the config.py has the motion setting
+
+    createLockFile = True
+
+The pi-timolo.sync file will then be created when motion images are created.
+Check if a pi-timolo.sync file exists in the pi-timolo folder otherwise run
+
+    ./pi-timolo.py
+     
+and activate motion to create images and a new pi-timolo.sync file.
+
+Run sync.sh script to test google drive syncing with specified local folder
+default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
+
+    sudo ./sync.sh
+ 
+The sync.sh script will perform the following
+
+- Checks if gdrive sync is already running.
+- Runs gdrive only if it is not already running and Kills gdrive processes
+if it has been running too long. default is > 600 seconds or 10 minutes.
+change the sync.sh script if you need a different time to kill time period.
+- Looks for pi-timolo.sync file created by pi-timolo.py indicating there are new files to sync
+otherwise it exits without attempting to resolve google drive files with specified local folder.
+- If a pi-timolo.sync file exists it runs a gdrive push to sync local folder
+with the specified google drive subfolder
+- Reports if sync was successful or errors were encountered 
+
+Suggest you run this script from a crontab every 5 minutes or so.  
+
+Add appropriate line to crontab using command
+
+    sudo crontab -e
+
+Add example crontab entry per below then save and exit nano using ctrl-x y
+
+    */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
