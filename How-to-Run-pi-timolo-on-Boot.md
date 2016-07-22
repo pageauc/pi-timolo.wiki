@@ -1,3 +1,7 @@
+pi-timolo.sh is setup to run pi-timolo.py as a background task.  If the script is run a second time it will display the pid of the background task.  pi-timolo.sh can be edited using nano to send verbose logging to a log file when running as a background task.  See code comments for changing the behaviour.  Default is no redirection of verbose logging.
+
+IMPORTANT: Change config.py verbose=False otherwise messages will be sent to the foreground console session
+
 To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
 
     sudo nano /etc/rc.local
