@@ -1,5 +1,5 @@
 # pi-timolo
-##### Raspberry (Pi) - (Ti)me Lapse, (Mo)tion Detect, (Lo)w Light
+### Raspberry (Pi) - (Ti)me Lapse, (Mo)tion Detect, (Lo)w Light
 
 **pi-timolo Version 2.93 release notes**
 - Removed tar file and replaced with install.sh installation script
