@@ -45,7 +45,8 @@ To restore most recent config.py from backup
     cd ~/pi-timolo  
     cp config.py.prev config.py
 
-This will restore the most recent config.py customizations.  Note if global variables have been added then you may get an error message.  You will then need to customize the github config.py version
+This will restore the most recent config.py customizations.  
+Note if global variables have been added then you may get an error message.  You will then need to customize the github config.py version
 
 
 
