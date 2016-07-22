@@ -4,8 +4,7 @@
 **pi-timolo Version 2.93 release notes**
 - Removed tar file and replaced with install.sh installation script
 
-Introduction <https://github.com/pageauc/pi-timolo/wiki/pi-timolo-Introduction>
-
+[Introduction](https://github.com/pageauc/pi-timolo/wiki/pi-timolo-Introduction)
 ### Prerequisites
 
 You must have a raspberry pi model A, A+, B, B+, B-2 or 3 with the latest raspbian build
