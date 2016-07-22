@@ -37,7 +37,7 @@ Note:
 The existing config.py will be saved to config.py.orig and will be updated with the latest github config.py. Any customization will be overwriten.  Previous customized config.py backups will be saved initially as a .orig and subsequently as a .prev file extenstions.
 * If the config.py.orig already exists then a config.py.prev will save a copy of the current config.py.  If no new global variables are in the new update then you can restore the orig or prev file to overwrite the config.py per
     
-    cd ~/pi-timolo
+    cd ~/pi-timolo  
     cp config.py.prev config.py
 
 This will restore the most recent config.py
