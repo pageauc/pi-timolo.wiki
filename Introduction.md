@@ -19,21 +19,6 @@ Here are some motion and time lapse sample YouTube videos
 
 https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 
-#### Alternative Security Camera solutions
-If you are looking for a good web based RPI camera interactive interface, I would
-highly recommend application links below.  They are relatively easy to install
-and work well. But I still prefer pi-timolo for remote headless camera situations since I can
-upload to my google drive and run timelapse and motion simultaneously. 
-
-The web interface below can sometimes be a little finicky and do not allow
-concurrent motion and time lapse as far as I can tell.
-
-http://elinux.org/RPi-Cam-Web-Interface
-
-motionPie is run from an SD image wiki https://github.com/ccrisan/motionPie/wiki 
-https://github.com/ccrisan/motionpie
-
-
 ### pi-timolo Program Features
 
 - Time lapse and motion detection can be run together or separately
@@ -54,7 +39,6 @@ https://github.com/ccrisan/motionpie
 - Includes gdrive binary to sync files with your google drive using sync.sh script
   
 ### Background History
-
 I have been working on a headless internet capable security camera using two types of
 security camera cases. One is a small fake plastic security cam case
 from Amazon.  Model A or B fits inside with wifi only.
@@ -82,3 +66,18 @@ The pi-timolo.tar file is a complete setup including instructions.
 To automate the camera operation, I have setup pi-timolo.py to run from
 a /etc/init.d/pi-timolo.sh bash script by copying /etc/init.d/skeleton file
 to pi-timolo.sh script (sample included).
+
+### Alternative Security Camera solutions
+If you are looking for a good web based RPI camera interactive interface, I would
+highly recommend application links below.  They are relatively easy to install
+and work well. But I still prefer pi-timolo for remote headless camera situations since I can
+upload to my google drive and run timelapse and motion simultaneously. 
+
+The web interface below can sometimes be a little finicky and do not allow
+concurrent motion and time lapse as far as I can tell.
+
+http://elinux.org/RPi-Cam-Web-Interface
+
+motionPie is run from an SD image wiki https://github.com/ccrisan/motionPie/wiki 
+https://github.com/ccrisan/motionpie
+
