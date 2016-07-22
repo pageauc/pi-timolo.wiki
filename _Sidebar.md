@@ -1,6 +1,5 @@
-# pi-timolo Wiki 
 ##### Raspberry (Pi) - (Ti)me Lapse, (Mo)tion Detect, (Lo)w Light
-* [Home](https://github.com/pageauc/pi-timolo/wiki/Home)
+* [Home](https://github.com/pageauc/pi-timolo/wiki/pi-timolo-Wiki)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)  
