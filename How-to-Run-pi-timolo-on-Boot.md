@@ -1,5 +1,3 @@
-## Run pi-timolo.py on boot
-
 To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
 
     sudo nano /etc/rc.local
