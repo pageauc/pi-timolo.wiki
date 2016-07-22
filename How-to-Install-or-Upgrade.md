@@ -1,0 +1,44 @@
+### How to Install or Upgrade pi-timolo
+
+From a (putty) SSH login or rpi desktop terminal execute the following
+
+    cd ~
+    wget https://raw.github.com/pageauc/pi-timolo/master/source/install.sh
+    chmod +x install.sh
+    ./install.sh
+
+install.sh will perform 
+* wget pi-timolo files from github
+* Update permissions
+* Perform a RPI apt-get update, upgrade
+* install required dependencies
+* Install gdrive into /usr/local/bin
+
+You may delete the /home/pi/install.sh once install is complete.
+
+To Run pi-timolo perform the following commands.  This will create required 
+image storage folder(s).    
+
+    cd ~/pi-timolo
+    ./pi-timolo.py
+
+Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py
+Edit config.py file using nano editor to change any desired settings per comments. ctrl-x y to Save
+
+    nano config.py
+
+Test edit changes.
+
+    ./pi-timolo.py
+
+### Upgrade
+You can either rerun the setup above or run the install.sh from the pi-timolo folder
+Note:  
+The existing config.py will be saved to config.py.orig and will be updated with the latest github config.py. Any customization will be overwriten.  Previous customized config.py backups will be saved initially as a .orig and subsequently as a .prev file extenstions.
+* If the config.py.orig already exists then a config.py.prev will save a copy of the current config.py.  If no new global variables are in the new update then you can restore the orig or prev file to overwrite the config.py per
+    
+    cd ~/pi-timolo
+    cp config.py.prev config.py
+
+
+
