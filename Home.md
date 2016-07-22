@@ -5,7 +5,8 @@
 ### [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
 ### [Change Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Change-Configuration-Settings)
 
-### How to Install or Upgrade pi-timolo 
+
+## How to Install or Upgrade pi-timolo 
 From a (putty) SSH login or rpi desktop terminal execute the following
 
     cd ~
