@@ -2,8 +2,8 @@
 
 ### Program Description
 
-This is a python picamara module application for a Raspberry PI with a RPI camera
-module. It is designed for Long Duration Time Lapse and/or Motion Detection projects.
+This is a python2 picamara module application for a Raspberry PI computer with a RPI camera
+module attached. It is designed for Long Duration Time Lapse and/or Motion Detection projects.
 I use mine for headless security cameras using the makedailymovie.sh to a remote NAS.
 and also syncing to my google drive using gdrive.
 File names can be by Number Sequence or by Date/Time Naming.  Time Lapse and Motion
