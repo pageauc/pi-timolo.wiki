@@ -75,10 +75,7 @@ upload to my google drive and run timelapse and motion simultaneously.
 
 ##### RPI-Cam-Web-Interface
 The web interface below can sometimes be a little finicky and do not allow
-concurrent motion and time lapse as far as I can tell. for more details see  
-[RPI-Cam-Web-Interface](http://elinux.org/RPi-Cam-Web-Interface)
+concurrent motion and time lapse as far as I can tell. for more details see [RPI-Cam-Web-Interface](http://elinux.org/RPi-Cam-Web-Interface)
 ##### MotionPie
-MotionPie is run from a customized SD card image. For more details see 
-* [MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki) 
-* [MotionPie Info](https://github.com/ccrisan/motionpie)  
+MotionPie is run from a customized SD card image. For more details see [MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki and [MotionPie Info](https://github.com/ccrisan/motionpie)  
 
