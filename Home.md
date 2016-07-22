@@ -4,7 +4,7 @@
 **pi-timolo Version 2.93 release notes**
 - Removed tar file and replaced with install.sh installation script
 
-[Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)
+[Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)  
 [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)
 
 ### How to Install or Upgrade pi-timolo
