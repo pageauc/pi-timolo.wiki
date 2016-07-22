@@ -17,8 +17,7 @@ From a (putty) SSH login or rpi desktop terminal execute the following
     chmod +x install.sh
     ./install.sh
 
-NOTE : You may delete the /home/pi/install.sh once install is complete.
-
+NOTE : You may delete the /home/pi/install.sh once install is complete.  
 To Run pi-timolo perform the following commands.  This will create required 
 image storage folder(s).    
 
