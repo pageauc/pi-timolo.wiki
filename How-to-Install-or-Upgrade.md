@@ -7,9 +7,9 @@ From a (putty) SSH login or rpi desktop terminal execute the following
     chmod +x install.sh
     ./install.sh
 
-install.sh will perform 
+install.sh will perform the following
 * wget pi-timolo files from github
-* Update permissions
+* Update executable permissions
 * Perform a RPI apt-get update, upgrade
 * install required dependencies
 * Install gdrive into /usr/local/bin
