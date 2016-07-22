@@ -1,13 +1,13 @@
 ## pi-timolo Wiki Home  
 #### Raspberry (Pi) - (Ti)melapse, (Mo)tion, (Lo)wlight
-#### [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)  
-#### [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
-#### [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
-#### [Change Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Change-Configuration-Settings)
-#### [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync)
-#### [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
-#### [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)     
-
+* [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)    
+* [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
+* [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
+* [Change Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Change-Configuration-Settings)
+* [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync)
+* [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
+* [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)     
+* [GitHub Repo](https://github.com/pageauc/pi-timolo)  
 ## Quick Install Instructions 
 From a (putty) SSH login or rpi desktop terminal execute the following
 
