@@ -1,0 +1,86 @@
+# Introduction
+
+### Program Description
+
+This is a python picamara module application for a Raspberry PI with a RPI camera
+module. It is designed for Long Duration Time Lapse and/or Motion Detection projects.
+I use mine for headless security cameras using the makedailymovie.sh to a remote NAS.
+and also syncing to my google drive using gdrive.
+File names can be by Number Sequence or by Date/Time Naming.  Time Lapse and Motion
+image files can be named and saved to different folders or the same folder.  
+Optionally motion files can be uploaded to your web based google drive using 
+github program called gdrive (compiled binary included).
+NOTE:
+pi-timolo uses low light long exposure for night motion and/or time lapse images.
+The program can detect motion during low light, although the long exposure times
+can cause blurring of moving objects.
+
+This application uses the picamera python module and requires recent Raspberry PI Raspbian
+firmware and updates to work properly.
+Here are some motion and time lapse sample YouTube videos
+
+https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
+
+#### Alternative Security Camera solutions
+If you are looking for a good web based RPI camera interactive interface, I would
+highly recommend application links below.  They are relatively easy to install
+and work well. But I still prefer pi-timolo for remote headless camera situations since I can
+upload to my google drive and run timelapse and motion simultaneously. 
+
+The web interface below can sometimes be a little finicky and do not allow
+concurrent motion and time lapse as far as I can tell.
+
+http://elinux.org/RPi-Cam-Web-Interface
+
+motionPie is run from an SD image wiki https://github.com/ccrisan/motionPie/wiki 
+https://github.com/ccrisan/motionpie
+
+
+### pi-timolo Program Features
+
+- Time lapse and motion detection can be run together or separately
+- Configuration variables are saved in a config.py file. This allows 
+  pi-timolo.py to be updated without having to redo variable values.
+  This also allows swapping in different saved configurations.
+- Auto detects day, night and twilight changes without using a clock.
+  This is useful if the RPI reboots without an internet connection.
+- Image date/time and name can be put directly on images. Position and color
+  can be specified.
+- Night motion and images use low light long exposure
+- Includes a makemovie.py script to help create time lapse avi files from images.
+- Includes mvleavelast.sh script to move all but last file (since may still be active)
+  This allows files to be moved to a folder mount point on a remote share if required.
+- Includes a setup-timolo.sh script to install/update pi-timolo dependencies.
+- Includes a skeleton init.d script pi-timolo.sh if you want to start the program on boot
+- Allows logging of summary data to a file or detailed verbose data when enabled   
+- Includes gdrive binary to sync files with your google drive using sync.sh script
+  
+### Background History
+
+I have been working on a headless internet capable security camera using two types of
+security camera cases. One is a small fake plastic security cam case
+from Amazon.  Model A or B fits inside with wifi only.
+
+http://www.amazon.com/gp/product/B004D8NZ52/ref=oh_details_o01_s00_i00?ie=UTF8&psc=1
+
+Here is a larger aluminum camera case that I have a model B installed in.  
+This one has room for a usb power supply etc.
+
+http://www.amazon.com/Monoprice-108431-Outdoor-Camera-Switchable/dp/B007VDTTTM/ref=sr_1_72?ie=UTF8&qid=1393884556&sr=8-72&keywords=fake+security+camera
+
+After some work I now have the Raspberry Pi security camera's working
+efficiently from a software point of view. The current configuration uses
+the pi-timolo.py script to save files to a number sequence or a date-time
+sequence. I also added some code to optionally put date/time information
+directly on the photo images. This is convenient to see the exact time stamp
+that the photo was taken. 
+Using number sequencing allows limiting the number of files that need to
+get synchronized to my google drive. 
+It was too much to manage all the dated files and clean up google drive.  
+This method restricts the number of motion files that need to get updated
+via the sync.sh. It is suggested you set up a crontab for sync.sh script.
+  
+The pi-timolo.tar file is a complete setup including instructions.
+To automate the camera operation, I have setup pi-timolo.py to run from
+a /etc/init.d/pi-timolo.sh bash script by copying /etc/init.d/skeleton file
+to pi-timolo.sh script (sample included).
