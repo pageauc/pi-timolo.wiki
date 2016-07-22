@@ -33,7 +33,7 @@ ctrl-x y to Save configuration changes then test the changes.
 
     ./pi-timolo.py 
 
-See links above for further setup and configuration details.
+See sidebar or menu links above for further setup and configuration details.
 
 Good Luck
 Claude Pageau 
