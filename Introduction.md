@@ -78,6 +78,6 @@ The web interface below can sometimes be a little finicky and do not allow
 concurrent motion and time lapse as far as I can tell. for more details see [RPI-Cam-Web-Interface](http://elinux.org/RPi-Cam-Web-Interface)
 ##### MotionPie
 MotionPie is run from a customized SD card image. For more details see 
-[MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki and
+[MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki) and
 [MotionPie github repo](https://github.com/ccrisan/motionpie)  
 
