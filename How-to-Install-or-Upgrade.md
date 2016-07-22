@@ -1,4 +1,4 @@
-### How to Install pi-timolo
+### Install
 
 From a (putty) SSH login or rpi desktop terminal execute the following
 
