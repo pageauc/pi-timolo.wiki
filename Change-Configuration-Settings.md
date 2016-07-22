@@ -1,5 +1,3 @@
-### Change pi-timolo.py settings
-
 The script allows the use of a number sequence to restrict
 the total number of files that need to get sync'd to my google drive
 using gdrive.  Currently set to 500 images 
