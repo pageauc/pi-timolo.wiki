@@ -33,8 +33,7 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Includes a makemovie.py script to help create time lapse avi files from images.
 - Includes mvleavelast.sh script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
-- Includes a setup-timolo.sh script to install/update pi-timolo dependencies.
-- Includes a skeleton init.d script pi-timolo.sh if you want to start the program on boot
+- Includes a install.sh script to install/update pi-timolo code and dependencies.
 - Allows logging of summary data to a file or detailed verbose data when enabled   
 - Includes gdrive binary to sync files with your google drive using sync.sh script
   
