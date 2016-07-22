@@ -8,7 +8,7 @@
 #### [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
 #### [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)     
 
-## How to Install or Upgrade pi-timolo 
+## Quick Install Instructions 
 From a (putty) SSH login or rpi desktop terminal execute the following
 
     cd ~
