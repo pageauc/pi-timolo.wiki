@@ -16,8 +16,8 @@ install.sh will perform the following
 
 You may delete the /home/pi/install.sh once install is complete.
 
-To Run pi-timolo perform the following commands.  This will create required 
-image storage folder(s).    
+To Run pi-timolo perform the following commands.  This will create any required 
+image storage folder(s) per settings in config.py (default motion only with timelapse disabled)    
 
     cd ~/pi-timolo
     ./pi-timolo.py
