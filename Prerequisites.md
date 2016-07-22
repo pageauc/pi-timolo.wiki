@@ -5,7 +5,10 @@ and a pi camera module installed and working. There are several tutorials
 showing how to do this so it is not covered here. 
 
 ### User Level
-This wiki assumes the user knows how to cut and paste into the command line and use the nano or similar text editor on the pi using a logged in ssh (putty) or desktop terminal session. 
+This wiki assumes the user knows how to
+* Use SSH terminal connection to the RPI
+* Familiar with using the Raspberry pi nano or similar text editor 
+* Cut and paste data into the command line and/or nano or similar text editoi using a logged in ssh (putty) or desktop terminal session. 
 
 ### Internet
 The setup and sync require an operational internet connection via wifi
