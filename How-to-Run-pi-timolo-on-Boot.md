@@ -9,7 +9,7 @@ add the following command just before the exit 0 command
 ctrl-x y to save and exit nano editor
 
 Reboot RPI and test operation by triggering motion and checking images are
-successfully saved to your motion folder.  
+successfully saved to your motion or timelapse folder.  
 
     sudo reboot
 
