@@ -5,4 +5,5 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)  
 * [Change Configuration](https://github.com/pageauc/pi-timolo/wiki/Change-Configuration-Settings)  
-* [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
+* [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync)    
+* [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)    
