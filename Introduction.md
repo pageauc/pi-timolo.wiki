@@ -19,7 +19,7 @@ Here are some motion and time lapse sample YouTube videos
 
 https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 
-### pi-timolo Program Features
+### Program Features
 
 - Time lapse and motion detection can be run together or separately
 - Configuration variables are saved in a config.py file. This allows 
