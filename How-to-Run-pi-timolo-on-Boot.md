@@ -10,7 +10,6 @@ ctrl-x y to save and exit nano editor
 
 Reboot RPI and test operation by triggering motion and checking images are
 successfully saved to your motion folder.  
-Trouble shoot problems as required.
 
     sudo reboot
 
@@ -18,3 +17,5 @@ Login and check if pi-timolo.sh is running by executing
 
     cd ~/pi-timolo
     ./pi-timolo.sh    
+
+Trouble shoot problems as required.
