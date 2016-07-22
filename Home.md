@@ -24,7 +24,7 @@ image storage folder(s).
     cd ~/pi-timolo
     ./pi-timolo.py
 
-Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py
+Verify motion (per console verbose log entries) then ctrl-c to exit pi-timolo.py
 Edit config.py file using nano editor to change any desired settings per comments. ctrl-x y to Save
 
     nano config.py
