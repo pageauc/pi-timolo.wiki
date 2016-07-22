@@ -7,4 +7,4 @@
 * [Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync)    
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
-   
+* [GitHub Repo](https://github.com/pageauc/pi-timolo)   
