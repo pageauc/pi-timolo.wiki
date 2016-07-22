@@ -1,5 +1,3 @@
-# Introduction
-
 ### Program Description
 
 This is a python2 picamara module application for a Raspberry PI computer with a RPI camera
