@@ -40,5 +40,7 @@ The existing config.py will be saved to config.py.orig and will be updated with 
     cd ~/pi-timolo
     cp config.py.prev config.py
 
+This will restore the most recent config.py
+
 
 
