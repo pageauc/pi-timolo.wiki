@@ -6,5 +6,6 @@
 * [Customize Configuration](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)  
 * [Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync)    
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
-* [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
+* [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities) 
+* [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)   
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)   
