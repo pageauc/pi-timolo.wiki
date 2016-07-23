@@ -1,5 +1,6 @@
 ## pi-timolo Wiki Home  
-#### Raspberry (Pi) - (Ti)melapse, (Mo)tion, (Lo)wlight  [YouTube Videos](https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0)
+### Raspberry (Pi) - (Ti)melapse, (Mo)tion, (Lo)wlight  
+More Details [Github Code](https://github.com/pageauc/pi-timolo) and [YouTube Videos](https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)    
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
