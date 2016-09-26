@@ -1,4 +1,4 @@
-## gdrive syncing local files to google drive
+### gdrive syncing local files to google drive
 gdrive 2.8 is included with pi-timolo but you can
 optionally install gdrive binary from github source see release notes here.
 https://github.com/odeke-em/drive/releases/tag/v0.2.8-arm-binary or alternatively
@@ -77,7 +77,7 @@ otherwise it exits without attempting to resolve google drive files with specifi
 - Reports if gdrive sync was successful or reports errors were encountered 
 - Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
  
-#### Customize Operation of sync.sh 
+### Customize Operation of sync.sh 
 If you need to sync another folder you will need to edit the sync.sh script using nano
 
     cd ~/pi-timolo
