@@ -1,3 +1,4 @@
+## gdrive syncing local files to google drive
 gdrive 2.8 is included with pi-timolo but you can
 optionally install gdrive binary from github source see release notes here.
 https://github.com/odeke-em/drive/releases/tag/v0.2.8-arm-binary or alternatively
@@ -60,6 +61,7 @@ Check if a pi-timolo.sync file exists in the pi-timolo folder otherwise run
      
 and activate motion to create images and a new pi-timolo.sync file.
 
+####
 Run sync.sh script to test google drive syncing with specified local folder
 default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 
@@ -76,7 +78,24 @@ otherwise it exits without attempting to resolve google drive files with specifi
 - Reports if gdrive sync was successful or reports errors were encountered 
 - Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
  
-Suggest you run this script from a crontab every 5 minutes or so.  
+If you need to sync another folder you will need to change sync.sh using nano
+
+    cd ~/pi-timolo
+    nano sync.sh
+
+edit the following variables as required
+
+Use the nano editor to customize sync.sh. The following variables need to be reviewed and changed if necessary
+
+SYNC_DIR=motion # folder location of files to sync
+FILES_TO_SYNC='*.jpg' # Set the type of files to sync * for all
+CHECK_FOR_SYNC_FILE=true # true if sync file required otherwise set to false
+SYNC_FILE_PATH=$DIR/pi-timolo.sync # name of pi-timolo sync lock filename
+FORCE_REBOOT=false # true to reboot if pi-timolo not running otherwise set to false
+
+ctr-x y to save changes to sync.sh
+
+Suggest you run sync.sh script from a crontab every 5 minutes or so.  
 
 Add appropriate line to crontab using command
 
