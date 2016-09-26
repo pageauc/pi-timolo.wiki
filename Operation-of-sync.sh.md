@@ -14,21 +14,20 @@ gdrive runs with No dependencies so all you need is to download the file along w
     gdrive version
 
 #### Security Token Setup
-gdrive needs to be setup with a security token to allow secure access to your google drive.  
-See Setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync  
+gdrive needs to be setup with a security token to allow secure access to your google drive.  This will create a hidden folder .gd 
 
-Please note that you need to change to folder eg /home/pi that you want to represent the root for sync purposes per example below.  This will avoid syncing unintended files. execute commands from a RPI ssh or gui terminal session.  
+Please note that you need to change to the folder eg /home/pi that you want to represent the root for sync purposes per example below.  This will avoid syncing unintended files. execute commands from a RPI ssh or gui terminal session.  
 
     mkdir ~/data-1
     cd ~
     gdrive init
 
-Then follow the appropriate instructions on the following link to setup a security token.  
-Setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync
-This token will be save in the users /home/pi folder   
+Then follow the appropriate instructions on the following link to setup a security token and test connection.  Note ignore references to pi-timolo.    
+gdrive security setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync
+This token will be save in the users /home/pi/.gd folder   
 
 #### Setup sync.sh
-Use the nano editor to change sync.sh.  The following variables need to be reviewed and changed if necessary
+Use the nano editor to customize sync.sh.  The following variables need to be reviewed and changed if necessary
 
 SYNC_DIR=data-1          # folder location of files to sync   
 FILES_TO_SYNC='*'     # Set the type of files to sync * for all   
