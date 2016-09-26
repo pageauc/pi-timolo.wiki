@@ -1,7 +1,18 @@
-sync.sh uses gdrive to upload (sync) files to a users google drive.  I designed it to work with pi-timolo.py but the code has recently been updated to make it more generic so be more easily re purposed.
+sync.sh uses gdrive to upload (sync) files to a users google drive.  I designed it to work with pi-timolo.py but the sync.sh code has recently been updated to be more generic and easier to re purpose.
 
-gdrive runs with No dependencies so all you need is to download the file along with sync.sh if you wish.  
-
+gdrive runs with No dependencies so all you need is to download the file along with sync.sh if you wish.  Note the use of sync.sh is optional but has important advantages.
+ 
+- Checks if gdrive is already running.
+- Runs gdrive only if it is not already running
+- Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes.
+(edit the sync.sh script if you need a different time to kill time period).
+- Looks for pi-timolo.sync file created by pi-timolo.py indicating there are new files to sync
+otherwise it exits without attempting to resolve google drive files with specified local folder.
+- If a pi-timolo.sync file exists it runs a gdrive push to sync local folder
+with the specified google drive subfolder
+- Reports if sync was successful or errors were encountered 
+- optionally reboots system if pi-timolo.py is not running.
+ 
 ### Quick install files
  
     cd ~
