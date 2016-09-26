@@ -69,7 +69,7 @@ The sync.sh script will perform the following
 
 - Checks if gdrive sync is already running.
 - Runs gdrive only if it is not already running and Kills gdrive processes
-if it has been running too long. default is > 600 seconds or 10 minutes.
+if it has been running too long. default is > 4000 seconds or 67 minutes.
 change the sync.sh script if you need a different time to kill time period.
 - Looks for pi-timolo.sync file created by pi-timolo.py indicating there are new files to sync
 otherwise it exits without attempting to resolve google drive files with specified local folder.
