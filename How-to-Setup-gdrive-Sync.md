@@ -76,6 +76,7 @@ otherwise it exits without attempting to resolve google drive files with specifi
 - If a pi-timolo.sync file exists it runs a gdrive push to sync local folder
 with the specified google drive subfolder
 - Reports if sync was successful or errors were encountered 
+- optionally reboots system if pi-timolo.py is not running.
 
 Suggest you run this script from a crontab every 5 minutes or so.  
 
