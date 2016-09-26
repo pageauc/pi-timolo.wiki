@@ -61,7 +61,6 @@ Check if a pi-timolo.sync file exists in the pi-timolo folder otherwise run
      
 and activate motion to create images and a new pi-timolo.sync file.
 
-####
 Run sync.sh script to test google drive syncing with specified local folder
 default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 
@@ -78,14 +77,13 @@ otherwise it exits without attempting to resolve google drive files with specifi
 - Reports if gdrive sync was successful or reports errors were encountered 
 - Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
  
-If you need to sync another folder you will need to change sync.sh using nano
+#### Customize Operation of sync.sh 
+If you need to sync another folder you will need to edit the sync.sh script using nano
 
     cd ~/pi-timolo
     nano sync.sh
 
-edit the following variables as required
-
-Use the nano editor to customize sync.sh. The following variables need to be reviewed and changed if necessary
+Edit the following variables as required
 
 SYNC_DIR=motion # folder location of files to sync
 FILES_TO_SYNC='*.jpg' # Set the type of files to sync * for all
