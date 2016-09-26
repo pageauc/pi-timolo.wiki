@@ -15,11 +15,11 @@ gdrive runs with No dependencies so all you need is to download the file along w
 
 #### Security Token Setup
 gdrive needs to be setup to allow secure access to your google drive. per the instructions here.  Please note that you should change to folder that you want to represent the root for sync purposes.  I would suggest you create a google folder at the root for your data  eg data1.  This will avoid syncing unintended files.
-example (on Raspberry pi ssh or terminal session)
+example (on Raspberry pi ssh or terminal session)  
 
-   mkdir ~/data-1
-   cd ~
-   gdrive init
+    mkdir ~/data-1
+    cd ~
+    gdrive init
 
 Then follow the appropriate instructions on the following link to setup a security token.  This token will be save in the users pi home directory ~   
 See setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync  
