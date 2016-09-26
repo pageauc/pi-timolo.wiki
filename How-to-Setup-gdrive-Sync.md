@@ -1,4 +1,4 @@
-gdrive 2.8 is included but you can
+gdrive 2.8 is included with pi-timolo but you can
 optionally install gdrive binary from github source see release notes here.
 https://github.com/odeke-em/drive/releases/tag/v0.2.8-arm-binary or alternatively
 compile from source.  I believe it is easier just to use my binary and you can
