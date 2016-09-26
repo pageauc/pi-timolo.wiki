@@ -6,6 +6,7 @@
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
 * [Change Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Change-Configuration-Settings)
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
+* [How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)   
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
