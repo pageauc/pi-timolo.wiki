@@ -9,7 +9,7 @@ gdrive runs with No dependencies so all you need is to download the file along w
 otherwise it exits without attempting to resolve google drive files with specified local folder thus avoiding unnecessary sync handshaking when there are no changed or new files.
 - Runs a gdrive push to sync local folder with the specified google drive subfolder. Only changed and new files are transferred.
 - Reports if gdrive sync was successful or reports if errors were encountered 
-- Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
+- Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation. If you get a power spike or the camera for some reason hangs then this will recover.  I have had remote camera's run unattended for several years and keeping my gdrive up-to-date.
  
 ### Quick install files
  
