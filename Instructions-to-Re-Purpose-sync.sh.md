@@ -34,7 +34,7 @@ Please note that you need to change to the folder eg /home/pi that you want to r
 
 Then follow the appropriate instructions on the following link to setup a security token and test connection.  Note ignore references to pi-timolo.    
 gdrive security setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync
-This token will be save in the users /home/pi/.gd folder   
+This token will be saved in the users /home/pi/.gd folder.  To view a hidden folder use command ls ~./-al   
 
 #### Setup sync.sh
 Use the nano editor to customize sync.sh.  The following variables need to be reviewed and changed if necessary
