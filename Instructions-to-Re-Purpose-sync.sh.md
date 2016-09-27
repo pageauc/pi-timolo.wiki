@@ -6,7 +6,7 @@ gdrive runs with No dependencies so all you need is to download the file along w
 - Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes.
 (edit the sync.sh script if you need a different time to kill time period).
 - Optionally Looks for a pi-timolo.sync file created by pi-timolo.py indicating there are new files to sync
-otherwise it exits without attempting to resolve google drive files with specified local folder.
+otherwise it exits without attempting to resolve google drive files with specified local folder thus avoiding unnecessary sync handshaking when there are no changed or new files.
 - Runs a gdrive push to sync local folder with the specified google drive subfolder. Only changed and new files are transferred.
 - Reports if gdrive sync was successful or reports errors were encountered 
 - Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
