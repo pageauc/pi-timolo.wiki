@@ -12,6 +12,7 @@ otherwise it exits without attempting to resolve google drive files with specifi
 - Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation. If you get a power spike or the camera for some reason hangs then this will recover.  I have had remote camera's run unattended for several years and keeping my gdrive up-to-date.
  
 ### Quick install files
+Note: sync.sh is optional but recommended.
  
     cd ~
     wget -O sync.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/sync.sh
