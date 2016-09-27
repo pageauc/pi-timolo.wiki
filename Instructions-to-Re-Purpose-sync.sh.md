@@ -33,7 +33,7 @@ Please note that you need to change to the folder eg /home/pi that you want to r
     gdrive init
 
 Then follow the appropriate instructions on the following link to setup a security token and test connection.  Note ignore references to pi-timolo.    
-gdrive security setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-gdrive-sync
+gdrive security setup instructions here https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync
 This token will be saved in the users /home/pi/.gd folder.  To view a hidden folder use command ls ~./-al   
 
 #### Setup sync.sh
