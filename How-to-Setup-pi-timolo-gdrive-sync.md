@@ -85,11 +85,11 @@ If you need to sync another folder you will need to edit the sync.sh script usin
 
 Edit the following variables as required
 
-SYNC_DIR=motion # folder location of files to sync
-FILES_TO_SYNC='*.jpg' # Set the type of files to sync * for all
-CHECK_FOR_SYNC_FILE=true # true if sync file required otherwise set to false
-SYNC_FILE_PATH=$DIR/pi-timolo.sync # name of pi-timolo sync lock filename
-FORCE_REBOOT=false # true to reboot if pi-timolo not running otherwise set to false
+    SYNC_DIR=motion # folder location of files to sync
+    FILES_TO_SYNC='*.jpg' # Set the type of files to sync * for all
+    CHECK_FOR_SYNC_FILE=true # true if sync file required otherwise set to false
+    SYNC_FILE_PATH=$DIR/pi-timolo.sync # name of pi-timolo sync lock filename
+    FORCE_REBOOT=false # true to reboot if pi-timolo not running otherwise set to false
 
 ctr-x y to save changes to sync.sh
 
