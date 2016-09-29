@@ -1,7 +1,7 @@
 There are several utilities included with pi-timolo
 
 ### pi-timolo.sh
-This is a bash script to launch pi-timolo.py in the background or via entry in /etc/rc.local per instrucions [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
+This is a bash script to launch pi-timolo.py in the background from an ssh session or when RPI boots up via an entry in /etc/rc.local per instrucions here [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create mp4 or avi movies from all jpg files in specified folder default (timelapse) see code for details
