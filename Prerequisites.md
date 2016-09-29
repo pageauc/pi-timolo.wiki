@@ -8,7 +8,7 @@ showing how to do this so it is not covered here.
 This wiki assumes the user knows how to
 * Use SSH terminal connection to the RPI
 * Familiar with using the Raspberry pi nano or similar text editor 
-* Familiar with how to cut and paste data into command line and/or nano or similar text editor using a logged in ssh (putty) or desktop terminal session. 
+* Familiar with how to cut and paste data from/to command line, nano or similar text editor using a logged in ssh (putty) or desktop terminal session. 
 
 ### Internet
 The setup and sync require an operational internet connection via wifi
