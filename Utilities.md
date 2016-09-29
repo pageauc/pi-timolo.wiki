@@ -3,6 +3,9 @@ There are several utilities included with pi-timolo
 ### pi-timolo.sh
 This is a bash script to launch pi-timolo.py in the background from an ssh session or when RPI boots up via an entry in /etc/rc.local per instrucions here [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
+### sync.sh
+Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. see instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
+
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs. For details see [makemovie.sh code](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
 
@@ -10,8 +13,8 @@ This creates a timelapse movie from images.  It uses avconv to create an mp4 or 
 Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie  
 Movie is created in /home/pi/pi-timolo folder and can then copied to specified folder_destination that can be local or network.  see script comments for details and settings.
 
-### sync.sh
-Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. see instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
+### mvleavelast.sh
+This is a short script that avoids accessing the current image that pi-timolo.py may still be writing to disk.  This script avoids partial images or crashing of pi-timolo.py.  See [code for details](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
 
 ### myip.sh
 Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command  
