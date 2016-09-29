@@ -13,7 +13,11 @@
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
   
 ## Quick Install Instructions 
-From a (putty) SSH login or rpi desktop terminal execute the following
+From a (putty) SSH login or rpi desktop terminal execute the following using cut and paste
+
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
+
+or  
 
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/install.sh
