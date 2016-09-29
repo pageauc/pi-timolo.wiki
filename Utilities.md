@@ -4,10 +4,8 @@ There are several utilities included with pi-timolo
 This bash script automates the install of pi-timolo files and permissions.  It will perform
 a RPI raspbian system apt-get update and upgrade so if these have not been run for a while it may take some time.   
 For Easy install of PI-TIMOLO onto a raspbian RPI.   
-From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command below, right, copy.     
-then     
-Select ssh(Putty) window then mouse right click, paste.  The command should 
-download and execute the install github install.sh script for pi-timolo.
+From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command below, right, copy. Then
+Select ssh(Putty) window then mouse right click, paste.  The command should download and execute the install github install.sh script for pi-timolo.
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
 
