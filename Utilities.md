@@ -23,7 +23,9 @@ Note xbmc in the example below is a folder mounted on a remote disk drive share.
 See [code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
 
 ### myip.sh
-Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command  
+Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command. Usage from ssh or terminal shell
+  
+    ./myip.sh 
 
 ### webserver.py
 This is a console web server (does not run in background). Execute and access images from another LAN connected computer web browser. Edit the script to set variables like folder path, sort order, web port number (default 8080) Etc. From a console launch the script ./webserver.py then on another computer web browser access the rpi web server 
