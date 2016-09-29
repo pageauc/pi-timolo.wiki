@@ -17,7 +17,7 @@
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
 
 From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
-Then select ssh(Putty) window, mouse right click, paste. The command should download and execute the github install.sh script for pi-timolo.
+Then select ssh(Putty) window, mouse right click, paste. The command should download and execute the github install.sh script for pi-timolo.  Note this install does a Raspbian apt-get update and upgrade so if you have not recently done this then it could take a while ......
 
 ### or  
 
