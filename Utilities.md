@@ -20,7 +20,7 @@ by using nano editor to add an entry in the /etc/rc.local per the following
 
     sudo nano /etc/rc.local
 
-use nano editor to add a new entry just before the exit 0 per the following. Then ctrl-x y to save
+Use nano editor to add a new entry just before the exit 0 per the following. Then ctrl-x y to save
 
     #
     # By default this script does nothing.
