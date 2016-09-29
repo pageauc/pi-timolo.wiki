@@ -17,8 +17,7 @@ This creates a timelapse movie from images.  It uses avconv to create an mp4 or 
 For [details see makemovie.sh code here](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
 
 ### makedailymovie.sh
-Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie  
-Movie is created in /home/pi/pi-timolo folder and can then copied to specified folder_destination that can be local or network.    
+Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified folder_destination that can be local or network.    
 See [script code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/makedailymovie.sh)
 
 ### mvleavelast.sh
