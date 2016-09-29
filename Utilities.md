@@ -1,7 +1,11 @@
 There are several utilities included with pi-timolo
 
 ### pi-timolo.sh
-This is a bash script to launch pi-timolo.py in the background from an ssh session or when RPI boots up via an entry in /etc/rc.local   
+This is a bash script to launch pi-timolo.py in the background from an ssh session 
+
+    ./pi-timolo.sh
+
+or when RPI boots up via an entry in /etc/rc.local   
 See detailed [Run on Boot instrucions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### sync.sh
