@@ -10,18 +10,25 @@ For Easy PI-TIMOLO install cut and paste the following command into a logged in 
 See [Detailed instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
 ### pi-timolo.sh
-This is a bash script that launches pi-timolo.py in the background from an ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
+This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
 
     ./pi-timolo.sh
 
-press enter to return to terminal session prompt.  pi-timolo.sh can also be setup to run on bootup of the RPI Pi using an entry in /etc/rc.local per
+press enter to return to terminal session prompt.  
+Alternatively pi-timolo.sh can also be setup to run on automatically when the RPI is booted up.  This is done
+by using nano editor to add an entry in the /etc/rc.local per the following
+
+    sudo nano /etc/rc.local
+
+use nano editor to add a new entry just before the exit 0 per the following. Then ctrl-x y to save
 
     #
     # By default this script does nothing.
 
     /home/pi/pi-timolo/pi-timolo.sh
     exit 0
-  
+ 
+ 
 See detailed [Run on Boot instrucions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### sync.sh
