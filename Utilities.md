@@ -4,10 +4,10 @@ There are several utilities included with pi-timolo
 This is a bash script to launch pi-timolo.py in the background from an ssh session or when RPI boots up via an entry in /etc/rc.local per instrucions here [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### makemovie.sh
-This creates a timelapse movie from images.  It uses avconv to create mp4 or avi movies from all jpg files in specified folder default (timelapse) see code for details
+This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi a timelapse movie from all jpg files in specified folder default (timelapse) see code for details.
 
 ### makedailymovie.sh
-Similar to make movie but create mp4 or avi movies with a unique date/time file name. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie  
+Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie  
 Movie is created in /home/pi/pi-timolo folder and can then copied to specified folder_destination that can be local or network.  see script comments for details and settings.
 
 ### sync.sh
