@@ -1,5 +1,15 @@
 There are several utilities included with pi-timolo
 
+### install.sh
+This bash script automates the install of pi-timolo files and permissions.  It will perform
+an system update and upgrade so if these have not been run for a while it may take some time
+The easiest way to execute this is to cut and paste the following command into a RPI logged in 
+SSH (putty) session
+
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
+
+See [Detailed instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
+
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py in the background from an ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
 
