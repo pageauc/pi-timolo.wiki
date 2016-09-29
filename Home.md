@@ -12,7 +12,7 @@
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
   
-## Quick Install Instructions 
+## Easy Install Instructions 
 From a (putty) SSH login or rpi desktop terminal execute the following using cut and paste
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
