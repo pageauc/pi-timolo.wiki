@@ -11,7 +11,7 @@ Similar to make movie but creates mp4 or avi movies with a unique date/time file
 Movie is created in /home/pi/pi-timolo folder and can then copied to specified folder_destination that can be local or network.  see script comments for details and settings.
 
 ### sync.sh
-Uses gdrive to push sync local files to a users google drive. see instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
+Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. see instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
 
 ### myip.sh
 Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command  
