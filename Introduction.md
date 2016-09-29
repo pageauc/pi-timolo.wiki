@@ -7,8 +7,9 @@ I mainly use pi-timolo for headless security cameras using the makedailymovie.sh
 and also syncing images to my google drive using gdrive.  It is also handy for timelapse and web cam tasks.
 Image file names can be saved by Number Sequence or Date/Time Naming.  Time Lapse and Motion
 image files can be named and saved to different folders or the same folder if desired since there is an
-optional prefix setting for each.  
-Optionally motion files can be uploaded to your web based google drive using 
+optional prefix setting for each.
+ 
+Optionally files can be uploaded (synchronized) to your web based google drive using 
 a github program called gdrive (compiled binary included).  No dependencies are required for gdrive.
 NOTE:
 pi-timolo uses low light long exposure for night motion and/or time lapse images.
