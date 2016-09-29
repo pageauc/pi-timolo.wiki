@@ -6,7 +6,7 @@ showing how to do this so it is not covered here.
 
 ### User Level
 This wiki assumes the user knows how to
-* Use SSH terminal connection to the RPI
+* Use SSH (Putty) terminal connection to the RPI
 * Familiar with using the Raspberry pi nano or similar text editor 
 * Familiar with how to cut and paste data from/to command line, nano or similar text editor using a logged in ssh (putty) or desktop terminal session. 
 
