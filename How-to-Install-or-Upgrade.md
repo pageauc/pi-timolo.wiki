@@ -4,7 +4,8 @@ From a (putty) SSH login or rpi desktop terminal execute the following command
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
 
-or
+or  
+
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/install.sh
     chmod +x install.sh
