@@ -56,9 +56,10 @@ Displays active ip addresses of the Raspberry pi wlan and eth (needed if you acc
     ./myip.sh 
 
 ### webserver.py
-This is a console web server (does not run in background). Execute and access images from another LAN connected computer web browser. Edit the script to set variables like folder path, sort order, web port number (default 8080) Etc. From a console launch the script  
+This is a local network console web server (does not run in background). Execute and access images from another LAN connected computer web browser. Edit the webserver.py script to change variables like folder path, sort order, web port number (default 8080) Etc. From a console launch the script  
 
     ./webserver.py
 
-then on another computer web browser access the rpi web server 
-by entering the RPI's IP address and port.  Eg.  http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or raspbian ifconfig command
+On another computer open a web browser and access the rpi web server 
+by entering the RPI's IP address and port in the URL box of the browser.  Eg.  http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel
+
