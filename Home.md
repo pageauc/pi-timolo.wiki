@@ -11,7 +11,7 @@
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)   
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
-* [How to mount an External Storge Device](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+* [Mount USB External Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
   
 ## Easy Install Instructions 
 
