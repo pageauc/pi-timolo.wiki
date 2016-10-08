@@ -1,0 +1,53 @@
+### How to mount an external USB or Hard drive
+
+Quite often you will need to save image files to a NAS or external share or an attached USB thumb drive or Hard Drive.  This is important when you are saving a large number of images or videos.  This procedure assumes you are familiar with ssh and a few unix command line commands.
+
+####
+
+You do not need to change pi-timolo code but config.py will need to be edited and point to the drive mount point or a link to the mount point. I normally attach an external usb Hard drive, partition and format drive to ext4 using gparted. 
+ 
+    sudo apt-get install gparted
+
+This is a gui app so you will need to run from the pi desktop menu, tools. google for additional info on using gparted. 
+You can also use a normal Fat32 formatted drive if you like. Once the drive is read you will need to create a file system mount point for the drive (empty folder). This can be in the /mnt folder but in my case I decided to put it in the /home/pi folder per example below
+
+    cd ~
+    mkdir mnt
+    mkdir mnt/hd_usb1
+
+Now create an entry in the /etc/fstab to auto mount your new drive. 
+
+    sudo nano /etc/fstab
+
+Use nano to add a line in fstab file to mount your hard drive. In my case the line below. This will be different if you are using a fat32 formatted drive. Google if you need more detail 
+sample fstab entry to mount ext4 formatted drive Modify as required
+
+    /dev/sda1     /home/pi/mnt/hd_usb1  ext4 rw,defaults 0  0
+
+or sample fstab entry to mount fat32 formatted drive. Modify as required
+
+    /dev/sda1      /home/pi/mnt/hd_usb1   vfat  auto,user,rw,uid=pi,gid=pi   0  0
+
+mount the drive and check if it mounts OK. fix any issues.
+
+    mount  /dev/sda1
+    cd ~/mnt/hd_usb1
+    mkdir data1
+    ls
+
+Add a soft link to the relevant pi-timolo folder and created a link to the drive.  Note change folder_name below to suit your needs.
+
+    cd ~/pi-timolo
+    ln -s /home/pi/mnt/hd_usb1/data1 folder_name
+    ls -a
+
+Test to make sure the link works and you can write files to the hard drive link that points to the HD mount point. Please note you can change the mount point locations and folder names to suit your needs.
+Once the mount point is working you can change the pi-timolo config.py to point to the new folder_name folder soft link.
+Use nano to edit the config.py file and change the motionDir= and/or timelapseDir= entries to point to the appropriate folder link and folder name 
+eg
+
+    motionDir=folder_name
+
+This is just a sample guide. If you need more detail just google and you should be able to get more information on mounting storage devices to the raspbian file system.
+
+
