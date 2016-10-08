@@ -1,10 +1,10 @@
 ### How to mount an external USB or Hard drive
 
-Quite often you will need to save image files to a NAS or external share or an attached USB thumb drive or Hard Drive.  This is important when you are saving a large number of images or videos.  This procedure assumes you are familiar with ssh and a few unix command line commands.
+Quite often you will need to save image files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
 
-####
+#### Prepare storage drive
 
-You do not need to change pi-timolo code but config.py will need to be edited and point to the drive mount point or a link to the mount point. I normally attach an external usb Hard drive, partition and format drive to ext4 using gparted. 
+You do not need to change pi-timolo.py code. config.py will need to be edited to point to the drive mount point or a link to the mount point. I normally attach an external usb Hard drive, partition and formated with to ext4 file system using gparted. 
  
     sudo apt-get install gparted
 
