@@ -9,4 +9,5 @@
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities) 
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)   
-* [GitHub Repo](https://github.com/pageauc/pi-timolo)   
+* [GitHub Repo](https://github.com/pageauc/pi-timolo)
+* [How to mount an external storage device](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
