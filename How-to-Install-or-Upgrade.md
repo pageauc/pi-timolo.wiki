@@ -1,4 +1,4 @@
-### Install
+### Quick Install
 
 For easy pi-timolo install onto raspbian RPI.
 
@@ -7,7 +7,7 @@ For easy pi-timolo install onto raspbian RPI.
 From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
 Then select ssh(Putty) window, mouse right click, paste. The command should download and execute the github install.sh script for pi-timolo.
 
-or  
+or Manual Install
 
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
