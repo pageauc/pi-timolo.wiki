@@ -15,7 +15,7 @@ or Manual Install
     ./pi-timolo-install.sh
 
 pi-timolo-install.sh will perform the following
-* wget pi-timolo files from github
+* wget pi-timolo files from GitHub Repo
 * Update executable permissions
 * Perform a RPI apt-get update, upgrade
 * install required dependencies
