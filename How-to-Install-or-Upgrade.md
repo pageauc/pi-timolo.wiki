@@ -17,7 +17,7 @@ or Manual Install
 pi-timolo-install.sh will perform the following
 * wget pi-timolo files from GitHub Repo
 * Update executable permissions
-* Perform a RPI apt-get update, upgrade
+* Perform a RPI apt-get update and upgrade
 * install required dependencies
 * Install gdrive into /usr/local/bin
 
