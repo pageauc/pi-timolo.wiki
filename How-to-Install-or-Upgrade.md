@@ -21,8 +21,6 @@ pi-timolo-install.sh will perform the following
 * install required dependencies
 * Install gdrive into /usr/local/bin
 
-You may delete the /home/pi/install.sh once install is complete.
-
 To Run pi-timolo perform the following commands.    
 
     cd ~/pi-timolo
