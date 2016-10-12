@@ -11,8 +11,8 @@ or Manual Install
 
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
-    chmod +x install.sh
-    ./install.sh
+    chmod +x pi-timolo-install.sh
+    ./pi-timolo-install.sh
 
 pi-timolo-install.sh will perform the following
 * wget pi-timolo files from github
