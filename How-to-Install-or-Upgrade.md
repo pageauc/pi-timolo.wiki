@@ -14,7 +14,7 @@ or
     chmod +x install.sh
     ./install.sh
 
-install.sh will perform the following
+pi-timolo-install.sh will perform the following
 * wget pi-timolo files from github
 * Update executable permissions
 * Perform a RPI apt-get update, upgrade
