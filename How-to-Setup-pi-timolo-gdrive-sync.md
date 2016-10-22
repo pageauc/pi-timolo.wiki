@@ -124,5 +124,8 @@ You can download the official drive_armv6 binary from here
     gdrive version
     rm gdrive   # remove temporary downloaded version
 
+* IMPORTANT - If you install drive_arm7 version then timolo-install.sh you will return version back
+to drive_arm6 version.  There is no indication on gdrive version that indicates build arm version 
+
 or alternatively compile from source.  I believe it is easier just to use my binary and you can
 shasum my gdrive file if you wish.
