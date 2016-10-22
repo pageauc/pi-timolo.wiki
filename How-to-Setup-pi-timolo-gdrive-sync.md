@@ -116,6 +116,9 @@ You can download the official drive_armv6 binary from here
 
     cd ~
     sudo wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv6
+    # If you are running a Raspberry Pi 3 or B+ with an arm 7 processor you may want to install 
+    # arm7 version below by uncommenting
+    # sudo wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv7
     chmod +x gdrive
     sudo cp gdrive /usr/local/bin
     gdrive version
