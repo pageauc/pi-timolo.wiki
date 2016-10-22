@@ -16,7 +16,7 @@ Note: sync.sh is optional but recommended.
  
     cd ~
     wget -O sync.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/sync.sh
-    wget -O gdrive -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/gdrive
+    wget -O gdrive -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/drive_armv6
     sudo chmod +x sync.sh
     sudo chmod +x gdrive
     sudo cp gdrive /usr/local/bin
