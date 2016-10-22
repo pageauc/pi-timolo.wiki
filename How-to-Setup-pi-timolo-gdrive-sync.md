@@ -112,7 +112,7 @@ optionally install gdrive binary from github source see release notes here.
 https://github.com/odeke-em/drive/releases. The version included with pi-timolo is a 
 renamed version of the drive_armv6 binary.
 
-You can download the officail drive_armv6 binary from here
+You can download the official drive_armv6 binary from here
 
     cd ~
     sudo wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv6
