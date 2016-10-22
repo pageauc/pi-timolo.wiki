@@ -77,7 +77,7 @@ otherwise it exits without attempting to resolve google drive files with specifi
 - Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
  
 ### How to Customize Operation of sync.sh 
-If you need to sync another folder you will need to edit the sync.sh script using nano
+If you need to sync another folder you will need to edit the sync.sh (ver 1.9) script using nano
 
     cd ~/pi-timolo
     nano sync.sh
@@ -91,6 +91,9 @@ Edit the following variables as required
     FORCE_REBOOT=false # true to reboot if pi-timolo not running otherwise set to false
 
 ctr-x y to save changes to sync.sh
+
+* IMPORTANT - ver 1.9 of sync.sh has better error checking.  If a matching remote folder does
+not exist it will be created.  Please review bash script code for details. 
 
 Suggest you run sync.sh script from a crontab every 5 minutes or so.  
 
