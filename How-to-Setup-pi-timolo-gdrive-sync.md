@@ -1,8 +1,15 @@
 ### How to sync local files to google drive
-gdrive 2.8 is included with pi-timolo but you can
+gdrive 3.8.1 is included with pi-timolo but you can
 optionally install gdrive binary from github source see release notes here.
-https://github.com/odeke-em/drive/releases/tag/v0.2.8-arm-binary or alternatively
-compile from source.  I believe it is easier just to use my binary and you can
+https://github.com/odeke-em/drive/releases.  You can download the armv6 binary from here
+
+    cd ~
+    sudo wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv6
+    chmod +x gdrive
+    sudo cp gdrive /usr/local/bin
+    gdrive version
+
+or alternatively compile from source.  I believe it is easier just to use my binary and you can
 shasum my gdrive file if you wish.
 
 Setup gdrive security for secure access to your google drive.
@@ -102,3 +109,21 @@ Add appropriate line to crontab using command
 Add example crontab entry per below then save and exit nano using ctrl-x y
 
     */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
+
+### Download or Compile gdrive from source
+
+gdrive 3.8.1 is included with pi-timolo but you can
+optionally install gdrive binary from github source see release notes here.
+https://github.com/odeke-em/drive/releases.  
+
+You can download the armv6 binary from here
+
+    cd ~
+    sudo wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv6
+    chmod +x gdrive
+    sudo cp gdrive /usr/local/bin
+    gdrive version
+    rm gdrive   # remove temporary downloaded version
+
+or alternatively compile from source.  I believe it is easier just to use my binary and you can
+shasum my gdrive file if you wish.
