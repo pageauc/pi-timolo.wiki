@@ -28,7 +28,7 @@ To Run pi-timolo perform the following commands.
 
 Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py    
 
-*NOTE If you are running Jessie and get an error regarding fonts then this may be due to the upgrade.  Reboot
+* NOTE If you are running Jessie and get an error regarding fonts then this may be due to the upgrade.  Reboot
 and rerun install for font dependencies per command below
 
     sudo apt-get install -yq fonts-freefont-ttf
