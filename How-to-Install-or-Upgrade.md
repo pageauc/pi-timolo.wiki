@@ -8,7 +8,6 @@ From a computer logged into the RPI via ssh(Putty) session use mouse to highligh
 Then select ssh(Putty) window, mouse right click, paste. The command will download and execute the GitHub pi-timolo-install.sh script.  Note Internet connection required.
 
 or Manual Install
-
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
     chmod +x pi-timolo-install.sh
