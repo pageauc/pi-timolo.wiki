@@ -4,7 +4,7 @@
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)    
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
-* [Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Change-Configuration-Settings)
+* [Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [Mount USB External Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)
