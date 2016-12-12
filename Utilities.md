@@ -1,6 +1,6 @@
 There are several utilities included with pi-timolo
 
-### install.sh
+### pi-timolo-install.sh
 This bash script automates the install of pi-timolo files and permissions.  It will perform
 a RPI raspbian system apt-get update and upgrade so if these have not been run for a while it may take some time.   
 For Easy install of PI-TIMOLO onto a raspbian RPI.   
@@ -37,26 +37,9 @@ See detailed [Run on Boot instrucions here](https://github.com/pageauc/pi-timolo
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
 See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
 
-### makemovie.sh
-This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
-For [details see makemovie.sh code here](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
-
-### makedailymovie.sh
-Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified folder_destination that can be local or network.    
-See [script code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/makedailymovie.sh)
-
-### mvleavelast.sh
-This script will move files from the local SD card images folder to a remote network share mount excluding the most recent file since it still might be updating.  This avoids a pi-timolo.py crash  
-Note xbmc in the example below is a folder mounted on a remote disk drive share.  You can mount the external share by adding the appropriate entry to the /etc/fstab   
-See [code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
-
-### myip.sh
-Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command. Usage from ssh or terminal shell
-  
-    ./myip.sh 
-
 ### webserver.py
-This is a local network console web server (does not run in background). Execute and access images from another LAN connected computer web browser. Edit the webserver.py script to change variables like folder path, sort order, web port number (default 8080) Etc. From a console launch the script  
+This is a LAN (local area network) console web server. Execute and access images from another computer on the same LAN via it's web browser. Edit the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. From a console terminal session run the webserver.py per the following command. 
+Note: This will not run in the background so and will stop if the terminal session is closed.  See webserver.sh below for running webserver as a background daemon.  
 
     ./webserver.py
 
@@ -78,4 +61,23 @@ To just check status execute command with no parameters
     ./webserver.sh
 
 Do not try to run webserver.py once webserver.sh has been started.
+
+### makemovie.sh
+This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
+For [details see makemovie.sh code here](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
+
+### makedailymovie.sh
+Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified folder_destination that can be local or network.    
+See [script code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/makedailymovie.sh)
+
+### mvleavelast.sh
+This script will move files from the local SD card images folder to a remote network share mount excluding the most recent file since it still might be updating.  This avoids a pi-timolo.py crash  
+Note xbmc in the example below is a folder mounted on a remote disk drive share.  You can mount the external share by adding the appropriate entry to the /etc/fstab   
+See [code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
+
+### myip.sh
+Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command. Usage from ssh or terminal shell
+  
+    ./myip.sh 
+
 
