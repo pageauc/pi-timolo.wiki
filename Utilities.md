@@ -38,7 +38,7 @@ Uses gdrive to push (sync) local files to a folder on the users google drive. Th
 See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
 
 ### webserver.py
-This is a LAN (local area network) console web server. Execute and access images from another computer on the same LAN via it's web browser. Edit the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. From a console terminal session run the webserver.py per the following command. 
+This is a LAN (local area network) console web server. Execute and access images from another computer on the same LAN via it's web browser. Edit the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. From a console terminal session run the webserver.py per the following command.   
 Note: This will not run in the background so and will stop if the terminal session is closed.  See webserver.sh below for running webserver as a background daemon.  
 
     ./webserver.py
@@ -47,11 +47,11 @@ On another computer open a web browser and access the rpi web server
 by entering the RPI's IP address and port in the URL box of the browser.  Eg.  http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel
 
 ### webserver.sh
-This is script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
+This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
 
     ./webserver.sh start
 
-This will start the webserver and display status and PID number.  You can then close the console session.
+This will start webserver.py as a background task and display status and PID number.  You can then close the console session and the webserver will continue to run.   
 To stop the webserver.sh background task execute
 
     ./webserver.sh stop
