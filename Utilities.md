@@ -63,3 +63,19 @@ This is a local network console web server (does not run in background). Execute
 On another computer open a web browser and access the rpi web server 
 by entering the RPI's IP address and port in the URL box of the browser.  Eg.  http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel
 
+### webserver.sh
+This is script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
+
+    ./webserver.sh start
+
+This will start the webserver and display status and PID number.  You can then close the console session.
+To stop the webserver.sh background task execute
+
+    ./webserver.sh stop
+
+To just check status execute command with no parameters
+
+    ./webserver.sh
+
+Do not try to run webserver.py once webserver.sh has been started.
+
