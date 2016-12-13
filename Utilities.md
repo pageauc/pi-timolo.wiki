@@ -67,7 +67,7 @@ To just check status execute command with no parameters
 
     ./webserver.sh
 
-Do not try to run webserver.py once webserver.sh has been started.
+Do not try to run webserver.py once webserver.sh has been started or you will get an error.
 
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
