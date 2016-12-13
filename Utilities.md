@@ -51,7 +51,7 @@ Note: This will not run in the background so and will stop if the terminal sessi
     ./webserver.py
 
 On another computer open a web browser and access the rpi web server 
-by entering the RPI's IP address and port in the URL box of the browser.  Eg.  http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel
+by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel
 
 ### webserver.sh
 This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
@@ -72,7 +72,7 @@ Of course if you want more than one webserver.py you can make a copy of webserve
 
     cp webserver.py webserver_1.py
 
-You can then edit it to set a different socket and folder so you can have two or more webserver processes running.  Of course you would have to copy and edit a complementary webserver.sh script.
+You can then edit it to set a different socket eg 8081 and folder so you can have two or more webserver processes running.  Of course you would have to copy and edit a complementary webserver.sh script to run it as a background process.
 
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
