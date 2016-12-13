@@ -29,7 +29,7 @@ Use nano editor to add a new entry just before the exit 0 per the following. The
     /home/pi/pi-timolo/pi-timolo.sh start
     exit 0
 
-To stop the background pi-timolo.py then at in a logged in ssh or terminal session
+To stop the background pi-timolo.py program.  At a logged in ssh or terminal session
 
     cd ~/pi-timolo
     ./pi-timolo.sh stop
