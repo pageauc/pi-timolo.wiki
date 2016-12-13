@@ -52,7 +52,9 @@ To customize settings, edit (eg nano) the webserver.py script to change variable
     ./webserver.py
 
 Note: This will not run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
-On another computer open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel and it will be displayed in the right side panel.
+
+####To access the webserver
+On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel and it will be displayed in the right side panel.
 
 ### webserver.sh
 This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
