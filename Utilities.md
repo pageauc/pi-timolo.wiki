@@ -14,9 +14,8 @@ See [Detailed instructions here](https://github.com/pageauc/pi-timolo/wiki/How-t
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
 
-    ./pi-timolo.sh
-
-press enter to return to terminal session prompt.  
+    ./pi-timolo.sh start
+ 
 Alternatively pi-timolo.sh can also be setup to run on automatically when the RPI is booted up.  This is done
 by using nano editor to add an entry in the /etc/rc.local per the following
 
@@ -27,11 +26,19 @@ Use nano editor to add a new entry just before the exit 0 per the following. The
     #
     # By default this script does nothing.
 
-    /home/pi/pi-timolo/pi-timolo.sh
+    /home/pi/pi-timolo/pi-timolo.sh start
     exit 0
- 
- 
-See detailed [Run on Boot instrucions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
+
+To stop the background pi-timolo.py then at in a logged in ssh or terminal session
+
+    cd ~/pi-timolo
+    ./pi-timolo.sh stop
+
+or to check status
+
+    ./pi-timolo
+   
+See detailed [Run on Boot instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
