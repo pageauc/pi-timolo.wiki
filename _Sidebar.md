@@ -6,6 +6,7 @@
 * [Customize Configuration](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)  
 * [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+* [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)  
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities) 
