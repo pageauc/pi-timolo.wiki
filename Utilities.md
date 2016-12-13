@@ -67,7 +67,12 @@ To just check status execute command with no parameters
 
     ./webserver.sh
 
-Do not try to run webserver.py once webserver.sh has been started or you will get an error.
+Do not try to run webserver.py once webserver.sh has been started in the background or you will get a socket.error address already in use message.   
+Of course if you want more than one webserver.py you can make a copy of webserver.py eg
+
+    cp webserver.py webserver_1.py
+
+You can then edit it to set a different socket and folder so you can have two or more webserver processes running.
 
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
