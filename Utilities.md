@@ -72,7 +72,7 @@ Of course if you want more than one webserver.py you can make a copy of webserve
 
     cp webserver.py webserver_1.py
 
-You can then edit it to set a different socket and folder so you can have two or more webserver processes running.
+You can then edit it to set a different socket and folder so you can have two or more webserver processes running.  Of course you would have to copy and edit a complementary webserver.sh script.
 
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
