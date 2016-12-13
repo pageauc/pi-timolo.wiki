@@ -7,7 +7,7 @@ To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
     
 Add the following command just before the exit 0 command
 
-    /home/pi/pi-timolo/pi-timolo.sh
+    /home/pi/pi-timolo/pi-timolo.sh start
     
 ctrl-x y to save and exit nano editor
 
@@ -19,6 +19,12 @@ successfully saved to your motion or timelapse folder.
 Login and check if pi-timolo.sh is running by executing
 
     cd ~/pi-timolo
-    ./pi-timolo.sh    
+    ./pi-timolo.sh 
+
+To stop the pi-timolo background task.
+
+    cd ~/pi-timolo
+    ./pi-timolo.sh stop 
+
 
 Trouble shoot problems as required.
