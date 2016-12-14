@@ -45,7 +45,7 @@ Uses gdrive to push (sync) local files to a folder on the users google drive. Th
 See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
 
 ### webserver.py
-This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder will open a new browser tab.  The original tab will stay open.  There is no backward navigation so close tab when you are done or switch between directory tabs as desired.
+This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between directory tabs as desired.
 
 To customize settings, edit (eg nano) the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. From a console terminal session run the webserver.py per the following command.   
 
