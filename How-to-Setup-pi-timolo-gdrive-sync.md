@@ -106,7 +106,14 @@ Add example crontab entry per below then save and exit nano using ctrl-x y
 
     */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
 
-Note: You must have 
+Note: If sync.sh runs from console but not as a crontab send output to a log file
+for diagnosing any issues. eg
+
+    */5 * * * * /home/pi/pi-timolo/sync.sh >/home/pi/pi-timolo/sync.log
+
+Change back to default once issue is found.  Problems can occur if there is
+an issue with gdrive.
+
 ### Download or Compile gdrive from Source
 
 gdrive 3.8.1 is included with pi-timolo but you can
