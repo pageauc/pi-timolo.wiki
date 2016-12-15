@@ -49,7 +49,8 @@ If you have multiple cameras syncing to google drive
 it is advised to change the motion folder name to something unique.  You will
 also need to change the config.py motionDir= setting and sync.sh accordingly.
      
-Verify the config.py has the motion setting
+Important: Verify the config.py has the motion setting to allow triggering
+of the sync.sh process.
 
     createLockFile = True
 
@@ -105,6 +106,7 @@ Add example crontab entry per below then save and exit nano using ctrl-x y
 
     */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
 
+Note: You must have 
 ### Download or Compile gdrive from Source
 
 gdrive 3.8.1 is included with pi-timolo but you can
