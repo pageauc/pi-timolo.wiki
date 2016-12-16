@@ -64,10 +64,13 @@ and activate motion to create images and a new pi-timolo.sync file.
 Run sync.sh script to test google drive syncing with specified local folder
 default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 
-    sudo ./sync.sh
+    cd ~/pi-timolo
+    ./sync.sh
  
 The sync.sh script will perform the following
  
+- Verify source and destination folders exists.  Creates a matching google drive folder if not found.
+- Checks if FILES_TO_SYNC= script variable value exists eg *jpg  Exits if no match found.
 - Checks if gdrive is already running. Runs gdrive only if it is not already running to avoid spawning multiple instances
 - Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes.
 (edit the sync.sh script if you need a different time to kill time period).
@@ -75,7 +78,7 @@ The sync.sh script will perform the following
 otherwise it exits without attempting to resolve google drive files with specified local folder.
 - Runs a gdrive push to sync local folder with the specified google drive subfolder. Only changed and new files are transferred.
 - Reports if gdrive sync was successful or reports errors were encountered 
-- Optionally reboots system if pi-timolo.py is not running. I use this for headless remote operation.
+- Optionally reboots system if script force_reboot=true variable is set and pi-timolo.py is not running. I use this for headless remote operation.
  
 ### How to Customize Operation of sync.sh 
 If you need to sync another folder you will need to edit the sync.sh (ver 1.9) script using nano
