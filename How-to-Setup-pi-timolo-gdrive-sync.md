@@ -69,7 +69,7 @@ default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
  
 The sync.sh script will perform the following
  
-- Verify source and destination folders exists.  Creates a matching google drive folder if not found.
+- Verify source and destination folders exists.  Source folder must exist but will create a matching google drive folder if not found.
 - Checks if FILES_TO_SYNC= script variable value exists eg *jpg  Exits if no match found.
 - Checks if gdrive is already running. Runs gdrive only if it is not already running to avoid spawning multiple instances
 - Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes.
