@@ -3,7 +3,7 @@
 ### webserver.py
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
 
-The webserver is installed as part of the pi-timolo project but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.
+The webserver utility is automatically installed as part of the pi-timolo project but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.  You can modify the folder name or change to an existing folder if you wish.
 
     cd ~
     makedir webserver
