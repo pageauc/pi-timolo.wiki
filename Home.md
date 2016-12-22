@@ -7,11 +7,11 @@
 * [Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How to View Images via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) 
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
+* [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [Mount USB External Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
-* [How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)
-* [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)   
+* [How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)   
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
 
