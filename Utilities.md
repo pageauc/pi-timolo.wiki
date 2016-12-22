@@ -47,16 +47,18 @@ See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/p
 ### webserver.py
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
 
+####Edit Settings
 To customize settings, edit (eg nano) the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. per script variable comments.    
 Note: The web_server_root can be a older path relative to the location of webserver.py (eg motion or motion/cam1) or a full path eg (/home/pi/pi-timolo/motion/cam1)
 
+####Test webserver
 To test settings, access the RPI via SSH or Desktop terminal session and change directory to the location of the webserver.py (default is /home/pi/pi-timolo) and start the webserver per the following command.  Make sure there are more than two jpg files in the web_server_root folder.   
 
     ./webserver.py
 
 Note: This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
 
-####To access the webserver
+####How To Access the webserver
 On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.  Note - The page defaults to refresh every 60 seconds.  To view an image select an image url on right side panel and it will be displayed in the right side panel.
 
 ### webserver.sh
