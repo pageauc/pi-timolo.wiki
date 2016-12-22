@@ -53,6 +53,8 @@ Note - The page defaults to refresh every 120 seconds.  To view an image select 
 ####Accessing Other File Types
 Although this was mainly developed to view jpg files, it can be setup as a normal local area network web server to view other file types or download unrecognized file types. If you have an index.html then no right pane is displayed and the index.html takes up the whole page. If you create a folder and put txt, html (no index.html) or other similar files in the folder, then you can create a sub web server.  When you click on the folder the list of files is displayed. html files only seem to work locally, no access to internet. You could use this for looking at txt, html or other types of files besides jpg.  I have not tried javascript yet.
 
+####IMPORTANT: This is an insecure web server for use on a local secure network so caution is advised.
+
 ### webserver.sh
 This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
 
