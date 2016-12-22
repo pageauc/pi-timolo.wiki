@@ -3,6 +3,16 @@
 ### webserver.py
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
 
+The webserver is installed as part of the pi-timolo project but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.
+
+    cd ~
+    makedir webserver
+    cd webserver
+    wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
+    wget -O webserver.sh https://raw.github.com/pageauc/pi-timolo/master/source/webserver.sh  
+    chmod +x webserver.py
+    chmod +x webserver.sh
+
 ####Edit Settings
 To customize settings, edit (eg nano) the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. per script variable comments.    
 Note: The web_server_root can be a older path relative to the location of webserver.py (eg motion or motion/cam1) or a full path eg (/home/pi/pi-timolo/motion/cam1)
