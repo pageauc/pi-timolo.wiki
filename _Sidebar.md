@@ -9,7 +9,7 @@
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)  
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
-* [How to View Images via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
+* [View Images via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities) 
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)   
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
