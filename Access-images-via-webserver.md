@@ -15,6 +15,25 @@ To test settings, access the RPI via SSH or Desktop terminal session and change 
 
     ./webserver.py
 
+See if there are any error messages in the webserver.py console.  Note you cannot ctrl-c or end the terminal session when this is running since it will stop the webserver port from opening.  The webserver should be accessible on a web browser via the ip and specified port and web activity will be shown in the console or terminal session that is running pi-timolo.py.  It appears that nothing else is using port 8080.  You could always try another port eg 8081, 8090 or similar 
+
+Open a second terminal session and type
+
+    pgrep -f webserver,py
+
+to check if the webserver.py started OK.  A pid number will be returned if it is running OK. pgrep -f parameter looks at the complete command since the primary command is python and webserver.py is a parameter.  You can always do a 
+
+    ps -ef 
+
+to see all processes and look for python webserver.py
+
+If webserver.py fails then review the error message, correct the problem and try again.  Usually it would be a misconfigured variable setting in webserver.py.  Use nano to edit webserver.py file variables if that is the problem.
+Also make sure you are Not running under python3.  I get a ImportError: No module named 'SocketServer' error if I try to run python3 webserver.py
+
+If ./webserver.py appears to run OK then the problem may be with the network, router of a windows firewall setting, Etc.  It may be possible that another machine has the same IP address as the RPI.  This can sometimes happen if you configure a fixed IP address in the same range as the router DHCP scope. I have actually had this problem on a network.  I usually run fring on my ipod to check ip and hosts on my network since I have some devices with fixed IP's and also the router will sometimes change a DHCP ip address for one of my RPI's that I am trying to SSH, filezilla, mobaxterm or VNC to.
+
+Other than a port being blocked (by RPI, Browser, OS firewall, or used by another process, misconfigured webserver.py variable, permissions or network issue that is the only things I can think of.  I have run this on quite a few RPI's with different Raspbian versions and hardware vintages without problem.
+
 Note: This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
 
 ####How To Access the webserver
