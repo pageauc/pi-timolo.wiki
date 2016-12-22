@@ -8,6 +8,10 @@ To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
 Add the following command just before the exit 0 command
 
     /home/pi/pi-timolo/pi-timolo.sh start
+
+or optionally start the webserver on boot as well
+
+    /home/pi/pi-timolo/webserver.sh start
     
 ctrl-x y to save and exit nano editor
 
