@@ -9,6 +9,7 @@
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
+* [How to Automate gdrive with sync.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
 * [Mount USB External Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)   
