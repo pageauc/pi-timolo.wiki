@@ -10,7 +10,6 @@ The folder location can be changed by editing pi-timolo.py and sync.sh variables
 sync.sh Can also be re purposed to sync files other than pi-timolo images.
 
 ###How to Run sync.sh
-
 Run sync.sh script to test google drive syncing with specified local folder default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 
     cd ~/pi-timolo
@@ -28,11 +27,8 @@ Verify source and destination folders exists. Source folder must exist but will 
 * Optionally checks if pi-timolo is running and restarts or reboots system if script force_reboot=true variable is set and pi-timolo.py is not running. I use this for headless remote operation.  
 * Optionally check for a google drive config.py file and remotely update and restart pi-timolo.  This is handy for managing a camera settings remotely.   
 
-
-
 ###How to Customize Operation of sync.sh
-
-If you need to sync another folder you will need to edit the sync.sh (ver 1.9) script using nano
+If you need to sync another folder you will need to edit the sync.sh script using nano editor or similar
 
 cd ~/pi-timolo
 nano sync.sh
@@ -63,23 +59,32 @@ IMPORTANT - The latest version of sync.sh has better error checking. If a matchi
 Suggest you run sync.sh script from a crontab every 5 minutes or so.
 
 ###How to setup crontab to schedule sync.sh
-Add appropriate line to crontab using command
+Edit the user or sudo crontab using command.  (use of sudo is optional)
 
-sudo crontab -e
+    sudo crontab -e
+
 Add example crontab entry per below then save and exit nano using ctrl-x y
 
-*/5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
+    */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
+
 Note: If sync.sh runs from console but not as a crontab send output to a log file for diagnosing any issues. eg
 
-*/5 * * * * /home/pi/pi-timolo/sync.sh >/home/pi/pi-timolo/sync.log
-Change back to default once issue is found. Problems can occur if there is an issue with gdrive.
+    */5 * * * * /home/pi/pi-timolo/sync.sh >/home/pi/pi-timolo/sync.log
+
+Change back to default once issue is resolved. Problems can occur if there is an issue with gdrive, Internet configuration or misconfigured variable setting(s).
 
 ###How to Manage sync for multiple Raspberry Pi's
 If you have multiple cameras on different Raspberry Pi computerssyncing to google drive it is advised to change the motion folder name to something unique. You will also need to change the config.py motionDir= setting and sync.sh accordingly.
 
 Important: Verify the config.py has the motion setting to allow triggering of the sync.sh process.
 
-###pi-timolo.py syncLockFile
+###Enable pi-timolo.py syncLockFile
+Use the config.py file using nano editor
+
+    cd ~/pi-timolo
+    nano config.py
+
+then change motion setting variable per below.  ctrl-x y to save change
 
     createLockFile = True
 
