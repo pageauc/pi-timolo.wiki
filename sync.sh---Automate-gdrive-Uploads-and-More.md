@@ -1,7 +1,9 @@
 ##sync.sh - Automate gdrive uploads and More
 
 ###Introduction
-sync.sh uses gdrive program to push (sync) local files to a folder on the users google drive.The default folder is 
+sync.sh uses gdrive program to push (sync) local files to a folder on the users google drive. For details on setting up gdrive security see https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync
+
+The default folder in config.py and sync.sh is  
  
     ~/pi-timolo/motion
 
@@ -17,7 +19,8 @@ Run sync.sh script to test google drive syncing with specified local folder defa
 
 The sync.sh script will perform the following
 
-Verify source and destination folders exists. Source folder must exist but will create a matching google drive folder if not found.
+Local Source folder will be created by pi-timolo.py if it does not exist.  The Remote Destination folder on google drive will be created by sync.sh if it does not exist. see sync.sh script for details
+sync.sh will perform the following operations
 * Checks if FILES_TO_SYNC= script variable value exists eg *jpg Exits if no match found.  
 * Checks if gdrive is already running. Runs gdrive only if it is not already running to avoid spawning multiple instances  
 * Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes. (edit the sync.sh script if you need a different time to kill time period).  
