@@ -3,9 +3,9 @@
 ###Introduction
 sync.sh uses gdrive program to push (sync) local files to a folder on the users google drive.The default folder is 
  
-    ~/pi-timolo/motion and can be changed by editing pi-timolo.py and sync.sh variables.    
+    ~/pi-timolo/motion
 
-For more details see section below - How to Customize Operation of sync.sh 
+The folder location can be changed by editing pi-timolo.py and sync.sh variables (they must match each other). For more details see section below - How to Customize Operation of sync.sh 
 
 sync.sh Can also be re purposed to sync files other than pi-timolo images.
 
