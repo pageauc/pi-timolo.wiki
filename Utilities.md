@@ -40,6 +40,9 @@ or to check status
    
 See detailed [Run on Boot instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
+### webserver.py and webserver.sh
+for detailed instructions see https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver
+
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
 See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
