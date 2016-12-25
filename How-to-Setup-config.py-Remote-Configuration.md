@@ -1,7 +1,7 @@
 ##How to Setup config.py Remote Configuration
 
 ### Prerequisites
-Before doing the steps in this wiki make sure that you have successfully performed and configured file gdrive security and file synchronization per 
+Before doing the steps in this wiki section, make sure that you have successfully performed and configured file gdrive security and file synchronization per 
  
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [How to Automate gdrive with sync.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
