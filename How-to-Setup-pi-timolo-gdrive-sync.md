@@ -1,4 +1,4 @@
-### How to sync local files to google drive
+### How to Sync Local Files to Users Google Drive
 gdrive 0.3.8.1 is included with pi-timolo but you can
 optionally install gdrive binary from github source see release notes here.
 https://github.com/odeke-em/drive/releases. See Download or Compile gdrive from Source
