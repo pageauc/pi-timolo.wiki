@@ -66,56 +66,10 @@ default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 
     cd ~/pi-timolo
     ./sync.sh
- 
-The sync.sh script will perform the following
- 
-- Verify source and destination folders exists.  Source folder must exist but will create a matching google drive folder if not found.
-- Checks if FILES_TO_SYNC= script variable value exists eg *jpg  Exits if no match found.
-- Checks if gdrive is already running. Runs gdrive only if it is not already running to avoid spawning multiple instances
-- Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes.
-(edit the sync.sh script if you need a different time to kill time period).
-- Optionally Looks for a pi-timolo.sync file created by pi-timolo.py indicating there are new files to sync
-otherwise it exits without attempting to resolve google drive files with specified local folder.
-- Runs a gdrive push to sync local folder with the specified google drive subfolder. Only changed and new files are transferred.
-- Reports if gdrive sync was successful or reports errors were encountered 
-- Optionally reboots system if script force_reboot=true variable is set and pi-timolo.py is not running. I use this for headless remote operation.
- 
-### How to Customize Operation of sync.sh 
-If you need to sync another folder you will need to edit the sync.sh (ver 1.9) script using nano
 
-    cd ~/pi-timolo
-    nano sync.sh
+for Information on customizing sync.sh see https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More    
+Suggest you run sync.sh script from a crontab every 5 minutes or so per details in link above.  
 
-Edit the following variables as required
-
-    SYNC_DIR=motion # folder location of files to sync
-    FILES_TO_SYNC='*.jpg' # Set the type of files to sync * for all
-    CHECK_FOR_SYNC_FILE=true # true if using pi-timolo sync file otherwise set to false
-    SYNC_FILE_PATH=$DIR/pi-timolo.sync # name of pi-timolo sync lock filename
-    FORCE_REBOOT=false # true to reboot if pi-timolo not running otherwise set to false
-
-ctr-x y to save changes to sync.sh
-
-* IMPORTANT - ver 1.9 of sync.sh has better error checking.  If a matching remote folder does
-not exist it will be created.  Please review bash script code for details. 
-
-Suggest you run sync.sh script from a crontab every 5 minutes or so.  
-
-Add appropriate line to crontab using command
-
-    sudo crontab -e
-
-Add example crontab entry per below then save and exit nano using ctrl-x y
-
-    */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
-
-Note: If sync.sh runs from console but not as a crontab send output to a log file
-for diagnosing any issues. eg
-
-    */5 * * * * /home/pi/pi-timolo/sync.sh >/home/pi/pi-timolo/sync.log
-
-Change back to default once issue is found.  Problems can occur if there is
-an issue with gdrive.
 
 ### Download or Compile gdrive from Source
 
