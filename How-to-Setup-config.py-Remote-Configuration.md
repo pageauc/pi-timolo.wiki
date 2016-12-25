@@ -1,4 +1,14 @@
 ##How to Setup config.py Remote Configuration
+
+### Prerequisites
+Before doing the steps in this wiki make sure that you have successfully performed and configured file gdrive security and file synchronization per 
+ 
+* [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
+* [How to Automate gdrive with sync.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
+
+Make sure to test and verify remote file sync of image files is working OK
+
+### Edit sync.sh variables
 sync.sh can remotely manage config.py variable settings file for pi-timolo.py via gdrive and your google drive.  This allows changing config.py settings on your google drive and remotely updating the camera.  This is useful if you have a camera that is in a remote location.  Note the camera must have an internet connection for this to work.
 
 Edit sync.sh using nano editor (or similar)
