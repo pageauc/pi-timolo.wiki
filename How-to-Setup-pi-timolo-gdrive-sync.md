@@ -10,8 +10,7 @@ and you are using a SSH terminal session logged into your Raspberry Pi computer.
 for additional details see https://github.com/odeke-em/drive
 From a windows PC that has the Chrome browser installed and logged into your google account eg gmail.
 
-    cd ~
-    cd pi-timolo
+    cd ~/pi-timolo
     gdrive init
     
 - command above will display a long url in the RPI SSH session.
@@ -24,15 +23,15 @@ From a windows PC that has the Chrome browser installed and logged into your goo
 - Use left mouse to highlight security code then right click and copy
 - Return to RPI SSH session and right click gdrive init prompt to paste security code
 - Press enter to accept code. If OK no errors will be displayed. 
-A hidden .gd subfolder will be created in the pi-timolo folder.
-.gd contains gdrive security files. For syncing purposes the pi-timolo folder
+
+If successful the procedure above will create a hidden ~/pi-timolo/.gd subfolder. It will be created as a hidden folder in the pi-timolo folder. .gd folder contains gdrive security files. For syncing purposes the pi-timolo folder
 will be considered as root.
 
-To see the hidden files and folders
+To see the hidden .gd files and folders
 
-    cd ~
-    cd pi-timolo
+    cd ~/pi-timolo
     ls -al
+    ls -al ./.gd
 
 To list gdrive help type gdrive command with no parameters
 
@@ -45,9 +44,8 @@ either command will work
     gdrive list
     gdrive ls
 
-If you have multiple cameras syncing to google drive
-it is advised to change the motion folder name to something unique.  You will
-also need to change the config.py motionDir= setting and sync.sh accordingly.
+If you have multiple raspberry pi computers running pi-timolo and syncing to google drive, it is advised that you change the motion folder name to something unique or alternatively create a unique subfolder name in the motion folder. You will
+also need to change the config.py motionDir= setting and sync.sh folder variables to be the same.
      
 Important: Verify the config.py has the motion setting to allow triggering
 of the sync.sh process.
