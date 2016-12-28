@@ -13,8 +13,8 @@ sync.sh Can also be re purposed to sync files other than pi-timolo images.
 
 ### Alternatives (DropBox)
 
-If you would like to copy files to a DropBox folder then more information can be found here.
-[How to use DropBox with Raspberry Pi](http://raspi.tv/2013/how-to-use-dropbox-with-raspberry-pi)
+If you would like to copy files to a DropBox folder then more information can be found here.   
+[How to use DropBox with Raspberry Pi](http://raspi.tv/2013/how-to-use-dropbox-with-raspberry-pi)   
 Also see [GitHub Project](https://github.com/andreafabrizi/Dropbox-Uploader)
 
 
