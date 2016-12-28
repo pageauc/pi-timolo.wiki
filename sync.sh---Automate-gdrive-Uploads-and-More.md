@@ -11,6 +11,13 @@ The folder location can be changed by editing pi-timolo.py and sync.sh variables
 
 sync.sh Can also be re purposed to sync files other than pi-timolo images.
 
+### Alternatives (DropBox)
+
+If you would like to copy files to a DropBox folder then more information can be found here.
+[How to use DropBox with Raspberry Pi](http://raspi.tv/2013/how-to-use-dropbox-with-raspberry-pi)
+Also see [GitHub Project](https://github.com/andreafabrizi/Dropbox-Uploader)
+
+
 ###How to Run sync.sh
 Run sync.sh script to test google drive syncing with specified local folder default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 
