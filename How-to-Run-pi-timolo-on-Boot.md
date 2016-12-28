@@ -24,7 +24,7 @@ successfully saved to your motion or timelapse folder.
 
 Login and check if pi-timolo.sh and or webserver is running or verify they are running under pi user
 
-    ps -ef | grep python
+    ps -ef | grep python | grep -v grep
 
 To stop the pi-timolo and or webserver background task.
 
