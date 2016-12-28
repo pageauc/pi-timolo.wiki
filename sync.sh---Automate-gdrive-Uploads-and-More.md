@@ -17,7 +17,7 @@ If you would like to copy files to a DropBox folder then more information can be
 [How to use DropBox with Raspberry Pi](http://raspi.tv/2013/how-to-use-dropbox-with-raspberry-pi)   
 Also see More info at [GitHub dropbox-uploader.sh Project Repo](https://github.com/andreafabrizi/Dropbox-Uploader)
 
-Note: You will need to add/modify pi-timolo project to implement the dropbox-uploader.sh alternative.  Raise github issue and if there is enough support I will look at including this alternative as part of the pi-timolo project.
+Note: You will need to add/modify pi-timolo project to implement the dropbox-uploader.sh alternative.  Raise a github issue and if there is enough support I will look at including this alternative as part of the pi-timolo project.
 
 ###How to Run sync.sh
 Run sync.sh script to test google drive syncing with specified local folder default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
