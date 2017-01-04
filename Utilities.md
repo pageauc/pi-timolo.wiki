@@ -58,6 +58,14 @@ It is highly recommended that you keep the motionVideoTimer setting to 10 or 20 
 
 Note the most recent video will not be processed by convid.sh since it may be in the process of being written.  This should not be an issue since usually if there is motion more than one incident will be recorded.  When another video is created it will become the most recent and the previous one will be processed.
 
+You can run this script in a crontab
+
+    crontab -e
+
+add the following line to the bottom of the crontab file to execute convid.sh once every minute (edit if required)
+
+    */1 * * * * /home/pi/pi-timolo/convid.sh > /dev/null
+
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
 For [details see makemovie.sh code here](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
