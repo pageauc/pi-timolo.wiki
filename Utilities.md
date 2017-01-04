@@ -52,8 +52,8 @@ This utility will convert h264 files to mp4 format using MP4Box utility that is 
 
 To enable pi-timolo video mode edit /home/pi/pi-timolo/config.py and change the following variable(s)
 
-    motionVideoOn = True     # If set to True then video clip is taken rather than image
-    motionVideoTimer = 10    # Number of seconds of video clip to take if Motion Detected default=10
+    motionVideoOn = True     # if True then video clip is taken rather than image
+    motionVideoTimer = 10    # Seconds of video recorded if Motion Detected default=10
 
 It is highly recommended that you keep the motionVideoTimer setting to 10 or 20 seconds.  This will reduce browser download time and also save disk space. Normally when there is motion more than one video will be generated.  Motion detected is disabled while video is being recorded so setting a short duration enables motion detection faster.  
 
