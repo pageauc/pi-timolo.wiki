@@ -62,7 +62,7 @@ You can run this script in a crontab
 
     crontab -e
 
-add the following line to the bottom of the crontab file to execute convid.sh once every minute (edit if required)
+add the following line to the bottom of the crontab file to execute convid.sh once every minute. This can be changed if you wish eg */2 is every two minutes Etc..
 
     */1 * * * * /home/pi/pi-timolo/convid.sh > /dev/null
 
