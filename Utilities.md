@@ -66,6 +66,12 @@ add the following line to the bottom of the crontab file to execute convid.sh on
 
     */1 * * * * /home/pi/pi-timolo/convid.sh > /dev/null
 
+TIP -  If you wish to join two videos (must be compatible) use command similar to below
+
+    MP4Box -cat file1.mp4 -cat file2.mp4 -new outfile.mp4
+
+You will need to write a script to concatenate a series of files
+
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
 For [details see makemovie.sh code here](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
