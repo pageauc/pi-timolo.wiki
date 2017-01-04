@@ -50,7 +50,8 @@ See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/p
 ### convid.sh
 This utility will convert h264 files to mp4 format using MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script.  The default is to process h264 files in the /home/pi/pi-timolo/motion folder Edit the script variables to suit your situation.  You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be viewed using webserver.sh. 
 
-To enable pi-timolo video mode edit /home/pi/pi-timolo/config.py and change the following variable(s) 
+To enable pi-timolo video mode edit /home/pi/pi-timolo/config.py and change the following variable(s)
+
     motionVideoOn = False      # If set to True then video clip is taken rather than image
     motionVideoTimer = 10      # Number of seconds of video clip to take if Motion Detected default=10
 
