@@ -102,16 +102,19 @@ IMPORTANT - There is an option to delete source files after encoding.  Per code 
 For Details see GitHub Code here [makemovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
 
 ### makedailymovie.sh
-Similar to make movie but creates mp4 or avi movies in a local folder and after encoding moves the movie to a final destination folder. This is designed to accommodate the situation where you want the movie destination on a remote share and avoids problems with encoding across a network.  This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie folder. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified final folder_destination that can be local or network.      
+Similar to make movie but creates mp4 or avi movies in a local folder and after encoding moves the movie to a final destination folder. This is designed to accommodate the situation where you want the movie destination on a remote share and avoids problems with encoding across a network.  This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie folder. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified final folder_destination that can be local or network.  
+
+See detailed wiki instructions regarding creating network and device mounts here 
+* [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+* [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
+    
 For Details see Github code here [makedailymovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makedailymovie.sh)
 
 ### mvleavelast.sh
 This script will move files from the local SD card images folder to a remote network share mount excluding the most recent file since it still might be updating.  This avoids a pi-timolo.py crash  
 Note KODI (xbmc) in the example below is a folder mounted on a remote disk drive share.  You can mount the external share by adding the appropriate entry to the /etc/fstab   
-See detailed wiki instructions regarding creating network and device mounts here 
-* [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
-* [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
-* [mvleavelast.sh code](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
+
+For Details see Github Code here  [mvleavelast.sh code](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
 
 ### myip.sh
 Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command. Usage from ssh or terminal shell
