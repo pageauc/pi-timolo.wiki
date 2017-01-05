@@ -4,7 +4,7 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)  
 * [Customize Configuration](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) 
-* [View Images via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
+* [View Files via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot) 
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
 * [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
