@@ -50,12 +50,17 @@ See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/p
 ### convid.sh
 This utility will convert h264 files to mp4 format using MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script.  The default is to process h264 files in the /home/pi/pi-timolo/motion folder Edit the script variables to suit your situation.  You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
 
-To enable pi-timolo video mode edit /home/pi/pi-timolo/config.py and change the following variable(s)
+To enable pi-timolo video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
 
     motionVideoOn = True     # if True then video clip is taken rather than image
     motionVideoTimer = 10    # Seconds of video recorded if Motion Detected default=10
 
-It is highly recommended that you keep the motionVideoTimer setting to 10 or 20 seconds.  This will reduce browser download time and also save disk space. Normally when there is motion more than one video will be generated.  Motion detected is disabled while video is being recorded so setting a short duration enables motion detection faster.  
+It is highly recommended that you keep the motionVideoTimer setting a short duration Eg 5 to 20 seconds.  This will reduce browser download time and also save disk space. Normally when there motion is detected, more than one video will be generated.  Motion detection is disabled while video is being recorded so setting a short duration enables motion detection faster. 
+
+To reduce video file sizes you can reduce the video resolution by editing the following config.py settings
+
+    imageWidth = 1024          # Full Size Image Width in px  default=1024
+    imageHeight = 768          # Full Size Image Height in px default=768 
 
 Note the most recent video will not be processed by convid.sh since it may be in the process of being written.  This should not be an issue since usually if there is motion more than one incident will be recorded.  When another video is created it will become the most recent and the previous one will be processed.
 
