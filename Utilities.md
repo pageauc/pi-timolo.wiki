@@ -9,7 +9,7 @@ Select ssh(Putty) window then mouse right click, paste.  The command should down
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
 
-See [Detailed instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
+See [Detailed wiki instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
@@ -46,7 +46,7 @@ for detailed instructions see https://github.com/pageauc/pi-timolo/wiki/Access-i
 
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
-See [instructions here on How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
+See Detailed wiki Instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync).
 
 ### convid.sh
 This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. Edit the convid.sh script variables to suit.  You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
