@@ -16,7 +16,7 @@ This is a bash script that launches pi-timolo.py as a background task.  It can b
 
     ./pi-timolo.sh start
  
-Alternatively pi-timolo.sh can also be setup to run on automatically when the RPI is booted up.  This is done
+Alternatively pi-timolo.sh can be setup to run as a automatically when the RPI is booted up.  This is done
 by using nano editor to add an entry in the /etc/rc.local per the following
 
     sudo nano /etc/rc.local
