@@ -41,7 +41,7 @@ or to check status
 See detailed [Run on Boot instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### webserver.py and webserver.sh
-This is a single file stand alone webserver that needs minimal or no setup.  Variables are contained in the script and allows customization of webserver display and other settings.  This can be used to remotely view image or video files from a web browser on another computer on the network.
+This is a single file stand alone webserver that needs minimal or no setup. This webserver can be used to remotely view images, video, document, Etc. files from other (LAN) network connected computers using a web browse. Directory links to files and subfolders are dynamically created and displayed in a right side listing that can be arranged and sorted via variables.  Variables are contained in the script and allow customization of webserver display and configuration settings.  
 for detailed instructions see https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver
 
 ### sync.sh
