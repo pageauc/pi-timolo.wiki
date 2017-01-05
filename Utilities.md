@@ -108,7 +108,7 @@ For Details see Github code here [makedailymovie.sh](https://github.com/pageauc/
 ### mvleavelast.sh
 This script will move files from the local SD card images folder to a remote network share mount excluding the most recent file since it still might be updating.  This avoids a pi-timolo.py crash  
 Note KODI (xbmc) in the example below is a folder mounted on a remote disk drive share.  You can mount the external share by adding the appropriate entry to the /etc/fstab   
-See detailed wiki instructions here 
+See detailed wiki instructions regarding creating network and device mounts here 
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [mvleavelast.sh code](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
