@@ -16,17 +16,18 @@ This is a bash script that launches pi-timolo.py as a background task.  It can b
 
     ./pi-timolo.sh start
  
-Alternatively pi-timolo.sh can be setup to run as a automatically when the RPI is booted up.  This is done
+Alternatively pi-timolo.sh can be setup to automatically run when the RPI is booted up.  This is done
 by using nano editor to add an entry in the /etc/rc.local per the following
 
     sudo nano /etc/rc.local
 
 Use nano editor to add a new entry just before the exit 0 per the following. Then ctrl-x y to save
 
+To run as pi user
+
     #
     # By default this script does nothing.
-
-    /home/pi/pi-timolo/pi-timolo.sh start
+    su pi -c "nohup /home/pi/pi-timolo/pi-timolo.sh start >/dev/null 2>&1 &"
     exit 0
 
 To stop the background pi-timolo.py program.  At a logged in ssh or terminal session
@@ -36,13 +37,13 @@ To stop the background pi-timolo.py program.  At a logged in ssh or terminal ses
 
 or to check status
 
-    ./pi-timolo
+    ./pi-timolo.sh
    
-See detailed [Run on Boot instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
+See detailed wiki Instruction here [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### webserver.py and webserver.sh
 This is a single file stand alone webserver that needs minimal or no setup. This webserver can be used to remotely view images, video, document, Etc. files from other (LAN) network connected computers using a web browse. Directory links to files and subfolders are dynamically created and displayed in a right side listing that can be arranged and sorted via variables.  Variables are contained in the script and allow customization of webserver display and configuration settings.  
-for detailed instructions see https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver
+see detailed wiki instructions here [How to Access files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
 
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
