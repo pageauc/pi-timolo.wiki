@@ -102,7 +102,7 @@ IMPORTANT - There is an option to delete source files after encoding.  Per code 
 For Details see GitHub Code here [makemovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
 
 ### makedailymovie.sh
-Similar to make movie but creates mp4 or avi movies in a local folder and after encoding moves the movie to a final destination folder. This is designed to accommodate the situation where you want the movie destination on a remove share and avoids problems with encoding across a network.  This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified final folder_destination that can be local or network.      
+Similar to make movie but creates mp4 or avi movies in a local folder and after encoding moves the movie to a final destination folder. This is designed to accommodate the situation where you want the movie destination on a remote share and avoids problems with encoding across a network.  This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified final folder_destination that can be local or network.      
 For Details see Github code here [makedailymovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makedailymovie.sh)
 
 ### mvleavelast.sh
