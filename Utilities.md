@@ -89,8 +89,8 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 You will need to write a script to concatenate a series of files
 
 ### makemovie.sh
-This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
-For [details see makemovie.sh code here](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
+This creates a timelapse movie from motion or timelapse images. It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder (default is timelapse folder). Use nano editor to change script variables per your needs.   
+For code details see [makemovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
 
 ### makedailymovie.sh
 Similar to make movie but creates mp4 or avi movies with a unique date/time file names. This is designed to be run from a crontab and is written to work with external share or remote mount. default is local daily_movie. Movie is created in /home/pi/pi-timolo folder and can then be copied to specified folder_destination that can be local or network.    
