@@ -72,9 +72,15 @@ You can run this script in a crontab
 
 add the following line to the bottom of the crontab file to execute convid.sh once every minute. This can be changed if you wish eg */2 is every two minutes Etc..
 
+To run as pi user
+
+    */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh >/dev/null 2>&1"
+
+or to run as root (important new mp4 files will be owned by root)
+
     */1 * * * * /home/pi/pi-timolo/convid.sh > /dev/null
 
-TIP -  If you wish to join two videos (must be compatible) use command similar to below
+TIP -  To join two compatible videos (must be same resolution and framerate) use command similar to below
 
     MP4Box -cat file1.mp4 -cat file2.mp4 -new outfile.mp4
 
