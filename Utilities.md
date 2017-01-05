@@ -76,7 +76,7 @@ add the following line to the bottom of the crontab file to execute convid.sh on
 
 To run as pi user
 
-    */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh >/dev/null 2>&1"
+    */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh >/dev/null"
 
 or to run as root (important new mp4 files will be owned by root)
 
