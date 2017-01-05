@@ -9,7 +9,7 @@ Select ssh(Putty) window then mouse right click, paste.  The command should down
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
 
-See [Detailed wiki instructions here](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
+See Detailed wiki instructions here [How to Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
