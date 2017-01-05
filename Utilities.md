@@ -98,8 +98,11 @@ See [script code here for details](https://github.com/pageauc/pi-timolo/blob/mas
 
 ### mvleavelast.sh
 This script will move files from the local SD card images folder to a remote network share mount excluding the most recent file since it still might be updating.  This avoids a pi-timolo.py crash  
-Note xbmc in the example below is a folder mounted on a remote disk drive share.  You can mount the external share by adding the appropriate entry to the /etc/fstab   
-See [code here for details](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
+Note KODI (xbmc) in the example below is a folder mounted on a remote disk drive share.  You can mount the external share by adding the appropriate entry to the /etc/fstab   
+See detailed wiki instructions here 
+* [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+* [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
+* [mvleavelast.sh code](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
 
 ### myip.sh
 Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command. Usage from ssh or terminal shell
