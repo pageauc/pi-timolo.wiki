@@ -43,7 +43,7 @@ See detailed wiki Instruction here [How To Run on Boot](https://github.com/pagea
 
 ### webserver.py and webserver.sh
 This is a single file stand alone webserver that needs minimal or no setup. This webserver can be used to remotely view images, video, document, Etc. files from other (LAN) network connected computers using a web browse. Directory links to files and subfolders are dynamically created and displayed in a right side listing that can be arranged and sorted via variables.  Variables are contained in the script and allow customization of webserver display and configuration settings.  
-see detailed wiki instructions here [How to Access files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
+see detailed wiki instructions here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
 
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
