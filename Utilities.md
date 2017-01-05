@@ -62,6 +62,8 @@ To reduce video file sizes you can reduce the video resolution by editing the fo
     imageWidth = 1024          # Full Size Image Width in px  default=1024
     imageHeight = 768          # Full Size Image Height in px default=768 
 
+You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this.  Note: This will require a reasonably fast internet connection. To optimize you can reduce video resolution and recording time per recommendations above
+
 Note the most recent video will not be processed by convid.sh since it may be in the process of being written.  This should not be an issue since usually if there is motion more than one incident will be recorded.  When another video is created it will become the most recent and the previous one will be processed.
 
 You can run this script in a crontab
@@ -77,8 +79,6 @@ TIP -  If you wish to join two videos (must be compatible) use command similar t
     MP4Box -cat file1.mp4 -cat file2.mp4 -new outfile.mp4
 
 You will need to write a script to concatenate a series of files
-
-You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this.  Note: This will require a reasonably fast internet connection.
 
 ### makemovie.sh
 This creates a timelapse movie from images.  It uses avconv to create an mp4 or avi timelapse movie from jpg files in specified folder default (timelapse). Use nano editor to change script variables per your needs.   
