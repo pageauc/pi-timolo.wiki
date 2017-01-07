@@ -101,7 +101,14 @@ ctrl-x y to save changes
 IMPORTANT - There is an option to delete source files after encoding.  Per code comments use this option with Extreme Caution.   
 For Details see GitHub Code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
-makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions.
+makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions per example below for window share setup with read/write permissions.
+
+cd ~/pi-timolo
+mkdir mnt
+sudo mount -t cifs -o username=loginname,password=password,uid=pi,gid=pi //serverIP/sharename ./mnt
+
+Add an fstab entry to connect share at boot time.
+
 See detailed wiki instructions regarding creating network and device mounts here 
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
