@@ -46,7 +46,7 @@ Edit the webserver.py script variables per comments
 You can customize the web server root folder path, sort order, web port number (default 8080), max images to list Etc. per script variable comments.    
 Note: The web_server_root can be a relative path from the location of webserver.py (eg motion or motion/cam1) or a full path eg (/home/pi/pi-timolo/motion/cam1)
 
-There is a setting to limit the max number of files to show in the right pane listing.  This feature works better if sorted by date descending (default) or by filename if named by number not date.  That way you can browse the last 100 .. 200 or so images Up to 500 works OK as well,  Note with a long list you may want to turn off refresh or set to a longer time period.  Default is 120 seconds.   Also you can setup a second web server by copying the existing webserver.py and sh to another name eg webserver-mo.py and sh.  Change the web_server_root and port number different from the first one.  You can then have two web servers pointing at two locations if you wish.
+There is a setting to limit the max number of files to show in the right pane listing.  This feature works better if sorted by date descending (default) or by filename if named by number not date.  That way you can browse the last 100 .. 200 or so images Up to 500 works OK as well,  Note with a long list you may want to turn off refresh or set to a longer time period.  Default is 180 seconds (3 minutes).   Also you can setup a second web server by copying the existing webserver.py and sh to another name eg webserver-mo.py and sh.  Change the web_server_root and port number different from the first one.  You can then have two web servers pointing at two locations if you wish.
 
 
 ####Test webserver
