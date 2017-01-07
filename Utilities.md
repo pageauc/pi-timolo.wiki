@@ -56,7 +56,7 @@ See GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/
 ### convid.sh
 This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder.  
 
-For Details see wiki [How to Convert h264 video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)
+For Details see wiki [How to Convert h264 video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)   
 See GitHub Code Here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
 ### makevideo.sh
@@ -64,7 +64,7 @@ This bash script creates a timelapse video from motion or timelapse images. avco
 
 **Note** This script replaces makemovie.sh and makedailymovie.sh.  
 
-For Details See GitHub Wiki here [How to Create a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)    
+For Details See GitHub Wiki here [How to Create a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)       
 See Github Code Here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
 ### myip.sh
