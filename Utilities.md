@@ -47,7 +47,7 @@ See detailed wiki Instruction here [How To Run on Boot](https://github.com/pagea
 ### webserver.py and webserver.sh
 This is a single file stand alone webserver that needs minimal or no setup. This webserver can be used to remotely view images, video, document, Etc. files from other (LAN) network connected computers using a web browse. Directory links to files and subfolders are dynamically created and displayed in a right side listing that can be arranged and sorted via variables.  Variables are contained in the script and allow customization of webserver display and configuration settings.  
 
-See detailed wiki instructions here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
+See detailed wiki instructions here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
 GitHub Code Here [webserver.py](https://github.com/pageauc/pi-timolo/blob/master/source/webserver.py)
 
 ### sync.sh
