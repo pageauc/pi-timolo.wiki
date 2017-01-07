@@ -76,13 +76,10 @@ Edit the user or sudo crontab using command.  (use of sudo is optional)
 
 Add example crontab entry per below then save and exit nano using ctrl-x y
 
-    */5 * * * * su pi -c "nohup /home/pi/pi-timolo/sync.sh > /dev/null 2>&1 &"
-
-Note: If sync.sh runs from console but not as a crontab send output to a log file for diagnosing any issues. eg
-
-    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /home/pi/pi-timolo/sync.log"
-
-Change back to default once issue is resolved. Problems can occur if there is an issue with gdrive, Internet configuration or misconfigured variable setting(s).
+    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
+    # Optional start of makevideo.sh and convid.sh 
+    # 0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
+    # */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh > /dev/null"
 
 ###How to Manage sync for multiple Raspberry Pi's
 If you have multiple cameras on different Raspberry Pi computerssyncing to google drive it is advised to change the motion folder name to something unique. You will also need to change the config.py motionDir= setting and sync.sh accordingly.
