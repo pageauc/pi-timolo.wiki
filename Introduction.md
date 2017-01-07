@@ -34,13 +34,13 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
   can be specified.
 - Night motion and images use low light long exposure
 - Includes a one file webserver to view files from a network computer web browser.
-- Includes makevideo.sh script to help create timelapse mp4 or avi files from images.
+- Includes makevideo.sh script to help [create timelapse mp4 or avi files from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
 - Includes convid.sh script that converts h264 videos to mp4 format (allows viewing on webserver)
 - Includes mvleavelast.sh script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
 - Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
 - Allows logging of summary data to a file or detailed verbose data when enabled   
-- Includes sync.sh and gdrive binary to [sync files with your google drive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync) for remote viewing files from internet devices/computers via google drive browser web interfaces or android/ios apps 
+- Includes sync.sh and gdrive binary to [sync files with your google drive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync) for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
 
 
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
