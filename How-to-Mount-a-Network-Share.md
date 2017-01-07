@@ -6,11 +6,11 @@ Note the windows user will need to have read and write permissions on the networ
 Login to Raspberry pi via SSH or terminal session and perform the following. Note you can change the name netdrive to anything you like. 
 
     cd ~/pi-timolo
-    mkdir netdrive
-    sudo mount -t cifs -o username=loginname,password=password  //serverIP/sharename ./netdrive
+    mkdir mnt
+    sudo mount -t cifs -o username=loginname,password=password,uid=pi,gid=pi //serverIP/sharename ./mnt
 
 This should mount the remote drive share to the netdrive folder. Check that the share is successful by typing 
-    ls netdrive
+    ls mnt
 You should see the directory structure of the remote share if the share connected OK.
 
 To make the change permanent put an entry at the end of the /etc/fstab file 
@@ -19,7 +19,7 @@ To make the change permanent put an entry at the end of the /etc/fstab file
 
 Add the following to the end of the fstab file
 
-    //serverIP/sharename /home/pi/pi-timolo/netdrive cifs username=loginname,password=password 0 0
+    //serverIP/sharename /home/pi/pi-timolo/mnt cifs username=loginname,password=password 0 0
 
 cntrl-x  y  to save changes
 
@@ -28,7 +28,7 @@ You should reboot and check to see if the network drive mounted OK.
 If it mounted OK then I would create a motion folder on the remote share 
 
     cd ~/pi-timolo
-    mkdir netdrive/motion
+    mkdir mnt/motion
 
 Now just change the config.py file to point to the network share mount
 
@@ -37,6 +37,6 @@ Now just change the config.py file to point to the network share mount
 
 Change the appropriate motion or timelapse directory locations eg.
 
-    motionDir = "netdrive/motion"
+    motionDir = "mnt/motion"
 
 Restart pi-timolo and check that new files are being written to the remote network share.
