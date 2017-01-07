@@ -49,7 +49,8 @@ This is a single file stand alone webserver that needs minimal or no setup. This
 see detailed wiki instructions here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
 
 ### sync.sh
-Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images.   
+Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. 
+  
 See Detailed wiki Instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)   
 See GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/sync.sh)
 
