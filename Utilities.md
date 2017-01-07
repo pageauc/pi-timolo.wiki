@@ -88,27 +88,25 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 
 You will need to write a script to concatenate a series of files
 
-### makemovie.sh
-This creates a timelapse movie from motion or timelapse images. avconv is used to create an mp4 or avi timelapse movie from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering.  
+### makevideo.sh
+This creates a timelapse movie from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering.  
 
-Use nano editor to change the makemovie.sh script variables per your needs. 
+Use nano editor to change the makevideo.sh script variables per code comments. 
 
     cd ~/pi-timolo
-    nano makemovie.sh
+    nano makevideo.sh
 
 ctrl-x y to save changes
 
 IMPORTANT - There is an option to delete source files after encoding.  Per code comments use this option with Extreme Caution.   
 For Details see GitHub Code here [makemovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
 
-### makedailymovie.sh
-Similar to makemovie.sh but creates mp4 or avi movies in a local folder and after encoding moves the movie to a final destination folder (remote or local). Default is local daily_movie folder. This script is designed to accommodate the situation where you want the movie destination on a remote share and avoids problems with encoding across a network.  This is designed to be run from a crontab. Movie is created in /home/pi/pi-timolo folder and will then be copied to specified final folder_destination that can be local or network (network destinations will usually be via a fstab mount point).  
-
+makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions.
 See detailed wiki instructions regarding creating network and device mounts here 
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
     
-For Details see Github code here [makedailymovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makedailymovie.sh)
+For Details see Github code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
 ### mvleavelast.sh
 This script will move files from the local SD card images folder to a remote network share mount excluding the most recent file since it still might be updating.  This avoids a pi-timolo.py crash  
