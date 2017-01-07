@@ -9,7 +9,7 @@ Select ssh(Putty) window then mouse right click, paste.  The command should down
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install.sh | bash
 
-For Details See GitHub Wiki Here [How to Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
+For Details See GitHub Wiki [How to Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is stopped, killed or RPI is rebooted. From a logged in ssh or RPI desktop terminal session execute the following commands
@@ -42,24 +42,24 @@ To run as pi user
 
 **TIP** To record verbose logging information to a file, change /dev/null to a file location (config.py verbose must be set to verbose=True).  Note this may slow processing due to additional writing of information and is not recommended on a long term basis.
    
-For Details See GitHub Wiki Here [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
+For Details See GitHub Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ### webserver.py and webserver.sh
 This is a single file stand alone webserver that needs minimal or no setup. This webserver can be used to remotely view images, video, document, Etc. files from other (LAN) network connected computers using a web browse. Directory links to files and subfolders are dynamically created and displayed in a right side listing that can be arranged and sorted via variables.  Variables are contained in the script and allow customization of webserver display and configuration settings.  
 
-For Details See GitHub Wiki Here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
+For Details See GitHub Wiki [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
 GitHub Code Here [webserver.py](https://github.com/pageauc/pi-timolo/blob/master/source/webserver.py)
 
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. 
   
-For Details See GitHub Wiki Here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)   
+For Details See GitHub Wiki [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)   
 GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/sync.sh)
 
 ### convid.sh
 This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder.  
 
-For Details See GitHub Wiki Here [How to Convert h264 video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)   
+For Details See GitHub Wiki [How to Convert h264 video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)   
 GitHub Code Here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
 ### makevideo.sh
@@ -67,7 +67,7 @@ This bash script creates a timelapse video from motion or timelapse images. avco
 
 **Note** This script replaces makemovie.sh and makedailymovie.sh.  
 
-For Details See GitHub Wiki Here [How to Create a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)       
+For Details See GitHub Wiki [How to Create a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)       
 Github Code Here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
 ### myip.sh
