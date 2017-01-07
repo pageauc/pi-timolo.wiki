@@ -31,7 +31,7 @@ by using nano editor to add an entry in the /etc/rc.local file per the following
 
     sudo nano /etc/rc.local
 
-Use nano editor to add a new entry just before the exit 0 per the following. Then ctrl-x y to save
+Use nano editor to add a new entry just before the exit 0 per the following. Then ctrl-x y to save changes
 
 To run as pi user
 
