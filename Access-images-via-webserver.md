@@ -14,8 +14,37 @@ The webserver utility is automatically installed as part of the [pi-timolo proje
     chmod +x webserver.sh
 
 ####Edit Settings
-To customize settings, edit (eg nano) the webserver.py script to change variables like folder path, sort order, web port number (default 8080), max images to list Etc. per script variable comments.    
-Note: The web_server_root can be a older path relative to the location of webserver.py (eg motion or motion/cam1) or a full path eg (/home/pi/pi-timolo/motion/cam1)
+To customize webserver.py settings use nano editor or editor of your choice
+
+    cd ~/pi-timolo
+    nano ./webserver.py
+
+Edit the webserver.py script variables per comments
+
+    # Left iFrame Image Settings
+    image_width = "1024"           # width of images to display in px
+    image_height = "768"           # height of images to display in px
+    image_frame_width = "100%"     # Desired frame width to display images. can be eg percent "80%" or px "1280"
+    image_frame_height = "100%"    # Desired frame height to display images. Scroll bars if image larger (percent or px) 
+    image_max_listing = 0          # 0 = All or Specify Max right side file entries to show (must be > 1)
+
+    # Web Server settings
+    web_server_root = "motion"     # webserver root path to webserver image folder
+    web_server_port = 8080         # Web server access port eg http://192.168.1.100:8090
+    web_page_title = "Pi-Timolo Motion Images"     # web page title that browser show (not displayed on web page)
+    web_page_refresh_on = True     # False=Off (never)  Refresh True=On (per seconds below)       
+    web_page_refresh_sec = "180"   # Refresh page time default=180 seconds (three minutes)
+    web_page_blank = True          # Start left image with a blank page until a right menu item is selected
+                                   # Otherwise False displays second list[1] item since first may be in progress
+    web_iframe_width = "80%"       # Left Pane - Sets % of screen width allowed for image frame with rest for right list
+    web_list_height = image_height # Right List - side menu height in px (link selection)
+
+    # Settings for right side files list
+    show_by_datetime = True         # True=datetime False=filename
+    sort_descending = True          # reverse sort order (filename or datetime per show_by_date setting
+
+You can customize the web server root folder path, sort order, web port number (default 8080), max images to list Etc. per script variable comments.    
+Note: The web_server_root can be a relative path from the location of webserver.py (eg motion or motion/cam1) or a full path eg (/home/pi/pi-timolo/motion/cam1)
 
 There is a setting to limit the max number of files to show in the right pane listing.  This feature works better if sorted by date descending (default) or by filename if named by number not date.  That way you can browse the last 100 .. 200 or so images Up to 500 works OK as well,  Note with a long list you may want to turn off refresh or set to a longer time period.  Default is 120 seconds.   Also you can setup a second web server by copying the existing webserver.py and sh to another name eg webserver-mo.py and sh.  Change the web_server_root and port number different from the first one.  You can then have two web servers pointing at two locations if you wish.
 
