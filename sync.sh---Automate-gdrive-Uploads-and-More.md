@@ -76,11 +76,11 @@ Edit the user or sudo crontab using command.  (use of sudo is optional)
 
 Add example crontab entry per below then save and exit nano using ctrl-x y
 
-    */5 * * * * /home/pi/pi-timolo/sync.sh >/dev/nul
+    */5 * * * * su pi -c "nohup /home/pi/pi-timolo/sync.sh > /dev/null 2>&1 &"
 
 Note: If sync.sh runs from console but not as a crontab send output to a log file for diagnosing any issues. eg
 
-    */5 * * * * /home/pi/pi-timolo/sync.sh >/home/pi/pi-timolo/sync.log
+    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /home/pi/pi-timolo/sync.log"
 
 Change back to default once issue is resolved. Problems can occur if there is an issue with gdrive, Internet configuration or misconfigured variable setting(s).
 
