@@ -38,9 +38,9 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Includes convid.sh script that converts h264 videos to mp4 format (allows viewing on webserver)
 - Includes mvleavelast.sh script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
-- Includes pi-timolo-install.sh script to (install/update pi-timolo)[https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade] code and dependencies.
+- Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
 - Allows logging of summary data to a file or detailed verbose data when enabled   
-- Includes gdrive binary to sync files with your google drive using sync.sh script
+- Includes sync.sh and gdrive binary to [sync files with your google drive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync) for remote viewing files from internet devices/computers via google drive browser web interfaces or android/ios apps 
 
 
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
