@@ -99,7 +99,7 @@ Use nano editor to change the makevideo.sh script variables per code comments.
 ctrl-x y to save changes
 
 IMPORTANT - There is an option to delete source files after encoding.  Per code comments use this option with Extreme Caution.   
-For Details see GitHub Code here [makemovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makemovie.sh)
+For Details see GitHub Code here [makemovie.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
 makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions.
 See detailed wiki instructions regarding creating network and device mounts here 
