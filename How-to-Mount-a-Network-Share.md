@@ -1,15 +1,19 @@
 ###How to Mount a Network Share
 
 Make sure you have the IP address of the network computer that has a share with read/write permissions.  I am assuming this is a windows PC in the example.  Change the items in bold to match the user login and share on the network computer.
-Note the windows user will need to have read and write permissions on the network share or you can set share access to everyone read/write if you don't want a password.
+Note the windows user will need to have read and write permissions on the network share or you can set share access to Everyone read/write if you don't want a password.
 
-Login to Raspberry pi via SSH or terminal session and perform the following. Note you can change the name netdrive to anything you like. 
+NOTE: You can configure makevideo.sh to save timelapse video's to the remote share mount point.  Edit the variables in makevideo.sh to enable this feature per variable comments. Use nano to make changes then ctrl-x y to save.
+
+    nano makevideo.sh
+
+Login to Raspberry pi via SSH or terminal session and perform the following. Note you can change the folder name mnt to anything you like. 
 
     cd ~/pi-timolo
     mkdir mnt
     sudo mount -t cifs -o username=loginname,password=password,uid=pi,gid=pi //serverIP/sharename ./mnt
 
-This should mount the remote drive share to the netdrive folder. Check that the share is successful by typing 
+This should mount the remote drive share to the /home/pi/pi-timolo/mnt folder. Check that the share is successful by typing 
     ls mnt
 You should see the directory structure of the remote share if the share connected OK.
 
@@ -21,7 +25,7 @@ Add the following to the end of the fstab file
 
     //serverIP/sharename /home/pi/pi-timolo/mnt cifs username=loginname,password=password 0 0
 
-cntrl-x  y  to save changes
+ctrl-x  y  to save changes
 
 You should reboot and check to see if the network drive mounted OK.
 
