@@ -30,6 +30,8 @@ To run as pi user
     su pi -c "nohup /home/pi/pi-timolo/pi-timolo.sh start >/dev/null 2>&1 &"
     exit 0
 
+**TIP** If you wish to record verbose logging information redirect to a file instead of null
+
 To stop the background pi-timolo.py program.  At a logged in ssh or terminal session
 
     cd ~/pi-timolo
