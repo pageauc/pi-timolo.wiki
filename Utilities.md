@@ -115,7 +115,7 @@ See detailed wiki instructions regarding creating network and device mounts here
 
 You can run makevideo.sh in a crontab
 
-  crontab -e
+    crontab -e
 
 then add an entry per example below to run as makevideo.sh as pi user.  Example runs every day at 10 pm.  ctrl-x y to exit and save changes
 
