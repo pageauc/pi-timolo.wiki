@@ -27,7 +27,7 @@ These are the user settings variables
 
 ctrl-x y to save changes
 
-**IMPORTANT** - There is an option to delete source files after encoding.  Per code comments use this option with Extreme Caution.   
+**IMPORTANT** - The variable delete_source_files=true will delete source files (except the most recent) after encoding.  Per code comments use this option with Extreme Caution.   
 For Details see GitHub Code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
 makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions per example below for window share setup with read/write permissions.
