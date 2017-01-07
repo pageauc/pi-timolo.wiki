@@ -48,6 +48,6 @@ You can run makevideo.sh in a crontab
 
 Then add an crontab entry per example below to run makevideo.sh as pi user every day at 10 pm.  ctrl-x y to exit and save changes
 
-    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh >/dev/null"
+    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh >/dev/null 2>&1 &"
     
 For Details see Github code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
