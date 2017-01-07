@@ -5,7 +5,7 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
 * [Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
-* [How to View Images via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) 
+* [How to View Files via Webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) 
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 * [How to Make a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
