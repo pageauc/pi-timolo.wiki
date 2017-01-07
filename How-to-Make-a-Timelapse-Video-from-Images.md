@@ -44,10 +44,15 @@ See detailed wiki instructions regarding creating network and device mounts here
 
 You can run makevideo.sh in a crontab
 
-    crontab -e
+    sudo crontab -e
 
-Then add an crontab entry per example below to run makevideo.sh as pi user every day at 10 pm.  ctrl-x y to exit and save changes
+Then add a crontab entry per example below to run makevideo.sh as pi user every day at 10 pm.  ctrl-x y to exit and save changes
 
-    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null 2>&1"
-    
+    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
+    # Optional start of sync.sh and convid.sh 
+    # */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
+    # */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh > /dev/null"
+
+ctrl-x y to exit nano and save changes
+   
 For Details see Github code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
