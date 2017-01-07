@@ -35,7 +35,7 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Night motion and images use low light long exposure
 - Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to view files from a network computer web browser.
 - Includes makevideo.sh script to help [create timelapse mp4 or avi videos from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
-- Includes convid.sh script [that converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) (allows viewing from local webserver or google drive if sync'd)
+- Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [google drive if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 - Includes mvleavelast.sh script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
 - Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
