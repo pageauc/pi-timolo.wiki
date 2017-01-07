@@ -37,7 +37,7 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Night motion and images use low light long exposure
 - Allows logging of summary data to a file or detailed verbose data when enabled   
 - Includes sync.sh and gdrive binary to [sync files with your google drive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync) for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
-- Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to view files from a network computer web browser.
+- Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to dynamically view files (images/videos) from a network computer web browser.
 - Includes makevideo.sh script to help [create timelapse mp4 or avi videos from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
 - Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [google drive if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 - Includes mvleavelast.sh script to move all but last file (since may still be active)
