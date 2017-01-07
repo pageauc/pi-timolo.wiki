@@ -25,17 +25,16 @@ Note the most recent video will not be processed by convid.sh since it may be in
 
 You can run this script in a crontab
 
-    crontab -e
+    sudo crontab -e
 
 add the following line to the bottom of the crontab file to execute convid.sh once every minute. This can be changed if you wish eg */2 is every two minutes Etc..
 
 To run as pi user
 
     */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh >/dev/null"
-
-or to run as root (important new mp4 files will be owned by root)
-
-    */1 * * * * /home/pi/pi-timolo/convid.sh > /dev/null
+    # Optional start sync.sh and makevideo.sh
+    # */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
+    # 0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
 
 TIP -  To join two compatible videos (must be same resolution and framerate) use command similar to below
 
