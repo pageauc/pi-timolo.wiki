@@ -105,6 +105,14 @@ makevideo.sh has an option to copy/move the encoded video to a network share mou
 See detailed wiki instructions regarding creating network and device mounts here 
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
+
+You can run makevideo.sh in a crontab
+
+  crontab -e
+
+then add an entry per example below to run as makevideo.sh as pi user.  Example runs every day at 10 pm.  ctrl-x y to exit and save changes
+
+    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh >/dev/null"
     
 For Details see Github code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
