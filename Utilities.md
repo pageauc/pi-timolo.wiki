@@ -103,11 +103,11 @@ For Details see GitHub Code here [makevideo.sh](https://github.com/pageauc/pi-ti
 
 makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions per example below for window share setup with read/write permissions.
 
-cd ~/pi-timolo
-mkdir mnt
-sudo mount -t cifs -o username=loginname,password=password,uid=pi,gid=pi //serverIP/sharename ./mnt
+    cd ~/pi-timolo
+    mkdir mnt
+    sudo mount -t cifs -o username=loginname,password=password,uid=pi,gid=pi //serverIP/sharename ./mnt
 
-Add an fstab entry to connect share at boot time.
+Add an /etc/fstab entry to connect share at boot time.
 
 See detailed wiki instructions regarding creating network and device mounts here 
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
