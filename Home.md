@@ -6,7 +6,8 @@
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)    
 * [Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How to View Images via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) 
-* [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
+* [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
+* [How to Make a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [Utilities](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [How to Automate gdrive with sync.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
@@ -16,7 +17,6 @@
 * [How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)   
 * [Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
-
   
 ## Easy Install Instructions 
 
