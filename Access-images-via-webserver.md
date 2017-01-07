@@ -83,6 +83,7 @@ Then add the following command before the exit 0 command. This will launch the w
 
     su pi -c "nohup /home/pi/pi-timolo/webserver.sh start >/dev/null 2>&1 &"
 
+ctrl-x y to save changes    
 For Additional Details See Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ####How To Access the webserver
