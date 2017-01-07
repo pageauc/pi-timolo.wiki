@@ -117,7 +117,7 @@ You can run makevideo.sh in a crontab
 
     crontab -e
 
-then add an entry per example below to run as makevideo.sh as pi user.  Example runs every day at 10 pm.  ctrl-x y to exit and save changes
+Then add an crontab entry per example below to run makevideo.sh as pi user every day at 10 pm.  ctrl-x y to exit and save changes
 
     0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh >/dev/null"
     
