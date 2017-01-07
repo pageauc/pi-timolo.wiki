@@ -12,9 +12,19 @@ Select ssh(Putty) window then mouse right click, paste.  The command should down
 See Detailed wiki instructions here [How to Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
 ### pi-timolo.sh
-This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is killed or RPI is rebooted.
+This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is stopped, killed or RPI is rebooted. From a logged in ssh or RPI desktop terminal session execute the following commands
 
+    cd ~/pi-timolo
     ./pi-timolo.sh start
+
+To stop the background pi-timolo.py program.  At a logged in ssh or terminal session
+
+    cd ~/pi-timolo
+    ./pi-timolo.sh stop
+
+or to check status
+
+    ./pi-timolo.sh
  
 Alternatively pi-timolo.sh can be setup to automatically run when the RPI is booted up.  This is done
 by using nano editor to add an entry in the /etc/rc.local per the following
@@ -31,15 +41,6 @@ To run as pi user
     exit 0
 
 **TIP** If you wish to record verbose logging information redirect to a file instead of null
-
-To stop the background pi-timolo.py program.  At a logged in ssh or terminal session
-
-    cd ~/pi-timolo
-    ./pi-timolo.sh stop
-
-or to check status
-
-    ./pi-timolo.sh
    
 See detailed wiki Instruction here [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
