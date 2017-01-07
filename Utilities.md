@@ -109,9 +109,10 @@ makevideo.sh has an option to copy/move the encoded video to a network share mou
 
 Add an /etc/fstab entry to connect share at boot time.
 
-See detailed wiki instructions regarding creating network and device mounts here 
-* [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+See detailed wiki instructions regarding creating network and device mounts here  
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
+* [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+
 
 You can run makevideo.sh in a crontab
 
