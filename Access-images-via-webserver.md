@@ -75,11 +75,11 @@ Other than a port being blocked (by RPI, Browser, OS firewall, or used by anothe
 Note: This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
 
 ####Run on Boot
-You can start the webserver on boot from the /etc/rc.local file as the pi user rather than root.  
+You can start webserver.py on boot using the webserver.sh script from an entry in the /etc/rc.local file as the pi user rather than root. From a logged in SSH or RPI desktop terminal start nano per the following 
 
     sudo nano /etc/rc.local
 
-Then add the following command exit 0 command. This will launch the webserver in the background under the pi user (not root). Note the webserver run on boot is optional.
+Then add the following command before the exit 0 command. This will launch the webserver in the background under the pi user (not root). Note the webserver run on boot is optional.
 
     su pi -c "nohup /home/pi/pi-timolo/webserver.sh start >/dev/null 2>&1 &"
 
