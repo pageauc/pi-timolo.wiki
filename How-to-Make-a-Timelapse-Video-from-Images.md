@@ -7,6 +7,7 @@ Use nano editor to change the makevideo.sh script variables per code comments.
     nano makevideo.sh
 
 These are the user settings variables
+
     # avconv encoding variables for output video
     fps=10               # Output video frames per second
     vid_size='1280x720'  # Output video size width x height
