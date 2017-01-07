@@ -68,7 +68,7 @@ This bash script creates a timelapse video from motion or timelapse images. avco
 **Note** This script replaces makemovie.sh and makedailymovie.sh.  
 
 For Details See GitHub Wiki here [How to Create a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)       
-See Github Code Here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
+Github Code Here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
 ### myip.sh
 Displays active ip addresses of the Raspberry pi wlan and eth (needed if you access webserver.py).  Note you can also use the raspbian ifconfig command. Usage from ssh or terminal shell
