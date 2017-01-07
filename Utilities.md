@@ -46,19 +46,21 @@ See detailed wiki Instruction here [How To Run on Boot](https://github.com/pagea
 
 ### webserver.py and webserver.sh
 This is a single file stand alone webserver that needs minimal or no setup. This webserver can be used to remotely view images, video, document, Etc. files from other (LAN) network connected computers using a web browse. Directory links to files and subfolders are dynamically created and displayed in a right side listing that can be arranged and sorted via variables.  Variables are contained in the script and allow customization of webserver display and configuration settings.  
-see detailed wiki instructions here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
+
+See detailed wiki instructions here [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
+GitHub Code Here [webserver.py](https://github.com/pageauc/pi-timolo/blob/master/source/webserver.py)
 
 ### sync.sh
 Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. 
   
 See Detailed wiki Instructions here [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)   
-See GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/sync.sh)
+GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/sync.sh)
 
 ### convid.sh
 This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder.  
 
 For Details see wiki [How to Convert h264 video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)   
-See GitHub Code Here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
+GitHub Code Here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
 ### makevideo.sh
 This bash script creates a timelapse video from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering. 
