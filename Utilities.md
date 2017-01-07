@@ -89,7 +89,9 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 You will need to write a script to concatenate a series of files
 
 ### makevideo.sh
-This creates a timelapse movie from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering.  
+This bash script creates a timelapse video from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering. 
+
+**Note** This script replaces makemovie.sh and makedailymovie.sh.  
 
 For Details See GitHub Wiki here [How to Create a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)    
 For Details see Github Code here [mvleavelast.sh code](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh)
