@@ -12,8 +12,8 @@ To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
     
 In nano add the following command to the rc.local file just before the exit 0 command.  This will launch pi-timolo and the webserver in the background running under the pi user (not root).  Note the webserver startup is optional.
 
-    su pi -c "nohup /home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1 &"
-    su pi -c "nohup /home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1 &"
+    su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null"
+    su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null"
    
 ctrl-x y to save and exit nano editor
 
