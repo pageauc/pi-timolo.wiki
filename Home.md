@@ -12,7 +12,7 @@
 * [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [How To Automate gdrive with sync.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
 * [How To Remotely Manage config.py Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
-* [How To Mount a USB External Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+* [How To Mount USB External Storage Device](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [How To Mount a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [How To Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh) 
 * [Utilities Summary](https://github.com/pageauc/pi-timolo/wiki/Utilities)    
