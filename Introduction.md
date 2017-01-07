@@ -24,10 +24,12 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 
 ### Program Features
 
-- Time lapse and motion detection can be run together or separately
+- Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
+- pi-timolo.py can run Time lapse and motion detection together or separately
 - Configuration variables are saved in a config.py file. This allows 
   pi-timolo.py to be updated without having to redo variable values.
   This also allows swapping in different saved configurations.
+- Remotely manage pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
 - Auto detects day, night and twilight changes without using a clock.
   This is useful if the RPI reboots without an internet connection.
 - Image date/time and name can be put directly on images. Position and color
@@ -38,7 +40,6 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [google drive if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 - Includes mvleavelast.sh script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
-- Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
 - Allows logging of summary data to a file or detailed verbose data when enabled   
 - Includes sync.sh and gdrive binary to [sync files with your google drive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync) for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
 
