@@ -75,7 +75,7 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 You will need to write a script to concatenate a series of files
 
 ###Configure sync.sh to automate upload of mp4 videos
-You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this. 
+You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this.    
 For Details See [How to Configure sync.sh to Automate uploads](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)    
 **Note**: This will require a reasonably fast internet connection. To optimize you can reduce video resolution and recording time per recommendations above
 
