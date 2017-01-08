@@ -1,5 +1,5 @@
 ###convid.sh Description
-This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. 
+This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. It will convert all available h264 files except the most recent file since it may still be in progress.  The h264 files can optionally (default) be deleted after conversion.  This will save disk space.
 
 ###convid.sh Variable Settings
 Use nano to edit the convid.sh script variables to suit per github code here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
