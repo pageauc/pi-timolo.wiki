@@ -37,7 +37,7 @@ To reduce video file sizes you can also reduce the video resolution by editing t
 ###webserver.py setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
 
-   show_by_datetime = False
+    show_by_datetime = False
 
 This will sort by file name and put the files in the correct order
 
