@@ -8,7 +8,7 @@ Use nano to edit the convid.sh script variables to suit per github code here [co
     cd ~/pi-timolo
     nano convid.sh
 
-Edit convid.sh variables below as required then ctrl-x y to save and exit nano
+Use nano to edit convid.sh variables below as required then ctrl-x y to save and exit nano
 
     del_h264=true   # delete=true or rename=false
     source_files=/home/pi/pi-timolo/motion/*h264
