@@ -16,17 +16,22 @@ Use nano to edit convid.sh variables below as required then ctrl-x y to save and
 You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
 
 ####How to Turn on Video Mode in pi-timolo
-To enable pi-timolo video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
+To enable pi-timolo motion video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
+
+    cd~/pi-timolo
+    nano config.py
+
+Then edit/review the following variables.  ctrl-x y to save changes and exit nano editor
 
     motionVideoOn = True     # if True then video clip is taken rather than image
     motionVideoTimer = 10    # Seconds of video recorded if Motion Detected default=10
 
 It is highly recommended that you keep the motionVideoTimer setting a short duration Eg 5 to 20 seconds.  This will reduce browser download time and also save disk space. Normally when there motion is detected, more than one video will be generated.  Motion detection is disabled while video is being recorded so setting a short duration enables motion detection faster. 
 
-To reduce video file sizes you can reduce the video resolution by editing the following config.py settings
+To reduce video file sizes you can also reduce the video resolution by editing the following config.py settings (this is web cam resolution)  You may need to adjust larger for better resolution.
 
-    imageWidth = 1024          # Full Size Image Width in px  default=1024
-    imageHeight = 768          # Full Size Image Height in px default=768 
+    imageWidth = 640          # Full Size Image Width in px  default=1024
+    imageHeight = 480         # Full Size Image Height in px default=768 
 
 ####pi-timolo.py config.py settings to create motion videos
 It is recommended you edit the webserver.py setting per below to ensure files are displayed in the correct order after convid.sh processes them. Use nano editor to change pi-timolo config.py
