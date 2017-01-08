@@ -1,8 +1,7 @@
-### convid.sh
-####Description
+###convid.sh Description
 This utility will automate conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. 
 
-####convid.sh Variable Settings
+###convid.sh Variable Settings
 Use nano to edit the convid.sh script variables to suit per github code here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
     cd ~/pi-timolo
@@ -15,7 +14,7 @@ Use nano to edit convid.sh variables below as required then ctrl-x y to save and
 
 You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
 
-####How to Turn on Video Mode in pi-timolo
+###How to Turn on Video Mode in pi-timolo
 To enable pi-timolo motion video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
 
     cd~/pi-timolo
@@ -33,7 +32,7 @@ To reduce video file sizes you can also reduce the video resolution by editing t
     imageWidth = 640          # Full Size Image Width in px  default=1024
     imageHeight = 480         # Full Size Image Height in px default=768 
 
-####pi-timolo.py config.py settings to create motion videos
+###pi-timolo.py config.py settings to create motion videos
 It is recommended you edit the webserver.py setting per below to ensure files are displayed in the correct order after convid.sh processes them. Use nano editor to change pi-timolo config.py
 
     cd ~/pi-timolo
@@ -45,14 +44,14 @@ Edit the following variables
   
 This will create a filename with a date/time creation stamp as part of the video name. Then edit webserver.py and change
 
-####webserver.py setting to sort Videos by filename
+###webserver.py setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
 
    show_by_datetime = False
 
 This will sort by file name and put the files in the correct order
 
-####Set convid.sh to automate conversion of h264 files to MP4 format
+###Set convid.sh to automate conversion of h264 files to MP4 format
 
 Note the most recent video will not be processed by convid.sh since it may be in the process of being written.  This should not be an issue since usually if there is motion more than one incident will be recorded.  When another video is created it will become the most recent and the previous one will be processed.
 
@@ -75,7 +74,7 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 
 You will need to write a script to concatenate a series of files
 
-####Configure sync.sh to automate upload of mp4 videos
+###Configure sync.sh to automate upload of mp4 videos
 You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this. 
 
 [Configure sync.sh to Automate uploads](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)  
