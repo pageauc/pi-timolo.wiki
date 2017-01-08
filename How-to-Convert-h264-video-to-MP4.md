@@ -24,25 +24,15 @@ Then edit/review the following variables.  ctrl-x y to save changes and exit nan
 
     motionVideoOn = True     # if True then video clip is taken rather than image
     motionVideoTimer = 10    # Seconds of video recorded if Motion Detected default=10
+    motionNumOn = False      # True=On (filenames by sequenced Number) otherwise date/time used for filenames
 
 It is highly recommended that you keep the motionVideoTimer setting a short duration Eg 5 to 20 seconds.  This will reduce browser download time and also save disk space. Normally when there motion is detected, more than one video will be generated.  Motion detection is disabled while video is being recorded so setting a short duration enables motion detection faster. 
+motionNumOn setting will create filenames with a date/time creation stamp as part of the video name. 
 
 To reduce video file sizes you can also reduce the video resolution by editing the following config.py settings (this is web cam resolution)  You may need to adjust larger for better resolution.
 
     imageWidth = 640          # Full Size Image Width in px  default=1024
     imageHeight = 480         # Full Size Image Height in px default=768 
-
-###pi-timolo.py config.py settings to create motion videos
-It is recommended you edit the webserver.py setting per below to ensure files are displayed in the correct order after convid.sh processes them. Use nano editor to change pi-timolo config.py
-
-    cd ~/pi-timolo
-    nano config.py
-
-Edit the following variables
-
-    motionNumOn=False.
-  
-This will create a filename with a date/time creation stamp as part of the video name. Then edit webserver.py and change
 
 ###webserver.py setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
