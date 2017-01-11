@@ -43,9 +43,9 @@ This will sort by file name and put the files in the correct order
 
 ###Set convid.sh to automate conversion of h264 files to MP4 format
 
-Note the most recent video will not be processed by convid.sh since it may be in the process of being written.  This should not be an issue since usually if there is motion more than one incident will be recorded.  When another video is created it will become the most recent and the previous one will be processed.
+pi-timolo ver 3.0 or later defaults to run convid.sh in a subprocess as each video is recorded.  The h264 file will be passed to convid.sh as a parameter and convid will convert it to MP4 format and sync (touch -t) to sync the file dates then optionally delete the h264 file (default). You can run convid.sh manually to convert and h264 files that may be missed.  Be sure that permissions are correct. If you follow the run on boot instructions the pi-timolo will run in background as pi user.  
 
-You can run this script in a crontab
+You can run this script in a crontab if you wish but should not be necessary if the pi-timolo.py conversion is working OK
 
     sudo crontab -e
 
