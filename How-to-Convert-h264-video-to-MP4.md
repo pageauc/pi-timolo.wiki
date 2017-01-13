@@ -55,7 +55,7 @@ The convid.sh join variables set the maximum number of joins per larger output v
 ###How to Turn on Video Mode in pi-timolo
 To enable pi-timolo motion video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
 
-    cd~/pi-timolo
+    cd ~/pi-timolo
     nano config.py
 
 Then edit/review the following variables.  ctrl-x y to save changes and exit nano editor
