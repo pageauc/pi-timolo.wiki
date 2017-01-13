@@ -1,4 +1,4 @@
-## Editing How join MP4 or Convert h264 video to MP4
+## Editing How Join MP4 or Convert h264 video to MP4
 
 ###convid.sh Description
 convid.sh will automate conversion of h264 files to mp4 format per the takeVideo function subprocess call.  It uses the MP4Box utility that is installed as part of gpac when the latest pi-timolo-install.sh script is run.  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. It will convert all available h264 files and wait for the most recent file since it may still be in progress.  The h264 files can optionally (default) be deleted or renamed after conversion per the del_h264 variable.  Deleting the smaller source videos will save disk space.
