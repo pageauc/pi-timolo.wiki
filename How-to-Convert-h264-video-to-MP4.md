@@ -67,7 +67,14 @@ Then edit/review the following variables.  ctrl-x y to save changes and exit nan
     motionNumOn = False      # True=On (filenames by sequenced Number) otherwise date/time used for filenames
 
 It is highly recommended that you keep the motionVideoTimer setting a short duration Eg 5 to 20 seconds.  This will reduce browser download time and also save disk space. Normally when there motion is detected, more than one video will be generated.  Motion detection is disabled while video is being recorded so setting a short duration enables motion detection faster. 
-motionNumOn setting will create filenames with a date/time creation stamp as part of the video name. 
+
+motionNumOn setting can create filenames with a date/time creation stamp as part of the video name. 
+
+If you want a date time stamp annotated directly on the video stream set showDateOnImage to True.  The font size can be controlled with the showTextFontSize variable. Default is at top middle with black text on a white background.  To change colors you will need to directly edit the pi-timolo.py script in the takeVideo function.
+
+    showDateOnImage = True     # Set to False for No display of date/time on image default= True
+    showTextFontSize = 20      # Size of image Font in pixel height
+
 
 To reduce video file sizes you can also reduce the video resolution by editing the following config.py settings (this is web cam resolution)  You may need to adjust larger for better resolution.
 
