@@ -59,7 +59,7 @@ GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/sour
 ### convid.sh
 This utility will automate single or bulk file conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder.  
 
-convid.sh can also bulk join mp4 videos into larger date/time stamped output videos per a max_join variable.  This is useful for archiving or uploading motion videos if pi-timolo.py is set to recycle file names.
+convid.sh can also bulk join mp4 videos into larger date/time stamped output videos per a max_join variable.  This is useful for easier viewing or archiving/uploading motion videos if pi-timolo.py is set to recycle file names.
 
 For Details See GitHub Wiki [How to Convert h264 video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)   
 GitHub Code Here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
