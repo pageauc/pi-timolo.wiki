@@ -7,9 +7,9 @@ convid.sh can join multiple mp4 videos into one bigger datetime named Output fil
 
 You Must Specify a Valid Parameter per below.  Help will be displayed if no parameter is specified.
 
-filepath - convert h264 file per filepath  NOTE - Original filename will be preserved
-all      - converts all h264 files in folder per variable source_h264"
-join     - Joins all mp4 files into a dated mp4 per specified max_joins variable"
+    filepath - convert h264 file per filepath  NOTE - Original filename will be preserved   
+    all      - converts all h264 files in folder per variable source_h264   
+    join     - Joins all mp4 files into a dated mp4 per specified max_joins variable   
 
 **Examples**
 
