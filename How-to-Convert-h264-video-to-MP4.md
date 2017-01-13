@@ -88,22 +88,27 @@ use nano to edit webserver.py and change the variable below
 
 This will sort by file name and put the files in the correct order
 
-###Set convid.sh to automate conversion of h264 files to MP4 format
+###Convert h264 files to MP4 format
 
 **IMPORTANT** pi-timolo.py ver 3.0 or later defaults to run convid.sh in a subprocess as each video is recorded.  The h264 file will be passed to convid.sh as a parameter and convid will convert it to MP4 format and sync (touch -t) to sync the file dates then optionally delete the h264 file (default). 
 
-You can run convid.sh manually to convert and h264 files that may be missed.  Be sure that permissions are correct. If you follow the run on boot instructions the pi-timolo will run in background as pi user.  
+You can run convid.sh manually to bulk convert h264 files.  Be sure that permissions are correct. If you follow the run on boot instructions the pi-timolo will run in background as pi user.  
 
-You can run this script in a crontab if you wish but should not be necessary if the pi-timolo.py conversion is working OK
+    cd ~/pi-timolo
+    ./convid.sh convert
+
+###How to automate joining of MP4 Videos
+
+You can run convid.sh join in a crontab if you wish to bulk join mp4 videos per the following
 
     sudo crontab -e
 
-add the following line to the bottom of the crontab file to execute convid.sh once every minute. This can be changed if you wish eg */2 is every two minutes Etc..
+Add the following line to the bottom of the crontab file to execute convid.sh join periodically. This can be changed to run on whatever schedule you like.  It is recommended that you run once or twice a day.
 
-To run as pi user
+To run convid.sh join as pi user 
 
     0 22 * * * su pi -c "/home/pi/pi-timolo/convid.sh join >/dev/null"
-    Optional start sync.sh and makevideo.sh
+    # Optional start sync.sh and makevideo.sh
     */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
     0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
 
@@ -111,7 +116,7 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 
     MP4Box -cat file1.mp4 -cat file2.mp4 -new outfile.mp4
 
-You will need to write a script to concatenate a series of files
+Use convid.sh join command to automate bulk joining per instructions above
 
 ###Configure sync.sh to automate upload of mp4 videos
 You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this.    
