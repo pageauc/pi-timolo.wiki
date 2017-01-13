@@ -81,7 +81,9 @@ This will sort by file name and put the files in the correct order
 
 ###Set convid.sh to automate conversion of h264 files to MP4 format
 
-pi-timolo ver 3.0 or later defaults to run convid.sh in a subprocess as each video is recorded.  The h264 file will be passed to convid.sh as a parameter and convid will convert it to MP4 format and sync (touch -t) to sync the file dates then optionally delete the h264 file (default). You can run convid.sh manually to convert and h264 files that may be missed.  Be sure that permissions are correct. If you follow the run on boot instructions the pi-timolo will run in background as pi user.  
+**IMPORTANT** pi-timolo.py ver 3.0 or later defaults to run convid.sh in a subprocess as each video is recorded.  The h264 file will be passed to convid.sh as a parameter and convid will convert it to MP4 format and sync (touch -t) to sync the file dates then optionally delete the h264 file (default). 
+
+You can run convid.sh manually to convert and h264 files that may be missed.  Be sure that permissions are correct. If you follow the run on boot instructions the pi-timolo will run in background as pi user.  
 
 You can run this script in a crontab if you wish but should not be necessary if the pi-timolo.py conversion is working OK
 
@@ -91,10 +93,10 @@ add the following line to the bottom of the crontab file to execute convid.sh on
 
 To run as pi user
 
-    */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh >/dev/null"
-    # Optional start sync.sh and makevideo.sh
-    # */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
-    # 0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
+    0 22 * * * su pi -c "/home/pi/pi-timolo/convid.sh join >/dev/null"
+    Optional start sync.sh and makevideo.sh
+    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
+    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
 
 TIP -  To join two compatible videos (must be same resolution and framerate) use command similar to below
 
