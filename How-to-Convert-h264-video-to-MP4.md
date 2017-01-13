@@ -50,7 +50,7 @@ Use nano to edit convid.sh variables below as required then ctrl-x y to save and
 
 You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
 
-The join 
+The convid.sh join variables set the maximum number of joins per larger output video plus source, destination, output file prefix, etc.  You should not touch the command_to_run variable
 
 ###How to Turn on Video Mode in pi-timolo
 To enable pi-timolo motion video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
