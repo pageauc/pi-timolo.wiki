@@ -41,8 +41,9 @@ image storage folder(s).
     ./pi-timolo.py
 
 Verify motion (per console verbose log entries) then ctrl-c to exit pi-timolo.py
-Edit config.py file using nano editor to change any desired settings per comments. You may want to make a backup of the original config.py file.
+Edit config.py and .conf files using menubox.sh or nano editor to change settings per comments. You may want to make a backup of the original file.
 
+    ./menubox.sh
     nano config.py
 
 ctrl-x y to Save configuration changes then test the changes.
