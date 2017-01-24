@@ -25,6 +25,14 @@ To run the menubox.sh
     cd ~/pi-timolo
     ./menubox.sh 
 
+### File Management
+You may want to consider using a console file manager like Midnight Commander.  This runs in an SSH console session and can use a mouse. This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
+
+    sudo apt-get -y install mc
+    mc
+
+use the function keys for bottom options and/or mouse for selecting files and top/bottom menu options.  type exit or press F10 key to exit.
+
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is stopped, killed or RPI is rebooted. From a logged in ssh or RPI desktop terminal session execute the following commands
 
