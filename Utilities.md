@@ -11,6 +11,20 @@ Select ssh(Putty) window then mouse right click, paste.  The command should down
 
 For Details See GitHub Wiki [How to Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
+### menubox.sh
+This is a pi-timolo admin interface that uses whiptail menuing.  Most common tasks can be accessed via the menu, such as 
+
+* Edit configuration files using nano or config.py menu edit system
+* View configuration settings
+* Convert h264, Joining mp4's or Make videos from jpg files
+* Checking Run Status of pi-timolo.py and webserver.py
+* Starting and stopping pi-timolo.py and webserver.py
+
+To run the menubox.sh
+
+    cd ~/pi-timolo
+    ./menubox.sh 
+
 ### pi-timolo.sh
 This is a bash script that launches pi-timolo.py as a background task.  It can be run from a ssh session (Note once running the ssh session can be closed and pi-timolo.py will run as a background task until the process is stopped, killed or RPI is rebooted. From a logged in ssh or RPI desktop terminal session execute the following commands
 
