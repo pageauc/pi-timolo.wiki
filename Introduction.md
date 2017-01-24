@@ -48,7 +48,7 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
 
 ### File Management
-You may want to consider using a console file manager line Midnight Commander.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
+You may want to consider using a console file manager like Midnight Commander.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
 
     sudo apt-get -y install mc
     mc
