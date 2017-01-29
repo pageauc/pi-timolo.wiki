@@ -12,7 +12,7 @@ Select ssh(Putty) window then mouse right click, paste.  The command should down
 For Details See GitHub Wiki [How to Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 
 ### menubox.sh
-This is a pi-timolo admin interface that uses whiptail menuing.  Most common tasks can be accessed via the menu, such as 
+This is a pi-timolo whiptail admin menu interface.  Most common tasks can be accessed via the menu, such as 
 
 * Edit configuration files using nano or config.py menu edit system
 * View configuration settings
@@ -24,6 +24,8 @@ To run the menubox.sh
 
     cd ~/pi-timolo
     ./menubox.sh 
+
+![menubox main menu](https://github.com/pageauc/pi-timolo/blob/master/menubox.png)
 
 ### File Management
 You may want to consider using a console file manager like Midnight Commander.  This runs in an SSH console session and can use a mouse. This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
