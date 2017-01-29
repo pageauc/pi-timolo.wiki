@@ -62,7 +62,11 @@ To run as pi user
     su pi -c "nohup /home/pi/pi-timolo/pi-timolo.sh start >/dev/null 2>&1 &"
     exit 0
 
-**TIP** To record verbose logging information to a file, change /dev/null to a file location (config.py verbose must be set to verbose=True).  Note this may slow processing due to additional writing of information and is not recommended on a long term basis.
+**TIP** To record verbose logging information to a file, change /dev/null to a file location (config.py verbose must be set to verbose=True).  You can also set the config.py variable that also sends summary data to a file (recommend you set verbose=False to avoid dual logging)
+
+    logDataToFile = True
+
+Note logging data to a file may slow processing due to additional writing of information and is not recommended on a long term basis.
    
 For Details See GitHub Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
