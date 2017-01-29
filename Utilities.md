@@ -16,7 +16,7 @@ This is a pi-timolo whiptail admin menu interface.  Most common tasks can be acc
 
 * Edit configuration files using nano or config.py menu edit system
 * View configuration settings
-* Convert h264, Joining mp4's or Make videos from jpg files
+* Convert h264, Joining mp4's or Make timelapse videos from timelapse or motion jpg files
 * Checking Run Status of pi-timolo.py and webserver.py
 * Starting and stopping pi-timolo.py and webserver.py
 
