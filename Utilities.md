@@ -25,7 +25,7 @@ To run the menubox.sh
     cd ~/pi-timolo
     ./menubox.sh 
 
-***Note*** If you do not get menu box lines displayed in a putty SSH session, then change. Open the top right hand window icon of putty window and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty select prior to apply select session, default the apply.  
+***Note*** If you do not get menu box lines displayed in a putty SSH session. Open the top left putty window icon and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty, prior to apply select session, default then apply.  
 ![menubox main menu](https://github.com/pageauc/pi-timolo/blob/master/menubox.png)
 
 ### File Management
