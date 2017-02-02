@@ -30,6 +30,11 @@ To stop the pi-timolo and or webserver background task.
 
     cd ~/pi-timolo
     ./pi-timolo.sh stop 
-    ./webserver stop
+    ./webserver.sh stop
+
+You can also do this using [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/Utilities)
+
 
 Trouble shoot problems as required.
+
+
