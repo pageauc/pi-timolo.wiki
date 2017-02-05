@@ -16,5 +16,5 @@ To navigate menu use the keyboard up/down arrow keys or press the first letter o
 
 ***Note*** If you do not get menu box lines displayed in a putty SSH session. Open the top left putty window icon and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty, prior to apply select session, default then apply.  
 
-Screen shot of main menubox.sh menu
+Screen Shot of menubox.sh Main Menu
 ![menubox main menu](https://github.com/pageauc/pi-timolo/blob/master/menubox.png)
