@@ -76,7 +76,7 @@ Edit the user or sudo crontab using command.  (use of sudo is optional)
 
 Add example crontab entry per below then save and exit nano using ctrl-x y
 
-    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
+    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh start > /dev/null"
     # Optional start of makevideo.sh and convid.sh 
     # 0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
     # */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh > /dev/null"
