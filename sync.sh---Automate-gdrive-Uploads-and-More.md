@@ -82,7 +82,7 @@ Add example crontab entry per below then save and exit nano using ctrl-x y
     # */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh > /dev/null"
 
 ###How to Manage sync for multiple Raspberry Pi's
-If you have multiple cameras on different Raspberry Pi computerssyncing to google drive it is advised to change the motion folder name to something unique. You will also need to change the config.py motionDir= setting and sync.sh accordingly.
+If you have multiple cameras on different Raspberry Pi computers that sync to google drive, it is recommended that you change the motion folder name to something unique. You will also need to change the config.py motionDir= setting and sync.sh accordingly.
 
 Important: Verify the config.py has the motion setting to allow triggering of the sync.sh process.
 
