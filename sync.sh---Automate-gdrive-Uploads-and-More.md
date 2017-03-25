@@ -1,6 +1,6 @@
-##sync.sh - Automate gdrive uploads and More
+## sync.sh - Automate gdrive uploads and More
 
-###Introduction
+### Introduction
 sync.sh uses gdrive program to push (sync) local files to a folder on the users google drive. For details on setting up gdrive security see https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync
 
 The default folder in config.py and sync.sh is  
