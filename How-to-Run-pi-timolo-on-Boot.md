@@ -26,6 +26,15 @@ Login and check if pi-timolo.sh and or webserver is running or verify they are r
 
     ps -ef | grep python | grep -v grep
 
+Should this not be the case you can try to start pi-timilo.sh with a cronjob
+
+    sudo crontab -e
+
+Then add these lines to the end of the file and press enter:
+
+    @reboot su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null"
+    @reboot su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null"
+
 To stop the pi-timolo and or webserver background task.
 
     cd ~/pi-timolo
@@ -36,5 +45,4 @@ You can also do this using [menubox.sh](https://github.com/pageauc/pi-timolo/wik
 
 
 Trouble shoot problems as required.
-
 
