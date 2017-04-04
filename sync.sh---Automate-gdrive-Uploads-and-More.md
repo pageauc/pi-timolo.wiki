@@ -21,6 +21,7 @@ The sync.sh script will perform the following
 
 Local Source folder will be created by pi-timolo.py if it does not exist.  The Remote Destination folder on google drive will be created by sync.sh if it does not exist. see sync.sh script for details
 sync.sh will perform the following operations
+
 * Checks if FILES_TO_SYNC= script variable value exists eg *jpg Exits if no match found.  
 * Checks if gdrive is already running. Runs gdrive only if it is not already running to avoid spawning multiple instances  
 * Kills gdrive processes if it has been running too long. default is > 4000 seconds or 67 minutes. (edit the sync.sh script if you need a different time to kill time period).  
@@ -30,7 +31,7 @@ sync.sh will perform the following operations
 * Optionally checks if pi-timolo is running and restarts or reboots system if script force_reboot=true variable is set and pi-timolo.py is not running. I use this for headless remote operation.  
 * Optionally check for a google drive config.py file and remotely update and restart pi-timolo.  This is handy for managing a camera settings remotely.   
 
-###How to Customize Operation of sync.sh
+### How to Customize Operation of sync.sh
 If you need to sync another folder you will need to edit the sync.sh script using nano editor or similar
 
 cd ~/pi-timolo
@@ -65,10 +66,10 @@ nano sync.sh
     WATCH_APP='pi-timolo.py'     # App filename to monitor for Run Status
     FORCE_REBOOT=false           # false - Restart pi-timolo.py if not running    true - Reboot if not running (Use with Caution)  
 
-IMPORTANT - The latest version of sync.sh has better error checking. If a matching remote folder does not exist it will be created. Please review bash script code for details.
+***IMPORTANT*** - The latest version of sync.sh has better error checking. If a matching remote folder does not exist it will be created. Please review bash script code for details.
 Suggest you run sync.sh script from a crontab every 5 minutes or so.
 
-###How to setup crontab to schedule sync.sh
+### How to setup crontab to schedule sync.sh
 Edit the user or sudo crontab using command.  (use of sudo is optional)
 
     sudo crontab -e
@@ -80,12 +81,12 @@ Add example crontab entry per below then save and exit nano using ctrl-x y
     # 0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
     # */1 * * * * su pi -c "/home/pi/pi-timolo/convid.sh > /dev/null"
 
-###How to Manage sync for multiple Raspberry Pi's
+### How to Manage sync for multiple Raspberry Pi's
 If you have multiple cameras on different Raspberry Pi computers that sync to google drive, it is recommended that you change the motion folder name to something unique. You will also need to change the config.py motionDir= setting and sync.sh accordingly.
 
-Important: Verify the config.py has the motion setting to allow triggering of the sync.sh process.
+***Important*** - Verify the config.py has the motion setting to allow triggering of the sync.sh process.
 
-###Enable pi-timolo.py syncLockFile
+### Enable pi-timolo.py syncLockFile
 Use the config.py file using nano editor
 
     cd ~/pi-timolo
