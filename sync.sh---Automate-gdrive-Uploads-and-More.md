@@ -37,7 +37,8 @@ If you need to sync another folder you will need to edit the sync.sh script usin
     cd ~/pi-timolo
     nano sync.sh
 
-Edit variables per comments
+Edit variables in nano per comments.  No spaces between = and variable and follow example case. Ctrl-x y to save changes.
+
     # ---------------  Local to Remote File Sync Settings --------------
     SYNC_ON=true                 # true - Do Remote Sync  false - Non
     SYNC_DIR='media/motion'      # relative to this script folder - location of files to sync
