@@ -34,13 +34,13 @@ sync.sh will perform the following operations
 ### How to Customize Operation of sync.sh
 If you need to sync another folder you will need to edit the sync.sh script using nano editor or similar
 
-cd ~/pi-timolo
-nano sync.sh
+    cd ~/pi-timolo
+    nano sync.sh
 
-
+Edit variables per comments
     # ---------------  Local to Remote File Sync Settings --------------
     SYNC_ON=true                 # true - Do Remote Sync  false - Non
-    SYNC_DIR='media/motion'            # relative to this script folder - location of files to sync
+    SYNC_DIR='media/motion'      # relative to this script folder - location of files to sync
     FILES_TO_SYNC='*jpg'         # Set the type of files to sync * for all
     CHECK_FOR_SYNC_FILE=true     # true if sync file below is required otherwise set to false always sync
     SYNC_FILE_PATH=$PROG_DIR/pi-timolo.sync  # name of pi-timolo sync lock filename
