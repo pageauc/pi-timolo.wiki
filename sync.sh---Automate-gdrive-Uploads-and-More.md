@@ -5,19 +5,11 @@ sync.sh uses gdrive program to push (sync) local files to a folder on the users 
 
 The default folder in config.py and sync.sh is  
  
-    ~/pi-timolo/motion
+    ~/pi-timolo/media/motion
 
 The folder location can be changed by editing pi-timolo.py and sync.sh variables (they must match each other). For more details see section below - How to Customize Operation of sync.sh 
 
 sync.sh Can also be re purposed to sync files other than pi-timolo images.
-
-### Alternative DropBox solution
-
-If you would like to copy/sync files to a DropBox folder then more information can be found here.   
-[How to use DropBox with Raspberry Pi](http://raspi.tv/2013/how-to-use-dropbox-with-raspberry-pi)   
-Also see More info at [GitHub dropbox-uploader.sh Project Repo](https://github.com/andreafabrizi/Dropbox-Uploader)
-
-Note: You will need to add/modify pi-timolo project to implement the dropbox-uploader.sh alternative.  Raise a github issue and if there is enough interest, I will look at including this alternative as part of the pi-timolo project.
 
 ###How to Run sync.sh
 Run sync.sh script to test google drive syncing with specified local folder default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
@@ -45,10 +37,9 @@ cd ~/pi-timolo
 nano sync.sh
 
 
-    Edit the following variables as required
     # ---------------  Local to Remote File Sync Settings --------------
     SYNC_ON=true                 # true - Do Remote Sync  false - Non
-    SYNC_DIR='motion'            # relative to this script folder - location of files to sync
+    SYNC_DIR='media/motion'            # relative to this script folder - location of files to sync
     FILES_TO_SYNC='*jpg'         # Set the type of files to sync * for all
     CHECK_FOR_SYNC_FILE=true     # true if sync file below is required otherwise set to false always sync
     SYNC_FILE_PATH=$PROG_DIR/pi-timolo.sync  # name of pi-timolo sync lock filename
@@ -58,8 +49,16 @@ nano sync.sh
     # to local pi-timolo config.py file and restart pi-timolo.
     REMOTE_CONFIG_ON=false                 # true - Check for remote config file and install, false - Ignore Checking
     REMOTE_CONFIG_DIR='sync_config_cam1'   # Remote Config Folder on google drive (Will be Created if Does Not Exist)
-    REMOTE_CONFIG_FILE='config.py'         # Name of new pi-timolo config file on google drive 
+    REMOTE_CONFIG_FILE='config.py'         # Name of new pi-timolo config file on google drive
     LOCAL_CONFIG_FILE='config.py'          # pi-timolo configuration variables file (default)
+
+    # ------------------ Remote Sync Wipe Settings -------------------
+    # Remote Wipe will erase all Files in the syc folder ater syncing 
+    # as long as a file wipe.me is located in the remote google drive
+    REMOTE_WIPE_ON=false                   # true - Check for wipe.me file and wipe sync folder, false - Ignore Checking
+    REMOTE_WIPE_DIR='sync_config_cam1'     # Remote Wipe Folder on google drive (Will be Created if Does Not Exist)
+    REMOTE_WIPE_FILE='wipe.me'             # Name of the wipe file on google drive
+    REMOTE_WIPE_SAFE=true                  # true - only synced files get deleted but this is slow, false- all jpg files get deleted 
 
     # -------------------- Watch App Settings --------------------------
     WATCH_APP_ON=false           # false - off  true - Check if app is running and restart or reboot
@@ -100,3 +99,10 @@ The pi-timolo.sync file will then be created when motion images are created. Che
 
     ./pi-timolo.py
 
+### Alternative DropBox solution
+
+If you would like to copy/sync files to a DropBox folder then more information can be found here.   
+[How to use DropBox with Raspberry Pi](http://raspi.tv/2013/how-to-use-dropbox-with-raspberry-pi)   
+Also see More info at [GitHub dropbox-uploader.sh Project Repo](https://github.com/andreafabrizi/Dropbox-Uploader)
+
+Note: You will need to add/modify pi-timolo project to implement the dropbox-uploader.sh alternative.  Raise a github issue and if there is enough interest, I will look at including this alternative as part of the pi-timolo project.
