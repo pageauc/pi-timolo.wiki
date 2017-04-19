@@ -27,6 +27,11 @@ pi-timolo-install.sh will perform the following
 
     sudo rpi-update   
 
+If an update was done then reboot and perform a raspberry pi update and upgrade
+
+    sudo apt-get update
+    sudo apt-get upgrade
+
 ### Run pi-timolo
 
 To Run pi-timolo perform the following commands.    
