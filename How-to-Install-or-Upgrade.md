@@ -1,13 +1,13 @@
 ### Quick Install
-
-For easy pi-timolo install onto raspbian RPI.
+For easy pi-timolo install onto raspbian Raspberry Pi Computer.
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash  
 
 From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
 Then select ssh(Putty) window, mouse right click, paste. The command will download and execute the GitHub pi-timolo-install.sh script.  Note Internet connection required.
 
-or Manual Install if you wish to review install script prior to execution
+### Manual Install
+if you wish to review install script prior to execution
 
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
@@ -21,6 +21,12 @@ pi-timolo-install.sh will perform the following
 * install required dependencies
 * Install gdrive into /usr/local/bin
 
+***IMPORTANT:***  If you are experiencing issues with pi-camera images like greenish images or low light issues you may want to update the raspberry pi firmware using the following command.  Caution is advised so backup any essential files if needed. Make sure Raspberry Pi has internet access.  From a SSH console or desktop terminal session execute the following command to update firmware.  If the firmware is out of date you will be asked to update or you will just get a message that you have the latest firmware.
+
+    sudo rpi-update   
+
+### Run pi-timolo
+
 To Run pi-timolo perform the following commands.    
 
     cd ~/pi-timolo
@@ -28,7 +34,7 @@ To Run pi-timolo perform the following commands.
 
 Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py. This will create any required image storage folder(s) per settings in config.py (default motion only with timelapse disabled)     
 
-* NOTE - If you are running Jessie Lite and get an error regarding fonts then this may be due to the upgrade.  Reboot
+****NOTE:*** If you are running Jessie Lite and get an error regarding fonts then this may be due to the upgrade.  Reboot
 and rerun install for font dependencies per command below
 
     sudo apt-get install -yq fonts-freefont-ttf
