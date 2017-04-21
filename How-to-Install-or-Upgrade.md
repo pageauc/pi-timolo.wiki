@@ -32,7 +32,7 @@ If you are just interested in a minimal upgrade (must have pi-timolo previously 
 
 ### Update Firmware (optional)
 
-***IMPORTANT:***  If you are experiencing issues with pi-camera images like greenish images or low light issues you may want to update the raspberry pi firmware using the following command.  Caution is advised so backup any essential files if needed. Make sure Raspberry Pi has internet access.  From a SSH console or desktop terminal session execute the following command to update firmware.  If the firmware is out of date you will be asked to update or you will just get a message that you have the latest firmware.
+***IMPORTANT:***  pi-timolo.py release 4.50 or greater fixes problems with green or tinted images.  If you are still experiencing issues with pi-camera images may want to update the raspberry pi firmware using the following command.  Caution You should Backup any essential files if needed. Make sure Raspberry Pi has internet access.  From a SSH console or desktop terminal session execute the following command to update firmware.  If the firmware is out of date you will be asked to upgrade or you will just get a message that you have the latest firmware.
 
     sudo rpi-update   
 
