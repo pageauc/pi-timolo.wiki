@@ -21,6 +21,15 @@ pi-timolo-install.sh will perform the following
 * install required dependencies
 * Install gdrive into /usr/local/bin
 
+Minimal Upgrade
+
+If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session. Edit config.py to transfer any customized settings from config.py.old
+
+    cd ~/pi-timolo
+    cp config.py config.py.old
+    wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py
+    wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py   
+
 ### Update Firmware (optional)
 
 ***IMPORTANT:***  If you are experiencing issues with pi-camera images like greenish images or low light issues you may want to update the raspberry pi firmware using the following command.  Caution is advised so backup any essential files if needed. Make sure Raspberry Pi has internet access.  From a SSH console or desktop terminal session execute the following command to update firmware.  If the firmware is out of date you will be asked to update or you will just get a message that you have the latest firmware.
