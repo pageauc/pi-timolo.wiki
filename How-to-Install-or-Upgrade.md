@@ -21,7 +21,7 @@ pi-timolo-install.sh will perform the following
 * install required dependencies
 * Install gdrive into /usr/local/bin
 
-Minimal Upgrade
+### Minimal Upgrade
 
 If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session. Edit config.py to transfer any customized settings from config.py.old
 
