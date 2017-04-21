@@ -8,13 +8,14 @@ Then select ssh(Putty) window, mouse right click, paste. The command will downlo
 
 ### Minimal Upgrade
 
-If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session. Edit config.py to transfer any customized settings from config.py.old
+If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session execute the following commands.
 
     cd ~/pi-timolo
     cp config.py config.py.old
     wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py
     wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py   
 
+Edit config.py to transfer any customized settings from config.py.old
 
 ### Manual Install
 if you wish to review install script prior to execution
