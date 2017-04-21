@@ -6,6 +6,16 @@ For easy pi-timolo install onto raspbian Raspberry Pi Computer.
 From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
 Then select ssh(Putty) window, mouse right click, paste. The command will download and execute the GitHub pi-timolo-install.sh script.  Note Internet connection required.
 
+### Minimal Upgrade
+
+If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session. Edit config.py to transfer any customized settings from config.py.old
+
+    cd ~/pi-timolo
+    cp config.py config.py.old
+    wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py
+    wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py   
+
+
 ### Manual Install
 if you wish to review install script prior to execution
 
@@ -20,15 +30,6 @@ pi-timolo-install.sh will perform the following
 * Perform a RPI apt-get update and upgrade
 * install required dependencies
 * Install gdrive into /usr/local/bin
-
-### Minimal Upgrade
-
-If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session. Edit config.py to transfer any customized settings from config.py.old
-
-    cd ~/pi-timolo
-    cp config.py config.py.old
-    wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py
-    wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py   
 
 ### Update Firmware (optional)
 
