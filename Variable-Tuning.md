@@ -9,5 +9,6 @@ press ctrl-x y to save changes.
 
 ### Tuning Day Night Settings
 
+Day/Night transitions may need to be tuned in order to avoid over bright or over dark changes during lighting changes. 
 
 
