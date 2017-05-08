@@ -40,9 +40,9 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Allows logging of summary data to a file or detailed verbose data when enabled   
 - Includes sync.sh and gdrive binary to [sync files with your google drive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync) for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
 - Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to dynamically view files (images/videos) from a network computer web browser.
-- Option to use threaded video streaming for motion detection.  This speeds frame rate 
+- Option to use threaded video streaming for motion detection.  This speeds image frame rate 
 - Option for creating DateTime named subfolders with new folder creation triggered by MaxFiles or MaxHours 
-- Option for maintaining a specified number of the most recent files in a separate folders
+- Option for maintaining a specified number of the most recent files in separate motion or timelapse folders
 - Option to manage disk space by deleting older files.  A free space value is used as trigger deletion of oldest files
 - Includes makevideo.sh script to help [create timelapse mp4 or avi videos from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
 - Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [google drive if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
