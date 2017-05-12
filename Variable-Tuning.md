@@ -9,7 +9,7 @@ press ctrl-x y to save changes.
 
 ### Template config.py Files
 Two config.py templates are installed.
-* config.py.stream uses video streaming thread (best with quad core)
+* config.py.stream uses video streaming thread for motion detection (best with quad core)
 * config.py.default uses normal picamera image capture for motion detection and is less resource intensive for single core RPI's   
 
 Make a backup of config.py then copy a template over the original config.py per example below
