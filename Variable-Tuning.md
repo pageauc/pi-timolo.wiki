@@ -15,7 +15,7 @@ Make a backup of config.py then Copy a template over the original config.py per 
 
     cd ~/pi-timolo.py
     cp config.py config.py.bak
-    cp config.py.stream config.py
+    cp config.py.stream config.py   
 
 Note: use nano to reinstate any customized settings
 
