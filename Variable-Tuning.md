@@ -7,7 +7,7 @@ pi-timolo.py variables are stored in the config.py file.  Use nano or menubox.sh
 
 press ctrl-x y to save changes.
 
-### Template config.py Files
+### config.py Template Files
 Two config.py templates are installed.
 * config.py.stream uses video streaming thread for motion detection (best with quad core)
 * config.py.default uses normal picamera image capture for motion detection and is less resource intensive for single core RPI's   
