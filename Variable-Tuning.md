@@ -11,11 +11,11 @@ press ctrl-x y to save changes.
 Two config.py templates are installed.
 * config.py.stream uses video streaming thread (best with quad core)
 * config.py.default uses normal picamera image capture for motion detection and is less resource intensive for single core RPI's
-Make a backup of config.py then Copy a template over the original config.py per example below
+Make a backup of config.py then copy a template over the original config.py per example below
 
-    cd ~/pi-timolo.py
-    cp config.py config.py.bak
-    cp config.py.stream config.py   
+    cd ~/pi-timolo.py    
+    cp config.py config.py.bak    
+    cp config.py.stream config.py       
 
 Note: use nano to reinstate any customized settings
 
