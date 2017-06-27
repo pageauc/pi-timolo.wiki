@@ -4,24 +4,22 @@ Quite often you will need to save image files to a NAS, external share or USB at
 
 #### Use USBMount to automount USB storage devices
 
-*** To install usbmount ***
+##### install usbmount
 
     sudo apt-get install usbmount -y
 
-*** Edit configuration ***
+##### Edit configuration
     sudo nano /etc/usbmount/usbmount.conf
 
 See https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite for details on configuring usbmount
 
-Edit the following lines to make fat32 memory stick writable
+Install support for NTFS and EXFAT file systems if required.
 
-*** Test ***
+Edit the following lines to make fat32 memory stick writable by pi user.
 
-Insert a usb mass storage device. by default it will mount at /media/usb
+#### Test
 
-More information at these links
-
-https://codeyarns.com/2015/07/03/how-to-configure-usbmount/
+Insert a usb mass storage device. By default it will mount at /media/usb0-9  0-9 is a sequence number for each usb storage device plugged in.  
 
 #### Prepare storage drive
 
