@@ -8,18 +8,19 @@ Quite often you will need to save image files to a NAS, external share or USB at
 
 Note mount points will be created in /media folder eg usb0, usb1 etc.  When a usb storage device is installed it will mount at the next available mount point starting at usb0
 
-#### Edit usbmount configuration
-
-    sudo nano /etc/usbmount/usbmount.conf
-
-See https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite for details on configuring usbmount
-
-#### Install Additional FS support
+#### Install Additional File system support (if required)
 
 If you need NTFS and/or EXFAT file systems install the support files per commands below. (note latest full jessie should already have ntfs and vfat libraries installed).
 
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse 
+
+#### Edit usbmount configuration
+
+    sudo nano /etc/usbmount/usbmount.conf
+
+For additional usbmount configuration information see   
+https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite 
 
 Edit usbmount configuration file and edit the FS_MOUNTOPTIONS= line to be similar to below. Note each file system is separated by a space (no spaces for a specific file system)
 
