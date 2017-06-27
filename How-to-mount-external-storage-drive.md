@@ -2,7 +2,7 @@ Quite often you will need to save image files to a NAS, external share or USB at
 
 ### How to use usbmount to auto mount USB storage devices
 
-#### install usbmount
+#### Install usbmount
 
     sudo apt-get install usbmount 
 
@@ -15,7 +15,7 @@ If you need NTFS and/or EXFAT file systems install the support files per command
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse 
 
-#### configure usbmount
+#### Configure usbmount
 
     sudo nano /etc/usbmount/usbmount.conf
 
