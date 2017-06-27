@@ -6,19 +6,20 @@ Quite often you will need to save image files to a NAS, external share or USB at
 
 ##### install usbmount
 
-    sudo apt-get install usbmount -y
+    sudo apt-get install usbmount 
 
 ##### Edit configuration
+
     sudo nano /etc/usbmount/usbmount.conf
 
 See https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite for details on configuring usbmount
 
-Install support for NTFS and EXFAT file systems if required.
+Install support for NTFS and EXFAT file systems if required (note latest full jessie should have ntfs).
 
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse 
 
-Edit the following lines to make fat32 memory stick writable by pi user.
+Edit the following lines to make fat32 and exfat memory stick writable by pi user.
 
 ##### Test usbmount
 
