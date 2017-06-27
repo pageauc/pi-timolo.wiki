@@ -1,12 +1,12 @@
-### How to mount external USB sticks or Hard drives
-
 Quite often you will need to save image files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
 
-### Use USBMount to automount USB storage devices
+### How to use usbmount to auto mount USB storage devices
 
 #### install usbmount
 
     sudo apt-get install usbmount 
+
+Note mount points will be created in /media folder eg usb0, usb1 etc.  When a usb storage device is installed it will mount at the next available mount point starting at usb0
 
 #### Edit usbmount configuration
 
