@@ -15,7 +15,7 @@ If you need NTFS and/or EXFAT file systems install the support files per command
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse 
 
-#### Edit usbmount configuration
+#### configure usbmount
 
     sudo nano /etc/usbmount/usbmount.conf
 
