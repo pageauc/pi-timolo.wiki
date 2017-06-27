@@ -6,7 +6,7 @@ Quite often you will need to save image/video files to a NAS, external share or 
 
     sudo apt-get install usbmount 
 
-Note mount points will be created in /media folder eg usb0, usb1 etc.  When a usb storage device is installed it will mount at the next available mount point starting at usb0
+Note mount points will be created in /media folder eg usb0, usb1 etc.  When a usb storage device is inserted, it will mount at the next available mount point starting at usb0
 
 #### Install Additional File system support (if required)
 
