@@ -27,7 +27,7 @@ Edit the following lines as required
 
     ENABLED=1
     FILESYSTEMS="vfat exfat ntfs fuseblk ext2 ext3 ext4 hfsplus"
-    FS_MOUNTOPTIONS="-fstype=ntfs-3g,nls=utf8,umask=007,gid=46-fstype=fuseblk,nls=utf8,umask=007,gid=46 -fstype=vfat,gid=1000,uid=1000,umask=007 -fstype=exfat,gid=100,uid=1000,umask=007"
+    FS_MOUNTOPTIONS="-fstype=ntfs-3g,nls=utf8,umask=007,gid=46-fstype=fuseblk,nls=utf8,umask=007,gid=46 -fstype=vfat,gid=1000,uid=1000,umask=007 -fstype=exfat,gid=1000,uid=1000,umask=007"
 
 ctrl-x y to save changes
 
