@@ -10,10 +10,10 @@ Note mount points will be created in /media folder eg usb0, usb1 etc.  When a us
 
 #### Install Additional File system support (if required)
 
-If you need NTFS and/or EXFAT file systems install the support files per commands below. (note latest full jessie should already have ntfs and vfat libraries installed).
+If you need NTFS and/or EXFAT file systems support then install the required support files per commands below. (note latest full jessie should already have ntfs and vfat libraries installed).
 
     sudo apt-get install ntfs-3g
-    sudo apt-get install exfat-fuse 
+    sudo apt-get install exfat-fuse
 
 #### Configure usbmount
 
