@@ -2,19 +2,21 @@
 
 Quite often you will need to save image files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
 
-#### Use USBMount to automount USB storage devices
+### Use USBMount to automount USB storage devices
 
-##### install usbmount
+#### install usbmount
 
     sudo apt-get install usbmount 
 
-##### Edit configuration
+#### Edit usbmount configuration
 
     sudo nano /etc/usbmount/usbmount.conf
 
 See https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite for details on configuring usbmount
 
-Install support for NTFS and EXFAT file systems if required (note latest full jessie should have ntfs).
+#### Install Additional FS support
+
+If you need NTFS and/or EXFAT file systems install the support files per commands below. (note latest full jessie should already have ntfs and vfat libraries installed).
 
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse 
@@ -25,7 +27,7 @@ Edit usbmount configuration file and edit the FS_MOUNTOPTIONS= line to be simila
 
     FS_MOUNTOPTIONS="-fstype=ntfs-3g,nls=utf8,umask=007,gid=46-fstype=fuseblk,nls=utf8,umask=007,gid=46 -fstype=vfat,gid=1000,uid=1000,umask=007 fstype=exfat,gid=100,uid=1000,umask=007"
 
-##### Test usbmount
+Test usbmount
 
 Insert a usb mass storage device. By default it will mount at /media/usb0-7  0-7 is a sequence number for each usb storage device plugged in. Test if you can write to the device.  If not then edit the /etc/usbmount/usbmount.conf file
 
@@ -34,7 +36,7 @@ You can create links from pi-timolo to a one of the mount points per example bel
     cd ~/pi-timolo/media
     ln -s /media/usb0 usb0
 
-#### Prepare storage drive
+### Prepare storage drive
 
 You do not need to change pi-timolo.py code. config.py will need to be edited to point to the drive mount point or a link to the mount point. I normally attach an external usb Hard drive, partition and formated with to ext4 file system using gparted. 
  
