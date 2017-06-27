@@ -1,4 +1,4 @@
-### How to mount an external USB or Hard drive
+### How to mount external USB sticks or Hard drives
 
 Quite often you will need to save image files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
 
