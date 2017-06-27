@@ -19,7 +19,11 @@ Install support for NTFS and EXFAT file systems if required (note latest full je
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse 
 
-Edit the following lines to make fat32 and exfat memory stick writable by pi user.
+Edit usbmount configuration file and edit the FS_MOUNTOPTIONS= line to be similar to below. Note each file system is separated by a space (no spaces for a specific file system)
+
+    sudo nano /etc/usbmount/usbmount.conf
+
+    FS_MOUNTOPTIONS="-fstype=ntfs-3g,nls=utf8,umask=007,gid=46-fstype=fuseblk,nls=utf8,umask=007,gid=46 -fstype=vfat,gid=1000,uid=1000,umask=007 fstype=exfat,gid=100,uid=1000,umask=007"
 
 ##### Test usbmount
 
