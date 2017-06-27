@@ -25,7 +25,10 @@ Edit the following lines to make fat32 and exfat memory stick writable by pi use
 
 Insert a usb mass storage device. By default it will mount at /media/usb0-7  0-7 is a sequence number for each usb storage device plugged in. Test if you can write to the device.  If not then edit the /etc/usbmount/usbmount.conf file
 
- 
+You can create links from pi-timolo to a one of the mount points per example below  
+
+    cd ~/pi-timolo/media
+    ln -s /media/usb0 usb0
 
 #### Prepare storage drive
 
