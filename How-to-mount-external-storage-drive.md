@@ -15,11 +15,16 @@ See https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-
 
 Install support for NTFS and EXFAT file systems if required.
 
+    sudo apt-get install ntfs-3g
+    sudo apt-get install exfat-fuse 
+
 Edit the following lines to make fat32 memory stick writable by pi user.
 
-#### Test
+##### Test usbmount
 
-Insert a usb mass storage device. By default it will mount at /media/usb0-9  0-9 is a sequence number for each usb storage device plugged in.  
+Insert a usb mass storage device. By default it will mount at /media/usb0-7  0-7 is a sequence number for each usb storage device plugged in. Test if you can write to the device.  If not then edit the /etc/usbmount/usbmount.conf file
+
+ 
 
 #### Prepare storage drive
 
