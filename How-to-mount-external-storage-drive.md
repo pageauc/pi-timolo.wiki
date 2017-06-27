@@ -19,17 +19,19 @@ If you need NTFS and/or EXFAT file systems install the support files per command
 
     sudo nano /etc/usbmount/usbmount.conf
 
-For additional usbmount configuration information see   
-https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite 
-
-Edit usbmount configuration file and edit the FS_MOUNTOPTIONS= line to be similar to below. Note each file system is separated by a space (no spaces for a specific file system)
+Edit usbmount configuration file similar to below. Note each file system is delimited by a space (no spaces for a specific file system)  From an SSH or terminal session
 
     sudo nano /etc/usbmount/usbmount.conf
 
 Edit the following lines as required
-
+    ENABLED=1
     FILESYSTEMS="vfat exfat ntfs fuseblk ext2 ext3 ext4 hfsplus"
     FS_MOUNTOPTIONS="-fstype=ntfs-3g,nls=utf8,umask=007,gid=46-fstype=fuseblk,nls=utf8,umask=007,gid=46 -fstype=vfat,gid=1000,uid=1000,umask=007 fstype=exfat,gid=100,uid=1000,umask=007"
+
+ctrl-x y to save changes
+
+For additional usbmount configuration information see   
+https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite 
 
 Test usbmount
 
