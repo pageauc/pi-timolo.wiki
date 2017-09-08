@@ -23,7 +23,7 @@ camera module mounting position in the fake security camera case.
 Review the various config.py settings and edit as desired.
 use ctrl-x to save file and exit nano editor.
 
-###Disable Camera LED
+### Disable Camera LED
 
 To disable the red LED you simply need to add the following line to your config.txt file :
 
