@@ -40,7 +40,7 @@ The default config.py motion track setting is
 
     motionTrackQuickPic=True 
 
-that uses a stream image since it is much faster. If you want better quality motion image then set
+that uses a stream image since it is much faster. If you want better quality motion images, then set
 
     motionTrackQuickPic=False 
  
