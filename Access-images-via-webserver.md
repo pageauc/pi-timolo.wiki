@@ -1,4 +1,4 @@
-##How to View Folder Content via webserver
+## How to View Folder Content via webserver
 
 ### webserver.py
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
