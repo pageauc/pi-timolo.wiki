@@ -10,8 +10,7 @@ press ctrl-x y to save changes.
 ### config.py Template Files
 Two config.py templates are installed.
 * config.py is the file that is read by pi-timolo.py.  This would be the file you would edit
-* config.py.default is a backup copy of the with default settings.  Copy this over the original config.py file to reinstate default settings if needed per
-Make a backup of config.py then copy a template over the original config.py per example below
+* config.py.default is a backup copy of the with default settings.  Copy this over the original config.py file to reinstate default settings if needed per console commands below
 
     cd ~/pi-timolo  
     cp config.py config.py.bak  
