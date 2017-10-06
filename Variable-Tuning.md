@@ -25,8 +25,8 @@ You can specify if you want to suppress taking images/video during daylight or n
     noNightShots = False     
     noDayShots = False
 
-Set the appropriate or desired setting to True.  Note Setting them both to True will suppress taking any/all images/video
-Example below will turn off taking images during twilight/night based on light levels.
+Set the appropriate or desired setting to True.  Note Setting them both to True will suppress taking any/all images/video   
+Example below will suppress taking mages during twilight/night conditions based on Low Light variable settings.
 
     noNightShots = True     
     noDayShots = False
