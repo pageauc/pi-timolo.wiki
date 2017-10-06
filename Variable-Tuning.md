@@ -1,4 +1,6 @@
-## pi-timolo.py Tuning
+## Variable Tuning
+
+### Editing variables
 
 pi-timolo.py variables are stored in the config.py file.  Use nano or menubox.sh to edit the variables
 
@@ -7,10 +9,9 @@ pi-timolo.py variables are stored in the config.py file.  Use nano or menubox.sh
 
 press ctrl-x y to save changes.
 
-### config.py Template Files
 Two config.py templates are installed.
-* config.py is the file that is read by pi-timolo.py.  This would be the file you would edit
-* config.py.default is a backup copy of the with default settings.  Copy this over the original config.py file to reinstate default settings if needed per console commands below
+* config.py is the file that is read by pi-timolo.py.  This would be the file you would edit per above
+* config.py.default is a backup copy of the original default config.py file.  To restore an original configuration you can copy this file over the original config.py file per console commands below
 
     cd ~/pi-timolo  
     cp config.py config.py.bak  
