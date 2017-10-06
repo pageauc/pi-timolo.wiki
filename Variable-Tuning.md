@@ -59,11 +59,13 @@ The image taken can be a normal pi-camera image that needs a second or so to swi
 
 If motionTrackQuickPic is set to True then the image resolution will be lower since a video frame image is saved that can catch the movement immediately and therefore catch a quick moving motion.  Use the following setting 
 
+    motionVideoOn = False
     motionTrackOn = True        # default= True True=Turns Motion Detect On, False=Off
     motionTrackQuickPic = True  # default= False True= save a frame image instead of switching out of opencv
 
 Otherwise you can just take a normal picamera image after a few seconds depending on lighting conditions.  Note motionTrack can be either True or False.  motionTrackQuickPic is automatically disabled if motionTrackOn is False
 
+    motionVideoOn = False
     motionTrackQuickPic = False  # default= False True= save a frame image instead of switching out of opencv
 
 
