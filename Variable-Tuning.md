@@ -20,9 +20,15 @@ Note: use nano to reinstate any customized settings
 
 ### Tuning for Day Night Settings
 
-You can also specify if you want to automatically turn off camera settings during daylight or night time. The default is False or both day and night images. Setting them both to True will take no images
+You can specify if you want to suppress taking images/video during daylight or night time. The default is False for both settings below or take images for both day and night. 
 
     noNightShots = False     
+    noDayShots = False
+
+Set the appropriate or desired setting to True.  Note Setting them both to True will suppress taking any/all images/video
+Example below will turn off taking images during twilight/night based on light levels.
+
+    noNightShots = True     
     noDayShots = False
 
 ### Tuning for Twilight or other lighting changes
