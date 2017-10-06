@@ -1,5 +1,3 @@
-## Variable Tuning
-
 ### Editing variables
 
 pi-timolo.py variables are stored in the config.py file.  Use nano or menubox.sh to edit the variables
