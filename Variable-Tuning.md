@@ -96,7 +96,7 @@ Otherwise you can just take a normal picamera image after a few seconds dependin
 
 Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates but will take an image immediately if motion tracking is activated, at which time the 300 motionForce seconds wait will restart.
 
-5 - You can turn put the camera into a Dash Cam mode where video is taken continuously.  You can specify the duration of each video segment.  video Repeat is On then Motion and Time lapse features are disabled.  
+5 - You can put the camera into a Dash Cam video Repeat mode where video is taken continuously.  You can specify the duration of each video segment. When video Repeat mode is enabled, it will suppress Motion and/or Time lapse modes  
 
     videoRepeatOn = True
 
