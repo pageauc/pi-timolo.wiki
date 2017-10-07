@@ -51,7 +51,7 @@ Motion (non tracking) is simply something moved in frame. This can be generated 
     motionTrackOn = True        # default= True True=Turns Motion Detect On, False=Off
     videoRepeatOn = False
 
-## Tuning for Motion or Motion Tracking Detection/Triggering
+## Actions When Motion Detected or Motion Tracking Triggered
 
 Below are several example settings for what to do if motion or motion tracking is detected or triggered.
 
