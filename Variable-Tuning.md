@@ -64,7 +64,7 @@ Takes a single pi-camera image rather than a video
 
 The image taken can be a normal pi-camera image that needs a second or so to switch from video motion tracking streaming mode to normal camera operation.  This can often miss quick moving motion.
 
-#### Motion Quick Video Stream Image Mode (minimal delay)
+#### Motion Quick Image from Video Stream Mode (minimal delay)
 If motionTrackQuickPic is set to True then the image resolution will be lower since a video frame image is saved that can catch the movement immediately and therefore catch a quick moving motion.  Use the following setting 
 
     motionVideoOn = False
