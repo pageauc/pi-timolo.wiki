@@ -55,7 +55,8 @@ Motion (non tracking) is simply something moved in frame. This can be generated 
 
 Below are several example settings for what to do if motion or motion tracking is detected or triggered.
 
-1 - Take a single image rather than a video
+#### Motion Camera Image Mode
+Takes a single pi-camera image rather than a video
 
     motionVideoOn = False
     motionQuickTLOn = False
@@ -63,6 +64,7 @@ Below are several example settings for what to do if motion or motion tracking i
 
 The image taken can be a normal pi-camera image that needs a second or so to switch from video motion tracking streaming mode to normal camera operation.  This can often miss quick moving motion.
 
+#### Motion Quick Video Stream Image Mode (minimal delay)
 If motionTrackQuickPic is set to True then the image resolution will be lower since a video frame image is saved that can catch the movement immediately and therefore catch a quick moving motion.  Use the following setting 
 
     motionVideoOn = False
@@ -76,26 +78,30 @@ Otherwise you can just take a normal picamera image after a few seconds dependin
     motionTrackQuickPic = False  # default= False True= save a frame image instead of switching out of opencv
     videoRepeatOn = False
 
-2 - Take a series of quick timelapse images for a specific time period eg 60 seconds and interval between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.
+#### Motion Quick Time Lapse Mode
+Take a series of quick timelapse images for a specific time period eg 60 seconds and interval between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.
 
     motionVideoOn = False
     motionQuickTLOn = True  
     motionQuickTLTimer = 60     
     motionQuickTLInterval =  5 
   
-3 - Take a Video for a specified time period eg 10 seconds per example below
+#### Motion Video Mode
+Take a Video for a specified time period eg 10 seconds per example below
 
     motionVideoOn = True      
     motionVideoTimer = 10  
     videoRepeatOn = False
 
-4 - You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. zero will disable this feature.
+#### Force image if No Motion for Specified Time Period
+You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. zero will disable this feature.
 
     motionForce = 3600
 
 Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates but will take an image immediately if motion tracking is activated, at which time the 300 motionForce seconds wait will restart.
 
-5 - You can put the camera into a Dash Cam video Repeat mode where video is taken continuously.  You can specify the duration of each video segment. When video Repeat mode is enabled, it will suppress Motion and/or Time lapse modes  
+#### Video Repeat Dash Cam Mode
+You can put the camera into a Dash Cam video Repeat mode where video is taken continuously.  You can specify the duration of each video segment. When video Repeat mode is enabled, it will suppress Motion and/or Time lapse modes  
 
     videoRepeatOn = True
 
