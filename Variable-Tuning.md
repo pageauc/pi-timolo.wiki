@@ -30,9 +30,10 @@ Example below will suppress taking mages during twilight/night conditions based 
     noNightShots = True     
     noDayShots = False
 
-## Tuning for Twilight or Other Lighting Changes
+## Tuning for Low Light
 
-Day/Night transitions may need to be tuned in order to avoid over bright or over dark changes during twilight or inside or outside lighting changes. The default settings should work OK in most situations.
+Low Light conditions can be due to Twilight, Night, overcast, interior lighting changes, Etc
+Day/Night lighting transitions can be tuned to avoid over bright or over dark image. Most lighting transitions are handled by camera automatic settings.  Once the camera is below the capability of automatic adjustment the thresholds for twilight, dark and black settings use preset variables below.  These variables can be used to tweak image brightness and quality. Verbose logging data should be used to assist with variable changes.  The default settings should work OK in most situations and may only need minor adjustments.
 
     nightTwilightThreshold = 90 # default= 90 dayPixAve where twilight starts (framerate_range shutter)
     nightDarkThreshold = 50     # default= 50 dayPixAve where camera variable shutter long exposure starts
