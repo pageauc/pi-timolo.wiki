@@ -30,7 +30,7 @@ Example below will suppress taking mages during twilight/night conditions based 
     noNightShots = True     
     noDayShots = False
 
-## Tuning for Twilight or other lighting changes
+## Tuning for Twilight or Other Lighting Changes
 
 Day/Night transitions may need to be tuned in order to avoid over bright or over dark changes during twilight or inside or outside lighting changes. The default settings should work OK in most situations.
 
