@@ -95,11 +95,11 @@ Take a Video for a specified time period eg 10 seconds per example below
     videoRepeatOn = False
 
 ## Force image if No Motion for Specified Time Period
-You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. zero will disable this feature.
+You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. Zero will disable this feature (pi-timolo ver 7.9 or greater).
 
     motionForce = 3600
 
-Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates but will take an image immediately if motion tracking is activated, at which time the 300 motionForce seconds wait will restart.
+Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates when in motion mode but will take an image immediately if motion tracking is activated, at which time the 300 second motionForce wait will restart.
 
 ## Video Repeat Dash Cam Mode
 You can put the camera into a Dash Cam video Repeat mode where video is taken continuously.  You can specify the duration of each video segment. When video Repeat mode is enabled, it will suppress Motion and/or Time lapse modes  
