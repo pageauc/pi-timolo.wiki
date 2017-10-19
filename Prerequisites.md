@@ -21,3 +21,4 @@ somewhat independent of the folder names etc. This minimizes hard coding
 folder names in the scripts. If you run the script manually from the
 command line then settings, then logging activity information can be enabled to display status and error information on the console.
 
+[Installation or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
