@@ -53,3 +53,5 @@ Note You can also adjust default jpg image quality using the config.py image set
 20 is the default camera quality and should be OK.
 
 Please Note: The original pi-timolo.py was converted to use opencv motion tracking instead of motion detection since it greatly reduces false positives and also allows capturing a quickpic frame image from the motion track stream.
+
+[How to Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
