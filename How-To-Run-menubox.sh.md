@@ -18,3 +18,5 @@ To navigate menu use the keyboard up/down arrow keys or press the first letter o
 
 Screen Shot of menubox.sh Main Menu
 ![menubox main menu](https://github.com/pageauc/pi-timolo/blob/master/menubox.png)
+
+[How To Customize Configuration](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
