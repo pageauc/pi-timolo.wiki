@@ -46,4 +46,4 @@ You can also do this using [menubox.sh](https://github.com/pageauc/pi-timolo/wik
 
 Trouble shoot problems as required.
 
-[How to Access Files with Webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
+[How to View Folder Content via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)
