@@ -56,3 +56,6 @@ Then add a crontab entry per example below to run makevideo.sh as pi user every 
 ctrl-x y to exit nano and save changes
    
 For Details see Github code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
+
+
+[How to Convert h264 Video to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)
