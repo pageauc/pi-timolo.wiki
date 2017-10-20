@@ -115,3 +115,5 @@ Of course if you want more than one webserver.py you can make a copy of webserve
     cp webserver.py webserver_1.py
 
 You can then edit it to set a different socket eg 8081 and folder so you can have two or more web server processes running.  Of course you would have to copy and edit a complementary webserver.sh script to run it as a background process.
+
+[How to Make a Timelapse Video from Images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
