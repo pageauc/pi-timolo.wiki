@@ -72,6 +72,21 @@ Takes a single pi-camera image rather than a video
 
 The image taken can be a normal pi-camera image that needs a second or so to switch from video motion tracking streaming mode to normal camera operation.  This can often miss quick moving motion.
 
+### Motion Video Mode
+Take a Video for a specified time period eg 10 seconds per example below
+
+    motionVideoOn = True      
+    motionVideoTimer = 10  
+    videoRepeatOn = False
+
+### Motion Quick Time Lapse Sequence Mode
+Take a series of timelapse images for a specific time period eg 60 seconds and interval between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.
+
+    motionVideoOn = False
+    motionQuickTLOn = True  
+    motionQuickTLTimer = 60     
+    motionQuickTLInterval =  5 
+  
 ### Motion Quick Image from Video Stream Mode (minimal delay)
 If motionTrackQuickPic is set to True then the image resolution will be lower since a video frame image is saved that can catch the movement immediately and therefore catch a quick moving motion.  Use the following setting 
 
@@ -84,21 +99,6 @@ Otherwise you can just take a normal picamera image after a few seconds dependin
 
     motionVideoOn = False
     motionTrackQuickPic = False  # default= False True= save a frame image instead of switching out of opencv
-    videoRepeatOn = False
-
-### Motion Quick Time Lapse Mode
-Take a series of quick timelapse images for a specific time period eg 60 seconds and interval between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.
-
-    motionVideoOn = False
-    motionQuickTLOn = True  
-    motionQuickTLTimer = 60     
-    motionQuickTLInterval =  5 
-  
-### Motion Video Mode
-Take a Video for a specified time period eg 10 seconds per example below
-
-    motionVideoOn = True      
-    motionVideoTimer = 10  
     videoRepeatOn = False
 
 ## Force image if No Motion for Specified Time Period
