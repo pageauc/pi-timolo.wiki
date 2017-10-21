@@ -56,4 +56,6 @@ Please Note: The original pi-timolo.py was converted to use opencv motion tracki
 
 [How to Setup config.py for Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
 
+[How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
+
 [How to Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
