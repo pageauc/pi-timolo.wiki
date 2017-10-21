@@ -1,4 +1,4 @@
-## How to Setup config.py Remote Configuration
+## How to Setup config.py for Remote Configuration
 
 ### Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully performed and configured file gdrive security and file synchronization per 
