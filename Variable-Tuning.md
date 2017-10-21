@@ -52,14 +52,14 @@ Motion (non tracking) is simply something moved in frame. This can be generated 
     motionTrackOn = True        # default= True True=Turns Motion Detect On, False=Off
     videoRepeatOn = False       # default = False True=Turns on dash cam video mode (not timelapse or motion detection)
 
+## Actions When Motion Detected or Motion Tracking Triggered
+
 When motion or motion tracking is detected (triggered) you Can 
 
 * Take a single Pi Camera Still Image per image size, format and quality settings 
 * Take a single Pi Camera h264 Video for specified Duration and image settings. Will be converted to MP4 by convid.sh  
 * Take a Quick Image Frame from Video Stream per Stream image size (normally low resolution)  
 * Take a Time Lapse Image Series with a specified Duration and Interval between images per image settings   
-
-## Actions When Motion Detected or Motion Tracking Triggered
 
 Below are several example settings for what to do if motion or motion tracking is detected or triggered.
 
