@@ -60,7 +60,7 @@ When motion or motion tracking is detected (triggered) you Can
 * Take a single Pi Camera h264 Video for specified Duration and image settings. Will be converted to MP4 by convid.sh  
 * Take a Quick Image Frame from Video Stream per Stream image size (normally low resolution)  
 * Take a Time Lapse Image Series with a specified Duration and Interval between images per image settings   
-* Take Forced image if No Motion for Specified Time Period  
+* Take Forced image if No Motion Detected for a Specified Time Period (default 3600 seconds or 1 hour)  
 
 Below are several example settings for what to do if motion or motion tracking is detected or triggered.
 
