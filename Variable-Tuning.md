@@ -64,7 +64,7 @@ When motion or motion tracking is detected (triggered) you Can
 
 Below are several example settings for what to do if motion or motion tracking is detected or triggered.
 
-### Motion Camera Full Image Mode
+#### Motion Camera Full Image Mode
 Takes a single pi-camera image rather than a video per the image size, quality, format settings
 
     motionVideoOn = False
@@ -73,14 +73,14 @@ Takes a single pi-camera image rather than a video per the image size, quality, 
 
 The image taken will be a normal pi-camera image that needs a second or so to switch from video motion tracking streaming mode to normal camera operation.  This can often miss quick moving motion.
 
-### Motion Video Mode
+#### Motion Video Mode
 Take a Video for a specified time period eg 10 seconds per example below using image size settings.
 
     motionVideoOn = True      
     motionVideoTimer = 10  
     videoRepeatOn = False
 
-### Motion Time Lapse Sequence Mode
+#### Motion Time Lapse Sequence Mode
 Take a series of timelapse images per image size, quality and format settings, for a specific time period eg 60 seconds and interval time between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.  This is more likely to capture a high quality image of moving object for a period of time
 
     motionVideoOn = False
@@ -88,7 +88,7 @@ Take a series of timelapse images per image size, quality and format settings, f
     motionQuickTLTimer = 60     
     motionQuickTLInterval =  5 
   
-### Motion Quick Image from Video Stream Mode (minimal delay)
+#### Motion Quick Image from Video Stream Mode (minimal delay)
 If motionTrackQuickPic is set to True a video frame image is saved. The image resolution will normally be lower and may be blurred since it is taken directly from the video stream. This mode captures an image of the movement immediately and can catch quick moving motion.  Use the following setting 
 
     motionVideoOn = False
@@ -102,7 +102,7 @@ Otherwise you can just take a normal picamera image after a few seconds dependin
     motionTrackQuickPic = False  # default= False True= save a frame image instead of switching out of opencv
     videoRepeatOn = False
 
-## Force image if No Motion for Specified Time Period
+#### Force image if No Motion for Specified Time Period
 You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. Zero will disable this feature (pi-timolo ver 7.9 or greater).
 
     motionForce = 3600
