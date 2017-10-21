@@ -60,27 +60,28 @@ When motion or motion tracking is detected (triggered) you Can
 * Take a single Pi Camera h264 Video for specified Duration and image settings. Will be converted to MP4 by convid.sh  
 * Take a Quick Image Frame from Video Stream per Stream image size (normally low resolution)  
 * Take a Time Lapse Image Series with a specified Duration and Interval between images per image settings   
+* Take Forced image if No Motion for Specified Time Period  
 
 Below are several example settings for what to do if motion or motion tracking is detected or triggered.
 
-### Motion Camera Image Mode
-Takes a single pi-camera image rather than a video
+### Motion Camera Full Image Mode
+Takes a single pi-camera image rather than a video per the image size, quality, format settings
 
     motionVideoOn = False
     motionQuickTLOn = False
     videoRepeatOn = False
 
-The image taken can be a normal pi-camera image that needs a second or so to switch from video motion tracking streaming mode to normal camera operation.  This can often miss quick moving motion.
+The image taken will be a normal pi-camera image that needs a second or so to switch from video motion tracking streaming mode to normal camera operation.  This can often miss quick moving motion.
 
 ### Motion Video Mode
-Take a Video for a specified time period eg 10 seconds per example below
+Take a Video for a specified time period eg 10 seconds per example below using image size settings.
 
     motionVideoOn = True      
     motionVideoTimer = 10  
     videoRepeatOn = False
 
 ### Motion Time Lapse Sequence Mode
-Take a series of timelapse images for a specific time period eg 60 seconds and interval between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.
+Take a series of timelapse images per image size, quality and format settings, for a specific time period eg 60 seconds and interval time between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.  This is more likely to capture a high quality image of moving object for a period of time
 
     motionVideoOn = False
     motionQuickTLOn = True  
@@ -88,7 +89,7 @@ Take a series of timelapse images for a specific time period eg 60 seconds and i
     motionQuickTLInterval =  5 
   
 ### Motion Quick Image from Video Stream Mode (minimal delay)
-If motionTrackQuickPic is set to True then the image resolution will be lower since a video frame image is saved that can catch the movement immediately and therefore catch a quick moving motion.  Use the following setting 
+If motionTrackQuickPic is set to True a video frame image is saved. The image resolution will normally be lower and may be blurred since it is taken directly from the video stream. This mode captures an image of the movement immediately and can catch quick moving motion.  Use the following setting 
 
     motionVideoOn = False
     motionTrackOn = True        # default= True True=Turns Motion Detect On, False=Off
