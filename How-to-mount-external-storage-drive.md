@@ -91,4 +91,4 @@ eg
 
 This is just a sample guide. If you need more detail just google and you should be able to get more information on mounting storage devices to the raspbian file system.
 
-
+[How to Mount a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
