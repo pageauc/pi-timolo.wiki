@@ -108,3 +108,5 @@ If you would like to copy/sync files to a DropBox folder then more information c
 Also see More info at [GitHub dropbox-uploader.sh Project Repo](https://github.com/andreafabrizi/Dropbox-Uploader)
 
 Note: You will need to add/modify pi-timolo project to implement the dropbox-uploader.sh alternative.  Raise a github issue and if there is enough interest, I will look at including this alternative as part of the pi-timolo project.
+
+[How to Setup config.py for Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
