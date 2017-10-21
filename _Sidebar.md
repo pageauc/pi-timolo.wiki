@@ -6,7 +6,7 @@
 * [How To Run menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) 
 * [Config Customizing](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) 
 * [Config Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)   
-* [Remotely Manage config.py](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) 
+* [Config Remotely Manage config.py](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) 
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 * [View Files via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
 * [Make Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
