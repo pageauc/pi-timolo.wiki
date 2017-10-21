@@ -81,7 +81,7 @@ To reduce video file sizes you can also reduce the video resolution by editing t
     imageWidth = 640          # Full Size Image Width in px  default=1024
     imageHeight = 480         # Full Size Image Height in px default=768 
 
-###webserver.py setting to sort Videos by filename
+### webserver.py setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
 
     show_by_datetime = False
