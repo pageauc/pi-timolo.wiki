@@ -95,3 +95,5 @@ or alternatively compile from source.  I believe it is easier just to use my bin
 shasum my gdrive file if you wish.
 
 [How to Automate gdrive using Sync and more](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
+
+[How to Re Purpose sync.sh](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)
