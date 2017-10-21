@@ -17,9 +17,9 @@ Two config.py templates are installed.
 
 Note: use nano to reinstate any customized settings
 
-## Tuning for Day Night Settings
+## Tuning for Day Night Settings (motion and Timelapse)
 
-You can specify if you want to suppress taking images/video during daylight or night time. The default is False for both settings below or take images for both day and night. 
+You can specify if you want to suppress taking motion/timelapse images/video during daylight or night time. The default is False for both settings below or take images/video for both day and night. 
 
     noNightShots = False     
     noDayShots = False
