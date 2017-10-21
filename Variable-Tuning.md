@@ -79,7 +79,7 @@ Take a Video for a specified time period eg 10 seconds per example below
     motionVideoTimer = 10  
     videoRepeatOn = False
 
-### Motion Quick Time Lapse Sequence Mode
+### Motion Time Lapse Sequence Mode
 Take a series of timelapse images for a specific time period eg 60 seconds and interval between images eg 5 seconds see example settings below  thus you will get 12 images after motion spaced 5 seconds apart.
 
     motionVideoOn = False
