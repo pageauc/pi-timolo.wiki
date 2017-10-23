@@ -148,6 +148,13 @@ So like I said sometimes you wing it with internal filtering logic. Comments app
 
 ### Tuning Suggestions to Reduce Motion False Positives
 
+#### Increase the motionTrackMinArea
 If you know the contour size you are interested in like really big things then you can just set the motionTrackMinArea to a sqpx size appropriate to the object you are interested in. default value is pretty small motionTrackMinArea = 100. This would eliminate any smaller sqpx contours. So there is some control there.
 
-You can also shorten the track length or adjust the trig len max setting but this may not catch fast moving objects. Those are the two best settings that can be adjusted to reduce false positives. Otherwise the logic would have to track each event and make sure motion event was close enough to the previous event but within a timeout period. I was afraid that something moving could start an event and just keep moving without reaching a trigger length and miss something else in the mean time if there was no timeout time period.
+#### Adjust the motionTrackTrigLen
+This is the distance in pixels a moving objects must travel.  It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length 
+
+#### Reduce TRACK_TRIG_LEN_MAX
+This is an internal pi-timolo.py per explanation above.  This is currently set for 1/2 screen height.  You could try changing this to something like abs (motionTrackTrigLen + (motionTracTrigLen/2)) or some other calculated value.  I would avoid hard coding this to a set value unless it is added to config.py where it is more visible.
+
+Those are the best settings that can be adjusted to reduce false positives. Otherwise the logic would have to track each event and make sure motion event was close enough to the previous event but within a timeout period. I was afraid that if there was no timeout time, then something moving could start a track and just keep moving without reaching a trigger length without ever finishing.  This would cause other valid motions to get missed in the mean time.
