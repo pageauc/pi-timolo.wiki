@@ -137,7 +137,7 @@ Increasing this value would eliminate any smaller sqpx contours that may be trig
 ### Adjust config.py Variable motionTrackTrigLen
 The config.py motionTrackTrigLen variable is the total distance in pixels a moving objects must travel in order to trigger a motion event. It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length.     
 One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two unrelated moving objects at the right distance away that can cause a false positive.  
-Try adjusting this up or down to incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
+Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
 
 ### Change pi-timolo.py Algorithm for TRACK_TRIG_LEN_MAX
 This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height.  You could try changing this to something like abs(motionTrackTrigLen + (motionTracTrigLen/2)) or some other calculated value. I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
