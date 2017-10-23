@@ -127,7 +127,7 @@ These variable settings can be found in the config.py file.
 
 If pi-timolo is getting triggered regularly by two or more moving objects (eg trees near each other), You may be able to reduce this by tuning several variables.
 
-### Adjust config.py motionTrackMinArea
+### Adjust config.py Variable motionTrackMinArea
 If you know the appoximate contour size you are interested in, like really big things, then you can just set the motionTrackMinArea to a sqpx size just below the object size you are interested in. Use verbose mode and log to file to allow viewing events.  By default value is pretty small 
 
     motionTrackMinArea = 100
