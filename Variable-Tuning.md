@@ -71,7 +71,7 @@ One object moving (above the motionTrackMinArea) back and forth below this trig 
 Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
 
 ### Change pi-timolo.py Algorithm for TRACK_TRIG_LEN_MAX
-This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height. This variable formula can be found at approx line 117 in the pi-timolo-py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
+This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height. This variable formula can be found at approx line 117 in the pi-timolo.py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
 
     TRACK_TRIG_LEN_MAX = int(CAMERA_HEIGHT / 2) # Set max over triglen allowed half cam height
 
