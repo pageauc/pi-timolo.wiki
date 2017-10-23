@@ -153,7 +153,7 @@ This variable is used to verify the object has moved by at least a quarter of th
 
     TRACK_TRIG_LEN_MIN = int(motionTrackTrigLen / 4)
 
-### Adjust config.py motionTrackTimeout
+### Adjust config.py Variable motionTrackTimeout
 This variable sets a limit for how long motion will be tracked before giving up.  Just in case the object moves then stops and never achieves the full trigger length within the timeout period. This should be OK and should catch most reasonably slow objects but you can increase the timeout in case very slow moving objects are not getting caught by original default. I had set the original value to 3 seconds but this was too long for most moving objects unless motion was verry slow.  In most cases it is better to just change the motionTrackTrigLen in config.py that is the same as TRACK_TRIG_LEN_MIN.  I guess it was not necessary to have two variables for the same thing (note to self).
 
 ### Conclusion
