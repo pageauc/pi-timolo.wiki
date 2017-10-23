@@ -146,7 +146,7 @@ Is a length that is half the camera height (an arbitrary setting on my part) Thi
 The purpose of this filtering is to avoid two arbitrary motions like trees moving on two sides of the stream image causing a false positive because it looks like the start and end points of the track was a moving object when in fact it was two separate motions. I did this with the 240x320 resolution and it eliminated the situation I had with two trees triggering false positives. If I get some time I will do some testing but it is hard to simulate every situation. That is why I think it is nice for others to see the code and make changes if they can figure out the logic and why it is there instead of a black box where no one can see what the code is doing.
 So like I said sometimes you wing it with internal filtering logic. Comments appreciated.
 
-### Tuning Suggestions to Reduce False Positives
+### Tuning Suggestions to Reduce Motion False Positives
 
 If you know the contour size you are interested in like really big things then you can just set the motionTrackMinArea to a sqpx size appropriate to the object you are interested in. default value is pretty small motionTrackMinArea = 100. This would eliminate any smaller sqpx contours. So there is some control there.
 
