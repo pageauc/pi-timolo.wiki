@@ -140,13 +140,17 @@ One object moving (above the motionTrackMinArea) back and forth below this trig 
 Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
 
 ### Change pi-timolo.py Algorithm for TRACK_TRIG_LEN_MAX
-This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height.  You could try changing this to something like abs(motionTrackTrigLen + (motionTracTrigLen/2)) or some other calculated value. I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
-
-This variable formula can be found at approx line 117 in the pi-timolo-py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
+This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height. This variable formula can be found at approx line 117 in the pi-timolo-py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
 
     TRACK_TRIG_LEN_MAX = int(CAMERA_HEIGHT / 2) # Set max over triglen allowed half cam height
 
 This will filter out objects moving in two location of the screen that are greater than this value. I may change this to be Trigger length + 1/2 or 1/3 trigger length. All this is saying is that if the object moved greater than the trigger length to report motion, It cannot also be more the TRACK_TRIG_LEN-MAX value above the trigger length. in the original case it would be half the stream height which is quit a bit. 720/2 = 360 pixels
+
+You could try changing this formula to something like 
+
+    TRACK_TRIG_LEN_MAX = int(motionTrackTrigLen + (motionTracTrigLen/2)) 
+
+or some other calculated value. I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
 
 ### Change pi-timolo.py Variable Formula for TRACK_TRIG_LEN_MIN 
 This variable is used to verify the object has moved by at least a quarter of the trigger length. This starts a timeout timer.  This variable is set at approx line 118 in pi-timolo.py at 1/4 the motionTrackTrigLen per formula below.  You could try changing the divisor up or down slightly.  It is not recommended you hard code this variable. 
