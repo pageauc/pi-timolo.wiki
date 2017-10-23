@@ -128,7 +128,7 @@ These variable settings can be found in the config.py file.
 If pi-timolo is getting triggered by two objects (eg moving trees near each other), You may want to change some internal arbitrary settings coded into pi-timolo.py at approx line 117 per explanation below
 
 ### TRACK_TRIG_LEN 
-This variable is set by the variable in config.py and is the pixel distance an object must move in order to record motion. One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two trees or objects moving that can cause a false positive. See explanation below.
+This variable is set by the config.py variable motionTrackTrigLen and is the pixel distance an object must move in order to trigger a motion event. One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two trees or moving objects at the right distance away that can cause a false positive. See explanation below.
 
 TRACK_TRIG_LEN_MIN = int(motionTrackTrigLen / 4)
 TRACK_TRIG_LEN_MAX = int(CAMERA_HEIGHT / 2) # Set max over triglen allowed half cam height
