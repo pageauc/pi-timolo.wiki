@@ -123,7 +123,7 @@ To re enable motion and/or timelapse modes set
 There are many other combinations possible. Sometimes I will set both timelapse and motion on
 These variable settings can be found in the config.py file.
 
-## Reducing False Positives for Motion Tracking
+## Reducing Motion Tracking False Positives
 
 If pi-timolo is getting triggered regularly by two or more moving objects (eg trees near each other), You may be able to reduce this by tuning several variables.
 
