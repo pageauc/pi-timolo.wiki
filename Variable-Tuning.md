@@ -142,7 +142,7 @@ Take a series of timelapse images per image size, quality and format settings, f
     motionQuickTLInterval =  5 
   
 ### Motion Quick Image from Video Stream Mode (minimal delay)
-If motionTrackQuickPic is set to True a video frame image is saved. The image resolution will normally be lower and may be blurred since it is taken directly from the video stream. This mode captures an image of the movement immediately and can catch quick moving motion.  Use the following setting 
+If motionTrackQuickPic is set to True a video frame image is saved. The image resolution will normally be lower and may be blurred since it is taken directly from the video stream. This mode captures an image of the movement immediately and can catch quick moving motion.  Use the following setting
 
     motionVideoOn = False
     motionTrackOn = True        # default= True True=Turns Motion Detect On, False=Off
