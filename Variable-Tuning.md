@@ -123,3 +123,25 @@ To re enable motion and/or timelapse modes set
 There are many other combinations possible. Sometimes I will set both timelapse and motion on
 These variable settings can be found in the config.py file.
 
+## Reducing False Positives for Motion Tracking
+
+If pi-timolo is getting triggered by two objects eg trees near each other you might want to change some internal arbitrary settings coded into pi-timolo.py at approx line 117 per explanation below
+
+TRACK_TRIG_LEN = motionTrackTrigLen # Length of track to trigger speed photo
+This variable is set by the variable in config.py and is the pixel distance an object must move in order to record motion. One object moving (above the motionTrackMinArea) back and forth below this triglen value will not trigger motion but will start the track and then time out. Unfortunately there can be two trees or objects moving that can cause a false positive. See explanation below.
+
+TRACK_TRIG_LEN_MIN = int(motionTrackTrigLen / 4)
+TRACK_TRIG_LEN_MAX = int(CAMERA_HEIGHT / 2) # Set max over triglen allowed half cam height
+
+TRACK_TRIG_LEN_MIN is used to verify the object has moved by at least a quarter of the trigger length. This starts a timeout timer just in case the object moves then stops and never achieves the full trigger length within the timeout period. This should be OK and should catch most reasonably slow objects but you can increase the timeout in case very slow moving objects are not getting caught.
+
+TRACK_TRIG_LEN_MAX is a length that is half the camera height (an arbitrary setting on my part) This will filter out objects moving in two location of the screen that are greater than this value. I may change this to be Trigger length + 1/2 or 1/3 trigger length. All this is saying is that if the object moved greater than the trigger length to report motion, It cannot be more that a specific value over the trigger length in the original case it would be half the stream height which is quit a bit. 720/2 = 360 pixels
+
+The purpose of this filtering is to avoid two arbitrary motions like trees moving on two sides of the stream image causing a false positive because it looks like the start and end points of the track was a moving object when in fact it was two separate motions. I did this with the 240x320 resolution and it eliminated the situation I had with two trees triggering false positives. If I get some time I will do some testing but it is hard to simulate every situation. That is why I think it is nice for others to see the code and make changes if they can figure out the logic and why it is there instead of a black box where no one can see what the code is doing.
+So like I said sometimes you wing it with internal filtering logic. Comments appreciated.
+
+### Tuning Suggestions to Reduce False Positives
+
+If you know the contour size you are interested in like really big things then you can just set the motionTrackMinArea to a sqpx size appropriate to the object you are interested in. default value is pretty small motionTrackMinArea = 100. This would eliminate any smaller sqpx contours. So there is some control there.
+
+You can also shorten the track length or adjust the trig len max setting but this may not catch fast moving objects. Those are the two best settings that can be adjusted to reduce false positives. Otherwise the logic would have to track each event and make sure motion event was close enough to the previous event but within a timeout period. I was afraid that something moving could start an event and just keep moving without reaching a trigger length and miss something else in the mean time if there was no timeout time period.
