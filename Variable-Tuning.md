@@ -1,10 +1,11 @@
 * [Variable Editing](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#editing-variables)
 * [Tuning for Day and Night Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-for-day-night-settings-motion-and-timelapse)
 * [Tuning for Low Light Images](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-for-low-light-images)
+* [Tuning to Reduce Motion Tracking False Positives](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-to-reduce-motion-tracking-false-positives)
 * [Motion Detection Versus Motion Tracking](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-detection-versus-motion-tracking)
 * [Actions When Motion Detected or Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#actions-when-motion-detected-or-motion-tracking-triggered)
 * [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
-* [Tuning for Motion Tracking False Positives](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-to-reduce-motion-tracking-false-positives)
+
 
 ## Editing Variables
 
@@ -53,6 +54,47 @@ Once the camera is below the capability of automatic adjustment the thresholds f
     nightMaxISO  = 800          # default= 800 Night ISO setting for Long Exposure below nightThreshold
     nightDarkAdjust = 4.7       # default= 4.7 Factor to fine tune nightDarkThreshold brightness (lower is brighter)
 
+## Tuning to Reduce Motion Tracking False Positives
+
+If pi-timolo is getting triggered regularly by two or more moving objects (eg trees near each other), You may be able to reduce this by tuning several variables.
+
+### Adjust config.py Variable motionTrackMinArea
+If you know the appoximate contour size you are interested in, like really big things, then you can just set the motionTrackMinArea to a sqpx size just below the object size you are interested in. Use verbose mode and log to file to allow viewing events.  By default value is pretty small 
+
+    motionTrackMinArea = 100
+
+Increasing this value would eliminate any smaller sqpx contours that may be triggering a motion event.  I would try increasing this slowly until you see an improvement. I set this low because I wanted to catch people farther away (smaller)
+
+### Adjust config.py Variable motionTrackTrigLen
+The config.py motionTrackTrigLen variable is the total distance in pixels a moving objects must travel in order to trigger a motion event. It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length.     
+One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two unrelated moving objects at the right distance away that can cause a false positive.  
+Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
+
+### Change pi-timolo.py Algorithm for TRACK_TRIG_LEN_MAX
+This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height. This variable formula can be found at approx line 117 in the pi-timolo-py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
+
+    TRACK_TRIG_LEN_MAX = int(CAMERA_HEIGHT / 2) # Set max over triglen allowed half cam height
+
+This will filter out objects moving in two location of the screen that are greater than this value. I may change this to be Trigger length + 1/2 or 1/3 trigger length. All this is saying is that if the object moved greater than the trigger length to report motion, It cannot also be more the TRACK_TRIG_LEN-MAX value above the trigger length. in the original case it would be half the stream height which is quit a bit. 720/2 = 360 pixels
+
+You could try changing this formula to something like 
+
+    TRACK_TRIG_LEN_MAX = int(motionTrackTrigLen + (motionTracTrigLen/2)) 
+
+or some other calculated value. The problem with this formula would be that you could exceed the screen size if the motionTrackTrigLen was a larger value.  That is why I set the value to half the screen height to avoid that situation. 
+
+I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
+
+### Change pi-timolo.py Variable Formula for TRACK_TRIG_LEN_MIN 
+This variable is used to verify the object has moved by at least a quarter of the trigger length. This starts a timeout timer.  This variable is set at approx line 118 in pi-timolo.py at 1/4 the motionTrackTrigLen per formula below.  You could try changing the divisor up or down slightly.  It is not recommended you hard code this variable. 
+
+    TRACK_TRIG_LEN_MIN = int(motionTrackTrigLen / 4)
+
+### Adjust config.py Variable motionTrackTimeout
+This variable sets a limit for how long motion will be tracked before giving up.  Just in case the object moves then stops and never achieves the full trigger length within the timeout period. The default value of 1 second should be OK and should catch most reasonably slow objects but you can increase the timeout in case very slow moving objects are not getting caught by original default. I had set the original value to 3 seconds but this was too long for most moving objects unless motion was verry slow.  In most cases it is better to just change the motionTrackTrigLen in config.py that is the same as TRACK_TRIG_LEN_MIN.  I guess it was not necessary to have two variables for the same thing (note to self).
+
+### Conclusion
+These are the best settings that can be adjusted to reduce false positive motions. Otherwise the logic would have to track each individual event and make sure motion event was close enough to the previous event but within a timeout period. 
 
 ## Motion Detection Versus Motion Tracking
 
@@ -131,44 +173,3 @@ To re enable motion and/or timelapse modes set
 There are many other combinations possible. Sometimes I will set both timelapse and motion on
 These variable settings can be found in the config.py file.
 
-## Tuning to Reduce Motion Tracking False Positives
-
-If pi-timolo is getting triggered regularly by two or more moving objects (eg trees near each other), You may be able to reduce this by tuning several variables.
-
-### Adjust config.py Variable motionTrackMinArea
-If you know the appoximate contour size you are interested in, like really big things, then you can just set the motionTrackMinArea to a sqpx size just below the object size you are interested in. Use verbose mode and log to file to allow viewing events.  By default value is pretty small 
-
-    motionTrackMinArea = 100
-
-Increasing this value would eliminate any smaller sqpx contours that may be triggering a motion event.  I would try increasing this slowly until you see an improvement. I set this low because I wanted to catch people farther away (smaller)
-
-### Adjust config.py Variable motionTrackTrigLen
-The config.py motionTrackTrigLen variable is the total distance in pixels a moving objects must travel in order to trigger a motion event. It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length.     
-One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two unrelated moving objects at the right distance away that can cause a false positive.  
-Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
-
-### Change pi-timolo.py Algorithm for TRACK_TRIG_LEN_MAX
-This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height. This variable formula can be found at approx line 117 in the pi-timolo-py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
-
-    TRACK_TRIG_LEN_MAX = int(CAMERA_HEIGHT / 2) # Set max over triglen allowed half cam height
-
-This will filter out objects moving in two location of the screen that are greater than this value. I may change this to be Trigger length + 1/2 or 1/3 trigger length. All this is saying is that if the object moved greater than the trigger length to report motion, It cannot also be more the TRACK_TRIG_LEN-MAX value above the trigger length. in the original case it would be half the stream height which is quit a bit. 720/2 = 360 pixels
-
-You could try changing this formula to something like 
-
-    TRACK_TRIG_LEN_MAX = int(motionTrackTrigLen + (motionTracTrigLen/2)) 
-
-or some other calculated value. The problem with this formula would be that you could exceed the screen size if the motionTrackTrigLen was a larger value.  That is why I set the value to half the screen height to avoid that situation. 
-
-I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
-
-### Change pi-timolo.py Variable Formula for TRACK_TRIG_LEN_MIN 
-This variable is used to verify the object has moved by at least a quarter of the trigger length. This starts a timeout timer.  This variable is set at approx line 118 in pi-timolo.py at 1/4 the motionTrackTrigLen per formula below.  You could try changing the divisor up or down slightly.  It is not recommended you hard code this variable. 
-
-    TRACK_TRIG_LEN_MIN = int(motionTrackTrigLen / 4)
-
-### Adjust config.py Variable motionTrackTimeout
-This variable sets a limit for how long motion will be tracked before giving up.  Just in case the object moves then stops and never achieves the full trigger length within the timeout period. The default value of 1 second should be OK and should catch most reasonably slow objects but you can increase the timeout in case very slow moving objects are not getting caught by original default. I had set the original value to 3 seconds but this was too long for most moving objects unless motion was verry slow.  In most cases it is better to just change the motionTrackTrigLen in config.py that is the same as TRACK_TRIG_LEN_MIN.  I guess it was not necessary to have two variables for the same thing (note to self).
-
-### Conclusion
-These are the best settings that can be adjusted to reduce false positive motions. Otherwise the logic would have to track each individual event and make sure motion event was close enough to the previous event but within a timeout period. 
