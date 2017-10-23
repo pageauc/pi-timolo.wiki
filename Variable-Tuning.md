@@ -144,14 +144,14 @@ Take a series of timelapse images per image size, quality and format settings, f
     motionQuickTLInterval =  5 
   
 ### Motion Quick Image from Video Stream Mode (minimal delay)
-If motionTrackQuickPic is set to True a video frame image is saved. The image resolution will normally be lower and may be blurred since it is taken directly from the video stream. This mode captures an image of the movement immediately and can catch quick moving motion.  Use the following setting
+If motionTrackQuickPic is set to True a video frame image is saved. Note motionTrackQuickPic is automatically disabled if motionTrackOn = False. The QuickPic image resolution will normally be lower and may be blurred since it is taken directly from the video stream. This mode captures an image of the movement immediately and can catch quick moving motion.  Use the following setting
 
     motionVideoOn = False
     motionTrackOn = True        # default= True True=Turns Motion Detect On, False=Off
     motionTrackQuickPic = True  # default= False True= save a frame image instead of switching out of opencv
     videoRepeatOn = False
 
-Otherwise you can just take a [normal Motion Camera Full Image](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-camera-full-image-mode ) after a few seconds depending on lighting conditions.  Note motionTrack can be either True or False.  motionTrackQuickPic is automatically disabled if motionTrackOn is False
+Otherwise you can just take a [normal Motion Camera Full Image](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-camera-full-image-mode ) after a few seconds delay to switch from video stream to camera still mode.  Delay will be longer for low light conditions.  
 
 ### Force image if No Motion for Specified Time Period
 You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. Zero will disable this feature (pi-timolo ver 7.9 or greater).
