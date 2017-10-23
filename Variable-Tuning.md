@@ -150,7 +150,9 @@ You could try changing this formula to something like
 
     TRACK_TRIG_LEN_MAX = int(motionTrackTrigLen + (motionTracTrigLen/2)) 
 
-or some other calculated value. I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
+or some other calculated value. The problem with this formula would be that you could exceed the screen size if the motionTrackTrigLen was a larger value.  That is why I set the value to half the screen height to avoid that situation. 
+
+I would avoid hard coding this variable to a set value unless it is added to config.py where it is more visible.
 
 ### Change pi-timolo.py Variable Formula for TRACK_TRIG_LEN_MIN 
 This variable is used to verify the object has moved by at least a quarter of the trigger length. This starts a timeout timer.  This variable is set at approx line 118 in pi-timolo.py at 1/4 the motionTrackTrigLen per formula below.  You could try changing the divisor up or down slightly.  It is not recommended you hard code this variable. 
