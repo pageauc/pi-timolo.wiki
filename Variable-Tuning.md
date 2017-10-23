@@ -154,7 +154,7 @@ If you know the contour size you are interested in like really big things then y
 #### Adjust the motionTrackTrigLen
 This is the distance in pixels a moving objects must travel.  It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length 
 
-#### Reduce TRACK_TRIG_LEN_MAX
-This is an internal pi-timolo.py per explanation above.  This is currently set for 1/2 screen height.  You could try changing this to something like abs (motionTrackTrigLen + (motionTracTrigLen/2)) or some other calculated value.  I would avoid hard coding this to a set value unless it is added to config.py where it is more visible.
+#### Adjust TRACK_TRIG_LEN_MAX
+This is an internal pi-timolo.py variable per explanation above.  This is currently set for 1/2 screen height.  You could try changing this to something like abs (motionTrackTrigLen + (motionTracTrigLen/2)) or some other calculated value.  I would avoid hard coding this to a set value unless it is added to config.py where it is more visible.
 
 Those are the best settings that can be adjusted to reduce false positives. Otherwise the logic would have to track each event and make sure motion event was close enough to the previous event but within a timeout period. I was afraid that if there was no timeout time, then something moving could start a track and just keep moving without reaching a trigger length without ever finishing.  This would cause other valid motions to get missed in the mean time.
