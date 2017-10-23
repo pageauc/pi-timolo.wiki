@@ -151,7 +151,7 @@ If motionTrackQuickPic is set to True a video frame image is saved. The image re
     motionTrackQuickPic = True  # default= False True= save a frame image instead of switching out of opencv
     videoRepeatOn = False
 
-Otherwise you can just take a [normal picamera image](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-camera-full-image-mode ) after a few seconds depending on lighting conditions.  Note motionTrack can be either True or False.  motionTrackQuickPic is automatically disabled if motionTrackOn is False
+Otherwise you can just take a [normal Motion Camera Full Image](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-camera-full-image-mode ) after a few seconds depending on lighting conditions.  Note motionTrack can be either True or False.  motionTrackQuickPic is automatically disabled if motionTrackOn is False
 
 ### Force image if No Motion for Specified Time Period
 You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. Zero will disable this feature (pi-timolo ver 7.9 or greater).
