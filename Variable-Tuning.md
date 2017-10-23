@@ -159,7 +159,7 @@ You can also specify what to do if there is No motion for a specified period of 
 
     motionForce = 3600
 
-Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates when in motion mode but will take an image immediately if motion tracking is activated, at which time the 300 second motionForce wait will restart.
+Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates when in motion mode only.  This will take an image immediately if motion tracking is activated, at which time the 300 second motionForce wait will restart.
 
 ## Video Repeat Dash Cam Mode
 You can put the camera into a Dash Cam video Repeat mode where video is taken continuously.  You can specify the duration of each video segment. When video Repeat mode is enabled, it will suppress Motion and/or Time lapse modes  
