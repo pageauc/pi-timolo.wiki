@@ -1,4 +1,8 @@
-Will it pi-timolo Run from command prompt with config.py verbose=True
+## Basic Trouble Shooting Steps
+
+### Verify if pi-timolo.py runs without issues
+
+Check if pi-timolo.py will Run from command prompt with config.py variable verbose=True
 
     cd ~/pi-timolo
     ./pi-timolo.py
