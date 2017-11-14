@@ -93,6 +93,6 @@ Note if global variables have been added then you may get an error message.  You
 
 [How to Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
 
-[How to Troubleshoot Problems](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)
+[How to Troubleshoot Basic Problems](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)
 
 
