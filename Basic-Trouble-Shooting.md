@@ -5,7 +5,7 @@
 Check if pi-timolo.py will Run from command prompt with config.py variable   
 verbose=True    
 
-From a logged in Putty SSH (secure shell) or desktop terminal session 
+From a logged in Putty SSH (secure shell) or desktop terminal session run the following commands 
 
     cd ~/pi-timolo
     ./pi-timolo.py
