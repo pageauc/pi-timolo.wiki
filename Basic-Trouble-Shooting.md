@@ -22,3 +22,4 @@ Trigger motion or wait for timelapse and monitor screen messages. If it fails pl
 
 Raise a new github issue with specific error messages or problem description and conditions if you still have problems https://github.com/pageauc/pi-timolo/issues
 
+[How to Run menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
