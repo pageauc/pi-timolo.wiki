@@ -2,7 +2,8 @@
 
 ### Verify if pi-timolo.py runs without issues
 
-Check if pi-timolo.py will Run from command prompt with config.py variable verbose=True
+Check if pi-timolo.py will Run from command prompt with config.py variable   
+*** verbose=True
 
     cd ~/pi-timolo
     ./pi-timolo.py
