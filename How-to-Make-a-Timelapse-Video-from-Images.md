@@ -1,6 +1,7 @@
-### makevideo.sh
+### How to Make a Video from Images
 This creates a timelapse video from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering.  
 
+### Edit makevideo.conf Settings
 Use nano editor to change the makevideo.sh script variables per code comments. 
 
     cd ~/pi-timolo
@@ -30,7 +31,8 @@ ctrl-x y to save changes
 **IMPORTANT** - The variable delete_source_files=true will delete source files (except the most recent) after encoding.  Per code comments use this option with Extreme Caution.   
 For Details see GitHub Code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
 
-makevideo.sh has an option to copy/move the encoded video to a network share mount folder.  This folder must be mounted with read/write permissions per example below for window share setup with read/write permissions.
+### Copy Archive video to a network share of a storage device
+To manage local device storage space, makevideo.sh has an option to copy/move the encoded video to a network share mount folder or alternatively a locally attached USB storage device eg thumb drive or external disk.  The specified folder must already exist. If it is a network share in must be mounted with read/write permissions per example below for window share setup with read/write permissions.
 
     cd ~/pi-timolo
     mkdir mnt
@@ -42,6 +44,7 @@ See detailed wiki instructions regarding creating network and device mounts here
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 
+### How to Automage makevideo.sh
 You can run makevideo.sh in a crontab
 
     sudo crontab -e
