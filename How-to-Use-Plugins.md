@@ -107,10 +107,12 @@ It is recommended that an uninteruptible power supply (UPS) be used in case ther
 After testing to ensure correct operation, setup a crontab for sync.sh to force a reboot if
 pi-timolo.py process stops.  Also setup pi-timolo to start on boot using /etc/rc.local
 see pi-timolo wiki for details here https://github.com/pageauc/pi-timolo/wiki
+Example Long Duration Timelapse - https://youtu.be/oZ2do75pyy8
 
 ### TLShort - Takes a Series of Images for a Short Timelapse Project
 This setup will save images in number sequence in case date/time is not maintained
 due to a reboot and no internet NTP server is available.  It will Not create subfolders.
 Depending on the full duration of the timelapse sequence it is advised saving files to 
 an attached hard drive or USB memory stick.  Due to the short nature no subfolders
-will be created.
+will be created. 
+Example Short Duration Timelapse - https://youtu.be/mipVTAe_ugA
