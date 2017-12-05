@@ -22,14 +22,14 @@ in the pi-timolo/plugins subfolder. Example
 
 Do Not include .py extension. ctrl-x y to save changes and exit nano editor.
 
-### dashcam - Takes Continuous series of Videos
+### Description of Available Plugins
 
+#### dashcam - Takes Continuous series of Videos
 This plugin will take a series of videos (default is 120 seconds) like a dash cam.
 You can manage disk space and delete oldest videos when disk space
 is close to full or run video session for a set number of minutes.
 
-### secfast - Takes Video Stream Image on Motion
-
+#### secfast - Takes Video Stream Image on Motion
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will save a video stream image
 then stop and monitor for the next motion tracking event. This will allow
@@ -41,9 +41,7 @@ image numbering getting recycled when motionNumMax reached.
 This configuration is suitable for a remote security camera or a project
 to capture images of faster moving objects.
 
-### Security Camera with Quick Timelapse on Motion
-**pluginName = secQTL**
-
+#### secQTL - Security Camera with Quick Timelapse on Motion
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a series of 
 quick timelapse images to capture motion in HD images.  This may be
