@@ -20,7 +20,21 @@ in the pi-timolo/plugins subfolder. Example
 
     pluginName = dashcam
 
-Do Not include .py extension. ctrl-x y to save changes and exit nano editor.
+Do Not include .py extension. Press ctrl-x y to save changes and exit nano editor.
+
+## How to Customize a plugin
+
+Plugins can be edited with a text editor like nano.  All plugins
+can be found in the pi-timolo/plugins subfolder.  To edit
+a plugin perform the following commands from a logged in console
+or SSH session.
+
+    cd ~/pi-timolo/plugins
+    nano pluginName   # where pluginName is the plugin you want to change
+
+Edit the variables per comments.  These will override the existing config.py
+variable settings.  You can add any valid variable from config.py to
+the plugin. Press ctrl-x y to save changes and exit nano editor
 
 ## Description of Available Plugins
 
