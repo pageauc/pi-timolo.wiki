@@ -36,6 +36,11 @@ Edit the variables per comments.  These will override the existing config.py
 variable settings.  You can add any valid variable from config.py to
 the plugin. Press ctrl-x y to save changes and exit nano editor
 
+### How to Download plugin from GitHub
+Plugins will be installed as part of the pi-timolo install script but you
+may want to return to a default plugin setup if 
+
+
 ## Description of Available Plugins
 
 ### shopcam - Take a Series of Timelapse Images on Motion Tracking Event
