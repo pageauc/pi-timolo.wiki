@@ -37,13 +37,13 @@ then stop and monitor for the next motion tracking event. This will allow
 capture of faster moving objects but lower quality. The image size will
 be 640x480 based on the stream size. This smaller size is suitable
 for gdrive sync updates.  
-**Note** no subfolders arecreated and only a limited number of images will be created with
-image numbering getting recycled when motionNumMax reached.
+**Note** - Default is for No creation of subfolders. Also Only a limited number
+of images will be created since image numbering is set to recycle when motionNumMax reached.
 
 This configuration is suitable for a remote security camera or a project
 to capture images of faster moving objects.
 
-#### secQTL - Security Camera with Quick Timelapse on Motion
+#### secQTL - Security Camera with Quick Timelapse on Motion Track Event
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a series of 
 quick timelapse images to capture motion in HD images.  This may be
@@ -54,3 +54,13 @@ image numbering getting recycled when motionNumMax reached.
 
 This configuration is suitable for a remote security camera or a project
 to capture HD images of faster moving objects using a timelapse sequence.
+
+### secstill - High Quality Image Taken on Motion Track Event
+This plugin will monitor camera view using motion tracking.
+When motion tracking is triggered, the camera will take a High Definition (HD) still image
+then stop and continue monitoring for the next motion tracking event. There will
+be a short delay in taking the image since camera needs time to change from video streaming mode
+to still camera mode.  This may cause faster motions to be missed.
+
+This configuration is suitable for a local security camera or a project
+to capture high quality images of slower moving objects. 
