@@ -1,4 +1,4 @@
-## How to Use Plugins
+## About Plugins
 
 
 ### DashCam - Takes Continuous series of Videos
