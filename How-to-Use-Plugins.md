@@ -5,7 +5,7 @@ the plugin variables over the current config.py settings.
 Plugin Files can be found in the pi-timolo plugins subfolder.
 You can customize a particular plugin or create your own.
 
-### How to Implement pi-timolo plugins
+### How to Enable plugins
 To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
 
     cd ~/pi-timolo
