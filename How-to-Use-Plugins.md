@@ -134,4 +134,6 @@ due to a reboot and no internet NTP server is available.  It will Not create sub
 Depending on the full duration of the timelapse sequence it is advised saving files to 
 an attached hard drive or USB memory stick.  Due to the short nature no subfolders
 will be created. 
-Example Short Duration Timelapse - https://youtu.be/mipVTAe_ugA
+Example Short Duration Timelapse   
+https://youtu.be/mipVTAe_ugA   
+https://youtu.be/u7VaqlA2PNQ
