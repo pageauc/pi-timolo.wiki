@@ -1,15 +1,34 @@
-## About Plugins
+### About Plugins
 
+Plugins configure pi-timolo for special tasks by overlaying
+the plugin variables over the current config.py settings.
+Plugin Files can be found in the pi-timolo plugins subfolder.
+You can customize a particular plugin or create your own.
 
-### DashCam - Takes Continuous series of Videos
-**pluginName = dashcam**
+### How to Implement pi-timolo plugins
+To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
 
-You want to take a series of videos like a dash cam.
-Manage disk space and delete oldest videos when disk
+    cd ~/pi-timolo
+    nano config.py
+
+Edit pluginEnable= variable by setting value to True.  False means plugin option is disabled.
+
+    pluginEnable=True
+
+Then Edit pluginName=  variable to point to a plugin file
+in the pi-timolo/plugins subfolder. Example
+
+    pluginName = dashcam
+
+Do Not include .py extension. ctrl-x y to save changes and exit nano editor.
+
+### dashcam - Takes Continuous series of Videos
+
+This plugin will take a series of videos (default is 120 seconds) like a dash cam.
+You can manage disk space and delete oldest videos when disk space
 is close to full or run video session for a set number of minutes.
 
-### Fast Security - Takes Video Stream Image on Motion
-**pluginName = secfast**
+### secfast - Takes Video Stream Image on Motion
 
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will save a video stream image
