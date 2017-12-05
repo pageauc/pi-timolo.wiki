@@ -1,11 +1,11 @@
-### About Plugins
+## About Plugins
 
 Plugins configure pi-timolo for special tasks by overlaying
 the plugin variables over the current config.py settings.
 Plugin Files can be found in the pi-timolo plugins subfolder.
 You can customize a particular plugin or create your own.
 
-### How to Enable plugins
+## How to Enable plugins
 To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
 
     cd ~/pi-timolo
@@ -22,15 +22,21 @@ in the pi-timolo/plugins subfolder. Example
 
 Do Not include .py extension. ctrl-x y to save changes and exit nano editor.
 
-### Description of Available Plugins
+## Description of Available Plugins
 
-#### dashcam - Takes Continuous Series of Videos
-This plugin will take a series of videos (default is 120 seconds) like a dash cam.
-You can manage disk space and delete oldest videos when disk space
-is close to full or run video session for a set number of minutes.
+### shopcam - Take a Series of Timelapse Images on Motion Tracking Event
+The shopcam settings below will monitor camera view using motion tracking.
+When motion tracking is triggered, the camera will take a sequence of
+time lapse images with motionQuickTLInterval seconds between images and continue
+for motionQuickTLTimer seconds duration then stop and monitor for another 
+motion tracking event.
 
+Once the camera is setup you do not have to manage it for a each work session timelapse 
+sequence, since it is only activated when work motion is tracked.  If work takes longer than 
+motionQuickTLInterval then the next motion will trigger another timelapse sequence per settings.
+Ideal for a timelapse project that spans many days with work happening at different times.
 
-#### secfast - Takes Fast Video Stream Image on Motion
+### secfast - Takes Fast Video Stream Image on Motion
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will save a video stream image
 then stop and monitor for the next motion tracking event. This will allow
@@ -43,7 +49,7 @@ of images will be created since image numbering is set to recycle when motionNum
 This configuration is suitable for a remote security camera or a project
 to capture images of faster moving objects.
 
-#### secQTL - Security Camera with Quick Timelapse on Motion Track Event
+### secQTL - Security Camera with Quick Timelapse on Motion Track Event
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a series of 
 quick timelapse images to capture motion in HD images.  This may be
@@ -64,3 +70,27 @@ to still camera mode.  This may cause faster motions to be missed.
 
 This configuration is suitable for a local security camera or a project
 to capture high quality images of slower moving objects. 
+
+### secvid - Takes a short HD Video on Motion Tracking Event
+This plugin will monitor camera view using motion tracking.
+When motion tracking is triggered, the camera will take a short video
+for motionVideoTimer= seconds then stop and monitor for the next
+motion tracking event. Video quality 
+
+Suitable for capturing video after a motion event
+
+### dashcam - Takes Continuous Series of Videos
+This plugin will take a series of videos (default is 120 seconds) like a dash cam.
+You can manage disk space and delete oldest videos when disk space
+is close to full or run video session for a set number of minutes.
+
+### slowmo -  Take slow motion video on Motion Tracking Event 
+You have a project where you want to capture a slow motion video
+sequence.  This plugin will monitor the camera view using motion
+tracking and tigger a video at a high fps.  640x480 at 90 fps
+This would be suitable for example capturing humming birds or other
+fast moving objects in the camera view.
+
+**NOTE:** Slow Motion can also be done using videoRepeatOn=True (dashcam mode)
+but would Not be triggered by motion. It would save a series of
+slow motion videos when manually started.  
