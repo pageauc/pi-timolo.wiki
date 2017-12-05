@@ -36,7 +36,7 @@ sequence, since it is only activated when work motion is tracked.  If work takes
 motionQuickTLInterval then the next motion will trigger another timelapse sequence per settings.
 Ideal for a timelapse project that spans many days with work happening at different times.
 
-### secfast - Takes Fast Video Stream Image on Motion
+### secfast - Takes Fast Video Stream Image on Motion Tracking Event
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will save a video stream image
 then stop and monitor for the next motion tracking event. This will allow
@@ -94,3 +94,16 @@ fast moving objects in the camera view.
 **NOTE:** Slow Motion can also be done using videoRepeatOn=True (dashcam mode)
 but would Not be triggered by motion. It would save a series of
 slow motion videos when manually started.  
+
+### TLlong - Take Long Duration Timelapse Images 
+This plugin is suitable for a multi week/month long duration day and night timelapse.
+
+This setup will save images continuously in number sequence in case date/time is not maintained
+due to a reboot and no internet NTP server is available. subfolders will be created
+every ten thousand images to make managing files easier. Depending on the full duration
+of the timelapse sequence it is advised saving files to an attached USB hard drive or large memory stick.
+It is recommended that an uninteruptible power supply (UPS) be used in case there is a power failure.
+
+After testing to ensure correct operation, setup a crontab for sync.sh to force a reboot if
+pi-timolo.py process stops.  Also setup pi-timolo to start on boot using /etc/rc.local
+see pi-timolo wiki for details here https://github.com/pageauc/pi-timolo/wiki
