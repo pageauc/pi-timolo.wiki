@@ -24,18 +24,20 @@ Do Not include .py extension. ctrl-x y to save changes and exit nano editor.
 
 ### Description of Available Plugins
 
-#### dashcam - Takes Continuous series of Videos
+#### dashcam - Takes Continuous Series of Videos
 This plugin will take a series of videos (default is 120 seconds) like a dash cam.
 You can manage disk space and delete oldest videos when disk space
 is close to full or run video session for a set number of minutes.
 
-#### secfast - Takes Video Stream Image on Motion
+
+#### secfast - Takes Fast Video Stream Image on Motion
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will save a video stream image
 then stop and monitor for the next motion tracking event. This will allow
-capture of faster moving objects but lower quality.  The image size will
-be smaller so gdrive updates will be quicker.  Note no subfolders are
-created and only a limited number of images will be created with
+capture of faster moving objects but lower quality. The image size will
+be 640x480 based on the stream size. This smaller size is suitable
+for gdrive sync updates.  
+**Note** no subfolders arecreated and only a limited number of images will be created with
 image numbering getting recycled when motionNumMax reached.
 
 This configuration is suitable for a remote security camera or a project
