@@ -32,12 +32,13 @@ here https://github.com/pageauc/opencv3-setup
 #### Optional pyexiv2 support
 pyexiv2 support is required to copy EXIF camera data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF data will be lost if writing text to images. You can built the python3 pyexiv2 library support per the following instructions below.  For more information see https://github.com/mcmclx/py3exiv2
 
+    cd ~
     git clone https://github.com/mcmclx/py3exiv2.git
     sudo apt-get install -y python-all-dev
     sudo apt-get install -y libexiv2-dev
     sudo apt-get install -y libboost-python-dev
     sudo apt-get install -y g++
-    cd  py3exiv2
+    cd py3exiv2
     python3 configure.py
     ./build.sh
     sudo ./build.sh -i
