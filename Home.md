@@ -8,7 +8,7 @@
 * [How To Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 * [How To Remotely Manage config.py Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
-* [How to Manage Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
+* [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 * [How To Run menubox.sh Admin Menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
 * [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 * [How To View Files via Webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) 
