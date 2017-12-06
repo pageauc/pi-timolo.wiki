@@ -28,8 +28,8 @@ pi-timolo release 9.x should now be compatible with python3. You will however ne
 For more information about compiling and installing opencv3 support see my repo   
 here https://github.com/pageauc/opencv3-setup
 
-#### Optional pyexiv support
-pyexiv2 support is required to copy EXIF data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF data will be lost if writing text to images. You can built python3 pyexiv2 library support per the following instructions
+#### Optional pyexiv2 support
+pyexiv2 support is required to copy EXIF camera data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF data will be lost if writing text to images. You can built the python3 pyexiv2 library support per the following instructions below.  For more information see https://github.com/mcmclx/py3exiv2
 
     git clone https://github.com/mcmclx/py3exiv2.git
     sudo apt-get install -y python-all-dev
