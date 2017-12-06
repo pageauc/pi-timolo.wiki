@@ -1,7 +1,9 @@
 ### Hardware
+### Raspberry Pi Computer
+You must have a raspberry pi model A, A+, B, B+, B-2 or 3 with the latest raspbian build but will run on earlier versions.
 
-You must have a raspberry pi model A, A+, B, B+, B-2 or 3 with the latest raspbian build
-and a pi camera module installed and working. There are several tutorials
+### Raspberry Pi Camera Module Ver 1 or 2
+You must have a pi camera module installed and working. There are several tutorials
 showing how to install and setup the pi camera module. See Typical instructions and How To video here https://www.raspberrypi.org/documentation/usage/camera/ 
 
 ### User Level
