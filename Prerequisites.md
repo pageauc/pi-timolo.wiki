@@ -22,10 +22,11 @@ folder names in the scripts. If you run the script manually from the
 command line then settings, then logging activity information can be enabled to display status and error information on the console.
 
 ### Python 3 Support
+pi-timolo release 9.x should now be compatible with python3 but will require opencv3 installed for python3.
 
-#### opencv3 support is Required
-pi-timolo release 9.x should now be compatible with python3. You will however need to have opencv dependency for python3.
-For more information about compiling and installing opencv3 support see my repo   
+#### opencv3 is Required
+If you plan to run pi-timolo.py under python3 you will need to have opencv installed for python3.
+For more information about compiling and installing python3 opencv3 support see my repo   
 here https://github.com/pageauc/opencv3-setup
 
 #### Optional pyexiv2 support
