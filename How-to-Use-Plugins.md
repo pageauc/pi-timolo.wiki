@@ -47,7 +47,7 @@ Plugins will be installed as part of the pi-timolo install script but you
 may want to return to a default plugin setup.  To download a fresh copy of one
 plugin. delete or rename the desired plugin and run the plugins_install.py   
 
-#### How to Download fresh copy of one plugin.     
+#### How to Replace a Copy of one plugin    
 Note: replace dashcam with name of plugin you are replacing.
 
     cd ~/pi-timolo/plugins
@@ -58,7 +58,7 @@ Note: replace dashcam with name of plugin you are replacing.
 
 The deleted plugin will be replaced by the latest GitHub version.
 
-#### How to replace All plugins
+#### How to Replace All plugins
 
     cd ~/pi-timolo
     mv plugins plugins_bak
