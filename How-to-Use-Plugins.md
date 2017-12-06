@@ -25,21 +25,51 @@ Do Not include .py extension. Press ctrl-x y to save changes and exit nano edito
 ## How to Customize a plugin
 
 Plugins can be edited with a text editor like nano.  All plugins
-can be found in the pi-timolo/plugins subfolder.  To edit
-a plugin perform the following commands from a logged in console
-or SSH session.
+can be found in the pi-timolo/plugins subfolder. To edit
+a plugin you can use menubox.sh and select the PLUGINS menu selection
+
+    cd ~/pi-timolo.py
+    ./menubox.sh
+
+or edit a plugin directly.
 
     cd ~/pi-timolo/plugins
     nano pluginName   # where pluginName is the plugin you want to change
+    cd ..
 
-Edit the variables per comments.  These will override the existing config.py
+Edit the variables per comments.  The plugin variables will override the existing config.py
 variable settings.  You can add any valid variable from config.py to
-the plugin. Press ctrl-x y to save changes and exit nano editor
+the plugin.  
+Press ctrl-x y to save changes and exit nano editor or n to exit without saving.
 
-### How to Download plugin from GitHub
+### How to Download plugins from GitHub
 Plugins will be installed as part of the pi-timolo install script but you
-may want to return to a default plugin setup if 
+may want to return to a default plugin setup.  To download a fresh copy of one
+plugin. delete or rename the desired plugin and run the plugins_install.py   
 
+#### How to Download fresh copy of one plugin.     
+Note: replace dashcam with name of plugin you are replacing.
+
+    cd ~/pi-timolo/plugins
+    cp dashcam.py dashcam.py.bak
+    rm dashcam.py
+    cd ..
+    ./plugins-install.sh
+
+The deleted plugin will be replaced by the latest GitHub version.
+
+#### How to replace All plugins
+
+    cd ~/pi-timolo
+    mv plugins plugins_bak
+    ./plugins-install.sh
+
+All latest plugins will be downloaded from pi-timolo GitHub Repo.
+The previous plugins will be in the plugins_bak subfolder.  You can delete this folder
+if you do not need it per the following commands
+
+    cd ~/pi-timolo
+    rm -r plugins_bak   
 
 ## Description of Available Plugins
 
