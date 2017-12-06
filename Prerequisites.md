@@ -12,16 +12,11 @@ This wiki assumes the user knows how to
 * Familiar with using the Raspberry pi nano or similar text editor 
 * Familiar with how to cut and paste data from/to command line, nano or similar text editor using a logged in ssh (putty) or desktop terminal session. 
 
-### Internet
+### Internet Connection
 The pi-timolo-install.sh setup and sync.sh require an operational internet connection via wifi
 or wired connection. Wifi needs to be setup to work on boot with no desktop in
 order for the camera to optionally sync unattended with your google drive.  
-
-### Misc
-I have written the pi-timolo python script and bash sync scripts to make it
-somewhat independent of the folder names etc. This minimizes hard coding
-folder names in the scripts. If you run the script manually from the
-command line then settings, then logging activity information can be enabled to display status and error information on the console.
+Once installed an internet connection is not required to run pi-timolo. Note if you use sync.sh an internet connection will be required to upload files to your google drive.
 
 ### Python 3 Support
 pi-timolo release 9.x should now be compatible with python3 but will require opencv3 installed for python3.
@@ -47,5 +42,11 @@ pyexiv2 support is required to copy EXIF camera data when writing text to images
 
 /usr/lib/python3/dist-packages/libexiv2python.so should be installed and you should be able to import pyexiv2 in python3.
 pi-timolo will automatically use this library if available 
+
+### Miscellaneous
+I have written the pi-timolo python script and bash sync scripts to make it
+somewhat independent of the folder names etc. This minimizes hard coding
+folder names in the scripts. If you run the script manually from the
+command line then settings, then logging activity information can be enabled to display status and error information on the console.
 
 [Installation or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
