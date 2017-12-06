@@ -21,4 +21,27 @@ somewhat independent of the folder names etc. This minimizes hard coding
 folder names in the scripts. If you run the script manually from the
 command line then settings, then logging activity information can be enabled to display status and error information on the console.
 
+### Python 3 Support
+
+#### opencv3 support is Required
+pi-timolo release 9.x should now be compatible with python3. You will however need to have opencv dependency for python3.
+For more information about compiling and installing opencv3 support see my repo   
+here https://github.com/pageauc/opencv3-setup
+
+#### Optional pyexiv support
+pyexiv2 support is required to copy EXIF data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF data will be lost if writing text to images. You can built python3 pyexiv2 library support per the following instructions
+
+    git clone https://github.com/mcmclx/py3exiv2.git
+    sudo apt-get install -y python-all-dev
+    sudo apt-get install -y libexiv2-dev
+    sudo apt-get install -y libboost-python-dev
+    sudo apt-get install -y g++
+    cd  py3exiv2
+    python3 configure.py
+    ./build.sh
+    sudo ./build.sh -i
+
+/usr/lib/python3/dist-packages/libexiv2python.so should be installed and you should be able to import pyexiv2 in python3.
+pi-timolo will automatically use this library if available 
+
 [Installation or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
