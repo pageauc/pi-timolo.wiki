@@ -8,7 +8,7 @@
 * [Config Customizing](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) 
 * [Config Variable Tuning](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)   
 * [Config Remotely Manage](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
-* [How to Manage Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
+* [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 * [Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 * [View Files via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
 * [Make Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
