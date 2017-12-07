@@ -131,7 +131,8 @@ Suitable for capturing video after a motion event
 ### dashcam - Takes Continuous Series of Videos
 This plugin will take a series of videos (default is 120 seconds) like a dash cam.
 You can manage disk space and delete oldest videos when disk space
-is close to full or run video session for a set number of minutes.
+is close to full or run video session for a set number of minutes.   
+Example dashcam video https://youtu.be/NcaFBPBkJ1I
 
 ### slowmo -  Take slow motion video on Motion Tracking Event 
 You have a project where you want to capture a slow motion video
