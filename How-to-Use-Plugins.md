@@ -4,7 +4,7 @@ Plugins configure pi-timolo for special tasks by overlaying
 the plugin variables over the current config.py settings.
 Plugin Files can be found in the pi-timolo/plugins subfolder.
 You can customize a particular plugin or create your own.   
-***IMPORTANT*** Do Not delete file >__init__>  since it is required in order to import plugins.
+***IMPORTANT*** Do Not delete file >__init__<  since it is required in order to import plugins.
 
 ## How to Enable plugins
 To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
