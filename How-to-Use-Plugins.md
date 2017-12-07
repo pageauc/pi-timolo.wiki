@@ -7,8 +7,10 @@ You can customize a particular plugin or create your own.
 ***IMPORTANT*** Do Not delete the `__init__.py` file since it is required in order to import plugins.
 
 ## How to Enable plugins
-The easiest way to edit configuration files is by using [menubox.sh whiptail menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh). see  The following
-    
+### menubox.sh method
+The easiest way to edit configuration files is by using [menubox.sh whiptail menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh). 
+
+### Manual command line menthod
 To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
 
     cd ~/pi-timolo
