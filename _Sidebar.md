@@ -13,7 +13,7 @@
 * [View Files via Web Server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
 * [Make Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [Join or Convert h264 to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)
-* [Sync How to Setup gdrive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
+* [How to Setup gdrive](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [Sync How to Automate](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)  
 * [Sync Re Purpose for Other Uses](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)  
 * [Mount USB storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
