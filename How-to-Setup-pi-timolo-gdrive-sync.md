@@ -16,7 +16,7 @@ The system copy of gdrive is located in the ***/usr/local/bin*** folder.
 Setup gdrive security for secure access to your google drive.
 Note: This assumes you have a google drive with a google account eg gmail
 and you are using a SSH terminal session logged into your Raspberry Pi computer.
-for additional details see https://github.com/odeke-em/drive
+For additional details see [GitHub Repo https://github.com/odeke-em/drive](https://github.com/odeke-em/drive)
 From a windows PC that has the Chrome browser installed and logged into your google account eg gmail.
 
     cd ~/pi-timolo
