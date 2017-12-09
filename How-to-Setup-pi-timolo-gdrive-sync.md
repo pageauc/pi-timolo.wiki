@@ -13,18 +13,18 @@ From a windows PC that has the Chrome browser installed and logged into your goo
     cd ~/pi-timolo
     gdrive init
     
-- command above will display a long url in the RPI SSH session.   
-- in SSH window use mouse left button to highlight the url (do NOT press enter)   
+- gdrive init will display a long url in the RPI SSH session.   
+- In SSH window use mouse left button to highlight the url (do NOT press enter)   
 - On the PC Chrome Browser window open a new tab and right click in the top url box   
 - Make sure you are logged into your google account eg gmail   
-- Right mouse click in the new tab url box and select paste and go   
-- This will display a google message to confirm access   
-- After you Accept a security code box will be displayed   
-- Use left mouse to highlight security code then right click and copy   
-- Return to RPI SSH session and right click gdrive init prompt to paste security code   
-- Press enter to accept code. If OK no errors will be displayed.    
+- Right mouse click in the new tab url box and select Paste and Go   
+- This will display a google message to confirm access.   
+- After you Accept access, A security code box will be displayed.   
+- Use left mouse to highlight security code then Right Click and Copy.   
+- Return to RPI SSH session and right click gdrive on init prompt and paste security code   
+- Press Enter to accept code. If OK No errors will be displayed.    
 
-If successful the procedure above will create a hidden ~/pi-timolo/.gd subfolder. It will be created as a hidden folder in the pi-timolo folder. .gd folder contains gdrive security files. For syncing purposes the pi-timolo folder
+If successful, the procedure above will create a hidden ~/pi-timolo/.gd subfolder. It will be created as a hidden folder in the pi-timolo folder. .gd folder contains gdrive security files. For syncing purposes the pi-timolo folder
 will be considered as root.
 
 To see the hidden .gd files and folders
