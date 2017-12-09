@@ -2,8 +2,10 @@
 gdrive 0.3.9.0 is included with pi-timolo as part of the install script, but you can
 optionally install gdrive binary from github source see release notes here.
 https://github.com/odeke-em/drive/releases. See Download or Compile gdrive from Source
-section below for details
+section below for details.  Note the pi-timolo/gdrive file is not used but just left
+there as part of the install.  The system copy is located in folder /usr/local/bin per pi-timolo-install.sh  
 
+### Setup Security Token between RPI and Google Drive
 Setup gdrive security for secure access to your google drive.
 Note: This assumes you have a google drive with a google account eg gmail
 and you are using a SSH terminal session logged into your Raspberry Pi computer.
