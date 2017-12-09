@@ -76,13 +76,14 @@ to list the hidden folder
 
     cd ~/pi-timolo
     ls -al
+    ls -al .gd
 
-This folder contains two files
+You should see a .gd folder (dot with gd). The .gd folder contains two files per below
 
-credentials.json
+credentials.json  
 drivedb
    
-You should see .gd folder (dot with gd).  You can save a backup as another folder name example  
+You can save a backup copy to another folder per example below.  You can change destination name to whatever you like.  
 
     mv .gd bak_gd
 
