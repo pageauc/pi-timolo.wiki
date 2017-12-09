@@ -7,7 +7,8 @@ setup as a crontab job to [Automate Periodic File Synchronization](https://githu
 gdrive version 0.3.9.0 is included with pi-timolo as part of the pi-timolo-install.sh script, but you can
 optionally install gdrive binary from github source. See release notes here
 https://github.com/odeke-em/drive/releases. See [Download or Compile gdrive from Source](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync#download-or-compile-gdrive-from-source)
-section below for details.  Note the pi-timolo/gdrive file is not used. It was left
+section below for details.   
+***Note*** The pi-timolo/gdrive file is not used. It was left
 there as part of the pi-timolo-install.sh script. It can be deleted if desired.
 The system copy of gdrive is located in the /usr/local/bin folder.  
 
