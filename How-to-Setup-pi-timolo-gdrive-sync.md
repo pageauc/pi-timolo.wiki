@@ -1,5 +1,5 @@
 ### Introduction How to Sync Local Files to Users Google Drive
-sync.sh manages syncing of files between pi-timolo and a users google drive. Before this can
+sync.sh manages gdrive syncing of files between pi-timolo and a users google drive. Before this can
 happen a security token must be setup to authorize the RPI to access the users google drive.
 This is done per the Setup Security Token section below.  Then sync.sh will need to be
 setup as a crontab job to automate regular upload file synchronization. The default is
