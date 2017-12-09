@@ -1,8 +1,8 @@
 ### Introduction How to Sync Local Files to Users Google Drive
 sync.sh manages gdrive syncing of files between pi-timolo and a users google drive. Before this can
 happen a security token must be setup to authorize the RPI to access the users google drive.
-This is done per the [Setup Security Token section below](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync#setup-security-token-between-rpi-and-google-drive). Then sync.sh script will need to be
-setup as a crontab job to [automate periodic file synchronization](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More). The default is for motion images.
+This is done per the [Setup Security Token Section Below](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync#setup-security-token-between-rpi-and-google-drive). Then sync.sh script will need to be
+setup as a crontab job to [Automate Periodic File Synchronization](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More). The default is for motion images.
 
 gdrive version 0.3.9.0 is included with pi-timolo as part of the pi-timolo-install.sh script, but you can
 optionally install gdrive binary from github source. See release notes here
