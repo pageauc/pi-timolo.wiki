@@ -68,6 +68,33 @@ default is /home/pi/pi-timolo/motion. To run sync.sh executed the following
 for Information on customizing sync.sh see https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More    
 Suggest you run sync.sh script from a crontab every 5 minutes or so per details in link above.  
 
+### How to Delete a gdrive Connection
+
+To remove gdrive token simply remove the .gd folder.  This folder contains the security token that gdrive uses to connect with google dirve.
+
+to list the hidden folder
+
+    cd ~/pi-timolo
+    ls -al
+
+This folder contains two files
+
+credentials.json
+drivedb
+   
+You should see .gd folder (dot with gd).  You can save a backup as another folder name example  
+
+    mv .gd bak_gd
+
+or delete folder
+
+    rm -r .gd
+
+to test if the folder is deleted.
+
+   gdrive list
+
+You can then setup another connection
 
 ### Download or Compile gdrive from Source
 
