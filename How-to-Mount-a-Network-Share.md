@@ -12,11 +12,13 @@ Login to Raspberry pi via SSH or terminal session and perform the following. Not
     sudo mount -t cifs -o username=loginname,password=password,uid=pi,gid=pi //serverIP/sharename ./mnt
 
 This should mount the remote drive share to the /home/pi/pi-timolo/mnt folder. Check that the share is successful by typing 
+
     ls mnt
+
 You should see the directory structure of the remote share if the share connected OK.
 
 ### Setup fstab to Connect Mount Point on Boot
-To make the change permanent put an entry at the end of the /etc/fstab file 
+To automatically connect the network share on boot (make change permanent) you need to put an entry at the end of the /etc/fstab file 
 
     sudo nano /etc/fstab
 
@@ -47,14 +49,16 @@ Change the appropriate motion or timelapse directory locations eg.
 To Test Changes reboot the raspberry pi, then start pi-timolo.py and check that new files are being written to the remote network share.
 
 ### Saving makevideo.sh Video Files to Share Point
-Camera video files need to be converted from h264 format to mp4.  This is done using makevideo.sh and will take some time depending on the size of the video. You can configure makevideo.sh to save timelapse video's to the remote share mount point.  Edit the variables in makevideo.conf file to enable this feature per variable comments. Use nano to make changes then ctrl-x y to save.
+Camera video files need to be converted from h264 format to mp4.  This is done using makevideo.sh and will take some time depending on the size of the video. You can configure makevideo.sh to save timelapse video's to the remote share mount point.  Edit the variables in makevideo.conf file to enable this feature per variable comments. Use nano to make changes .
 
     nano makevideo.conf
 
-Change Variable settings per example below. Specify A valid network share mount point to copy video to then ctr-x y to save and exit nano   
+Change Variable settings per example below. Specify A valid network share mount point to copy video to.
 
     tl_share_copy_on=true 
     tl_share_destination=$DIR/mnt  
+
+To Exit nano and save press ctrl-x y to save   
 
 ***IMPORTANT*** Make sure share is mounted or you will have files copied to the folder This will prevent mounting of share until the files in the folder are moved/deleted.  Test changes to ensure everything is working.
 
