@@ -5,10 +5,6 @@ This section will describe how to automatically save pi-timolo media files to a 
 Make sure you have the IP address of the network computer that has a share with read/write permissions.  I am assuming this is a windows PC in the example.  Change the items in bold to match the user login and share on the network computer.
 Note the windows user will need to have read and write permissions on the network share or you can set share access to Everyone read/write if you don't want a password.
 
-***NOTE:*** You can configure makevideo.sh to save timelapse video's to the remote share mount point.  Edit the variables in makevideo.sh to enable this feature per variable comments. Use nano to make changes then ctrl-x y to save.
-
-    nano makevideo.sh
-
 Login to Raspberry pi via SSH or terminal session and perform the following. Note you can change the folder name mnt to anything you like. 
 
     cd ~/pi-timolo
@@ -51,4 +47,15 @@ Change the appropriate motion or timelapse directory locations eg.
 ### Test Changes
 Restart pi-timolo and check that new files are being written to the remote network share.
 
+### Saving makevideo.sh Videos to Share Point
+You can configure makevideo.sh to save timelapse video's to the remote share mount point.  Edit the variables in makevideo.sh to enable this feature per variable comments. Use nano to make changes then ctrl-x y to save.
+
+    nano makevideo.conf
+
+Change Variable settings per example below. Specify A valid network share mount point to copy video to then ctr-x y to save and exit nano   
+
+    tl_share_copy_on=true 
+    tl_share_destination=$DIR/mnt  
+
+***IMPORTANT*** Make sure share is mounted or you will have files copied to the folder This will prevent mounting of share until the files in the folder are moved/deleted.  Test changes to ensure everything is working.
 
