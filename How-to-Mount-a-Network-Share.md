@@ -1,5 +1,5 @@
 ### Introduction
-This section will describe how to automatically save pi-timolo media files to a remote network share.  You will need to have a writeable share setup on a remote computer or device.
+This section will describe how to automatically save pi-timolo media files to a remote network share.  You will need to have a writeable share setup on a remote computer or device.  It is recommended that you manually configure a fixed IP address since a router may change a DHCP IP address when lease is renewed.
 
 ### Setup a mount point on RPI
 Make sure you have the IP address of the network computer that has a share with read/write permissions.  I am assuming this is a windows PC in the example.  Change the items in bold to match the user login and share on the network computer.
