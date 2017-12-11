@@ -19,7 +19,7 @@ This should mount the remote drive share to the /home/pi/pi-timolo/mnt folder. C
     ls mnt
 You should see the directory structure of the remote share if the share connected OK.
 
-### Setup fstab to make mount point permanent
+### Setup fstab to Connect Mount Point on Boot
 To make the change permanent put an entry at the end of the /etc/fstab file 
 
     sudo nano /etc/fstab
@@ -32,13 +32,13 @@ ctrl-x  y  to save changes
 
 You should reboot and check to see if the network drive mounted OK.
 
-### Create media subfolders on share
+### Create Media Subfolders on Network Share
 If it mounted OK then I would create a motion folder on the remote share 
 
     cd ~/pi-timolo
     mkdir mnt/motion
 
-### Change config.py to point to mount point subfolder
+### Change config.py Save Media to Mount Point Subfolder
 Now just change the config.py file to point to the network share mount
 
     cd~/pi-timolo
@@ -50,3 +50,5 @@ Change the appropriate motion or timelapse directory locations eg.
 
 ### Test Changes
 Restart pi-timolo and check that new files are being written to the remote network share.
+
+
