@@ -1,4 +1,4 @@
-###How to Mount a Network Share
+### How to Mount a Network Share
 
 Make sure you have the IP address of the network computer that has a share with read/write permissions.  I am assuming this is a windows PC in the example.  Change the items in bold to match the user login and share on the network computer.
 Note the windows user will need to have read and write permissions on the network share or you can set share access to Everyone read/write if you don't want a password.
