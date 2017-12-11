@@ -48,8 +48,8 @@ Change the appropriate motion or timelapse directory locations eg.
 
 To Test Changes reboot the raspberry pi, then start pi-timolo.py and check that new files are being written to the remote network share.
 
-### Saving makevideo.sh Video Files to Share Point
-Camera video files need to be converted from h264 format to mp4.  This is done using makevideo.sh and will take some time depending on the size of the video. You can configure makevideo.sh to save timelapse video's to the remote share mount point.  Edit the variables in makevideo.conf file to enable this feature per variable comments. Use nano to make changes .
+### Saving Video Files to Share Point
+pi-timolo Camera video files need to be converted from h264 format to mp4. This is done using makevideo.sh and will take some time depending on the size of the video. This means you need to configure makevideo.sh to save to a network share. You can configure makevideo.sh to save timelapse video's to the remote share mount point by changing the makevideo.conf file.  Edit the variables in makevideo.conf file to enable this feature per variable comments. Use nano to make changes .
 
     nano makevideo.conf
 
