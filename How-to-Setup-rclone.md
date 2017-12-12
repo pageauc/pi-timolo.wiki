@@ -1,7 +1,10 @@
 ### Introduction
-rclone Allows syncing files from/to many remote storage services
+Rclone is a command line program to sync files and directories to and from many remote storage services.  
+For details See https://rclone.org/  
+This utility can be used to update pi-timolo media folders/files to a remote service.
     
-### How to Install
+### How to Install rclone
+An install script is downloaded with the pi-timolo-install.sh script. To install on RPI
 
     cd ~/pi-timolo
     ./rclone-install.sh install
@@ -24,7 +27,9 @@ To configure rclone on RPI
   then in logged web browser url bar right click paste and go .
 4 On computer web browser security page, Confirm access.
 5 Copy web browser access security token and paste into RPI SSH session rclone prompt. Enter to accept
-6 To test remote service access. Execute the following where gdmedia is the name you gave your remote service
+
+### How to Test rclone
+To test connection to a remote service access. Execute the following where gdmedia is the name you gave your remote service
 
       rclone ls gdmedia:/
 
