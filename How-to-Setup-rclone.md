@@ -29,11 +29,11 @@ To configure rclone on RPI
 5 Copy web browser access security token and paste into RPI SSH session rclone prompt. Enter to accept
 
 ### How to Test rclone
-To test connection to a remote service access. Execute the following where gdmedia is the name you gave your remote service
+To test connection to a remote service access. Execute the following command where gdmedia is the name you gave your remote storage service.  After a short delay this will list the files and folders in the root of your remote drive.
 
       rclone ls gdmedia:/
 
-### Example rclone to Google Drive
+Example rclone to Google Drive
 
 Example sync 
 From RPI Folder media/motion
