@@ -58,7 +58,7 @@ Change Variable settings per example below. Specify A valid network share mount 
     tl_share_copy_on=true 
     tl_share_destination=$DIR/mnt  
 
-To Exit nano and save press ctrl-x y to save   
+Press ctrl-x y to Save changes and exit.   
 
 ***IMPORTANT*** Make sure share is mounted or you will have files copied to the folder This will prevent mounting of share until the files in the folder are moved/deleted.  Test changes to ensure everything is working.
 
