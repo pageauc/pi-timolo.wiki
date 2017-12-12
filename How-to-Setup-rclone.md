@@ -4,15 +4,18 @@ For details See https://rclone.org/
 This utility can be used to update pi-timolo media folders/files to a remote service.
     
 ### How to Install rclone
-An install script is downloaded with the pi-timolo-install.sh script. To install on RPI
+The rclone-install.sh script is downloaded with the pi-timolo-install.sh script. You can also download it separately using wget per
+
+    wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
+  
+To run the install script from pi-timolo folder, execute the following commands
 
     cd ~/pi-timolo
     ./rclone-install.sh install
     
-Follow installation instructions after install is complete.
-Note Instructions were tested with google drive.
+Follow script instructions after install is complete. ***Note*** Instructions were tested with google drive.
 
-### How to Configure
+### How to setup a remote service using rclone
 To configure rclone on RPI
 
 1 Open SSH login session to RPI and execute command below
