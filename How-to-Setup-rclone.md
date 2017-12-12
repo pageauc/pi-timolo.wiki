@@ -7,6 +7,8 @@ This utility can be used to update pi-timolo media folders/files to a remote ser
 The rclone-install.sh script is downloaded with the pi-timolo-install.sh script. You can also download it separately using wget per
 
     wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
+    chmod +x rclone-install.sh
+    ./rclone-install.sh
   
 To run the install script from pi-timolo folder, execute the following commands
 
