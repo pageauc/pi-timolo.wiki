@@ -39,7 +39,7 @@ To configure one rclone remote service on a raspbery pi computer follow the step
 
       rclone config
 
-2 Follow prompts and accept defaults where appropriate. When requested specify a remote service name to identify remote resource. eg gdmedia   
+2 Select new and specify a name eg gdmedia, follow prompts and accept defaults where appropriate. Select n for Use auto config? and n for Use auto config?.  rclone will display a long url link.  
 3 On RPI SSH session, click and hold left mouse button and highlight rclone url link (do not press enter key)  
 4 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
 5 On computer web browser security page, Confirm access.     
