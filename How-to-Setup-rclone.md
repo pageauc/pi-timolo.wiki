@@ -69,7 +69,7 @@ The best way to automate rclone is to add a crontab entry to run command on at r
 
     sudo crontab -e
     
-add an entry to the crontab similar to below the if using nano ctrl-x y to save changes
+Add entry to the crontab similar to below. If using nano ctrl-x y to save changes and exit.
 
     */5 * * * * /usr/bin/rclone sync /home/pi/pi-timolo/media/motion gdmedia:media/motion > /dev/null
 
