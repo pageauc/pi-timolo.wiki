@@ -64,6 +64,8 @@ To remote service name gdmedia: and media/motion folder
 
     rclone sync -v /home/pi/pi-timolo/media/motion gdmedia:media/motion
 
+***Important*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
+
 ### How to Automate rclone
 The best way to automate rclone is to add a crontab entry to run command on at regular intervals.  See example below
 
