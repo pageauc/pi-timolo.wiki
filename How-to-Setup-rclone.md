@@ -46,8 +46,8 @@ To configure one rclone remote service on a raspbery pi computer follow the step
 5 rclone will display a long url at ***link:*** prompt.    
 6 On RPI SSH session, click and hold left mouse button and highlight rclone url link (do not press enter key)    
 7 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
-8 On computer web browser service security web page, Select user if appropriate then confirm security access.     
-9 Copy web browser access security verification code and paste into RPI SSH session at prompt ***Enter verification code>*** then Enter to accept
+8 On computer web browser service security web page, Select user if appropriate then confirm access. An Long verification code will be displayed. Use Mouse to highlight and copy verification code    
+9 On RPI SSH session right click at prompt ***Enter verification code>*** and paste verification code, Enter to accept
 10 Select n for Configure this as a team drive?
 11 Review and accept when prompted.
  
