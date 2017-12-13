@@ -45,7 +45,7 @@ To remote service name gdmedia: and media/motion folder
 
     rclone sync /home/pi/pi-timolo/media/motion gdmedia:media/motion
 
-### How to Automate
+### How to Automate rclone
 The best way to automate rclone is to add a crontab entry to run command on at regular intervals.  See example below
 
     sudo crontab -e
