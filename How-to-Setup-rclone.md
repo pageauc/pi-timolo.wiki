@@ -14,7 +14,7 @@ The rclone-install.sh script is downloaded with the pi-timolo-install.sh script.
 
     wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
     chmod +x rclone-install.sh
-    ./rclone-install.sh
+    ./rclone-install.sh install
   
 To run the install script from pi-timolo folder, execute the following commands
 
