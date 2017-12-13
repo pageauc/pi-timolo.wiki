@@ -32,19 +32,24 @@ To run the install script from pi-timolo folder, execute the following commands
     
 Follow script instructions after install is complete. ***Note*** Instructions were tested with google drive.
 
-### How to setup a remote service using rclone
+### How to Configure a remote service using rclone
 To configure one rclone remote service on a raspbery pi computer follow the steps below.  If a service is already installed you will see a configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 1 Open putty SSH login session to Raspberry Pi and execute command below, then follow rclone prompts. You will be required to have a login account on the remote service.
 
       rclone config
 
-2 Select new and specify a name eg gdmedia, follow prompts and accept defaults where appropriate. Select n for Use auto config? and n for Use auto config?.  rclone will display a long url link.  
-3 On RPI SSH session, click and hold left mouse button and highlight rclone url link (do not press enter key)  
-4 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
-5 On computer web browser security page, Confirm access.     
-6 Copy web browser access security token and paste into RPI SSH session rclone prompt. Enter to accept
-
+2 Select new, service (9 for google drive) then specify a name eg gdmedia
+3 Follow prompts and accept defaults where appropriate.
+4 Select n at prompt ***Use auto config?*** 
+5 rclone will display a long url at ***link:*** prompt.  
+6 On RPI SSH session, click and hold left mouse button and highlight rclone url link (do not press enter key)  
+7 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
+8 On computer web browser security page, Confirm access.     
+9 Copy web browser access security verification code and paste into RPI SSH session at prompt ***Enter verification code>*** then Enter to accept
+10 Select n for Configure this as a team drive?
+11 Review and accept when prompted.
+ 
 ### How to Test rclone
 To test connection to remote service. Execute the following command where gdmedia is the name you gave your remote storage service.  After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as remote:path
 
