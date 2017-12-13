@@ -4,7 +4,7 @@
 * [Testing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
-### Quick install
+### Quick Install
 Copy and paste curl command below into logged in RPI putty SSH session
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
