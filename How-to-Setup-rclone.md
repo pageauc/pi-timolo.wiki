@@ -17,7 +17,7 @@ The rclone-install.sh script is downloaded with the pi-timolo-install.sh script.
 
 to upgrade installation specify any parameter eg.
 
-   ./rclone-install.sh upgrade
+    ./rclone-install.sh upgrade
   
 To run the install script from pi-timolo folder, execute the following commands
 
