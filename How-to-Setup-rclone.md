@@ -25,12 +25,10 @@ Follow script instructions after install is complete. ***Note*** Instructions we
 ### How to setup a remote service using rclone
 To configure one rclone remote service on a raspbery pi computer follow the steps below.  If a service is already installed you will see a configuration menu that allows you to change/remove existing service(s) or add a new one.
 
-1 Open putty SSH login session to Raspberry Pi and execute command below
+1 Open putty SSH login session to Raspberry Pi and execute command below, then follow rclone prompts. You will be required to have a login account on the remote service.
 
       rclone config
 
-      Follow rclone prompts. For more Details see  https://rclone.org/
-      You will be required to have a login account on the remote service
 2 When prompted specify a remote name to idenify remote resource. eg gdmedia   
 3 On RPI, click and hold left mouse button and highlight rclone url link (do not hit enter)  
 4 On computer web browser that is logged into service, right click paste and go on browser url bar.  
