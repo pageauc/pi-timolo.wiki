@@ -68,7 +68,12 @@ To remote service name gdmedia: and media/motion folder
 
 ### How to Automate rclone
 
-To avoid multiple instances of rclone running, create a small batch file called rclone-sync.sh per script commands below.  Edit the variables as required.
+To avoid multiple instances of rclone running, create a small batch file called rclone-sync.sh per script commands below. Use copy and paste into a nano editor Edit the variables as required.
+
+    cd ~/pi-timolo
+    nano rclone-sync.sh
+
+copy and paste the code below into nano editor.
 
     #!/bin/bash
     echo "$0 ver 1.0  written by Claude Pageau"
@@ -83,11 +88,17 @@ To avoid multiple instances of rclone running, create a small batch file called 
 
     /usr/bin/rclone sync -v $remoteSyncDir $rcloneName:$remoteSyncDir
 
-change permissions
+ctrl-x y to save and exit nano editor
+
+Change rclone-sync.sh permissions to executable
 
     chmod +x rclone-sync.sh
 
-The best way to automate rclone is to add a crontab entry to run command on at regular intervals.  See example below
+Test script. You should see sync progress
+
+    ./rclone-sync.sh
+
+The best way to automate rclone is to add a crontab entry to run rclone-sync.sh on at regular intervals.  See example below
 
     sudo crontab -e
     
