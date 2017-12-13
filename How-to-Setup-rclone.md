@@ -40,9 +40,9 @@ To configure one rclone remote service on a raspbery pi computer follow the step
 
       rclone config
 
-2 Select new, service (9 for google drive) then specify a name eg gdmedia  
+2 Select new, At ***name>*** enter service name eg gdmedia, At ***Storage>*** enter number for google drive   
 3 Follow prompts and accept defaults where appropriate.  
-4 Select n at prompt ***Use auto config?***  
+4 At ***Use auto config?*** select n  
 5 rclone will display a long url at ***link:*** prompt.    
 6 On RPI SSH session, click and hold left mouse button and highlight rclone url link (do not press enter key)    
 7 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
