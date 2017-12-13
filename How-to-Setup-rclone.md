@@ -23,7 +23,7 @@ To run the install script from pi-timolo folder, execute the following commands
 Follow script instructions after install is complete. ***Note*** Instructions were tested with google drive.
 
 ### How to setup a remote service using rclone
-To configure one rclone remote service on RPI follow the steps below.  If a service is already installed you will see a configuration menu that allows you to change and existing service or add a new one.
+To configure one rclone remote service on a raspbery pi computer follow the steps below.  If a service is already installed you will see a configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 1 Open SSH login session to RPI and execute command below
 
