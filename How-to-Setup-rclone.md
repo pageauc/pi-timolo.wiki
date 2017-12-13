@@ -28,8 +28,8 @@ To configure one rclone remote service on RPI follow the steps below.  If a serv
       You will be required to have a login account on the remote service
 2 When prompted specify a remote name to idenify remote resource. eg gdmedia   
 3 On RPI, mouse highlight rclone url link (do not hit enter)  
-4 On computer web browser that is logged into service, right click paste and go on browser url bar .
-5 On computer web browser security page, Confirm access.   
+4 On computer web browser that is logged into service, right click paste and go on browser url bar.  
+5 On computer web browser security page, Confirm access.     
 6 Copy web browser access security token and paste into RPI SSH session rclone prompt. Enter to accept
 
 ### How to Test rclone
