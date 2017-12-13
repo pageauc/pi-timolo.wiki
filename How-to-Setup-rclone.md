@@ -67,15 +67,35 @@ To remote service name gdmedia: and media/motion folder
 ***Important*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
 ### How to Automate rclone
+
+To avoid multiple instances of rclone running, create a small batch file called rclone-sync.sh per script commands below.  Edit the variables as required.
+
+    #!/bin/bash
+    echo "$0 ver 1.0  written by Claude Pageau"
+    if pidof -o %PPID -x "rclone-sync.sh"; then
+        echo "WARN  - rclone sync already running. Only one allowed."
+        exit 1
+    fi
+
+    localSyncDir="/home/pi/pi-timolo/media/recent/motion"
+    remoteSyncDir="media/recent/motion"
+    rcloneName="gdmedia"
+
+    /usr/bin/rclone sync -v $remoteSyncDir $rcloneName:$remoteSyncDir
+
+change permissions
+
+    chmod +x rclone-sync.sh
+
 The best way to automate rclone is to add a crontab entry to run command on at regular intervals.  See example below
 
     sudo crontab -e
     
 Add entry to the crontab similar to below. If using nano ctrl-x y to save changes and exit.
 
-    */5 * * * * /usr/bin/rclone sync /home/pi/pi-timolo/media/motion gdmedia:media/motion > /dev/null
+    */5 * * * * /home/pi/pi-timolo/rclone-sync.sh > /dev/null
 or
  
-    */5 * * * * su pi -c "nohup /usr/bin/rclone sync /home/pi/pi-timolo/media/motion gdmedia:media/motion > /dev/null 2>&1"
+    */5 * * * * su pi -c "nohup /home/pi/pi-timolo/rclone-sync.sh > /dev/null 2>&1"
 
-This will run rclone every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files.
+This will run rclone-sync.sh every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
