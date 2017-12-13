@@ -35,6 +35,7 @@ Follow script instructions after install is complete. ***Note*** Instructions we
 ### How to Configure a remote service using rclone
 To configure one rclone remote service on a raspbery pi computer follow the steps below.  If a service is already installed you will see a configuration menu that allows you to change/remove existing service(s) or add a new one.
 
+***Example Steps for Google Drive***    
 1 Open putty SSH login session to Raspberry Pi and execute command below, then follow rclone prompts. You will be required to have a login account on the remote service.
 
       rclone config
