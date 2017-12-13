@@ -15,7 +15,7 @@ Rclone is a command line program to sync files and directories to and from many 
 For more information about rclone See https://rclone.org/ and https://github.com/ncw/rclone
     
 ### How to Install rclone
-The rclone-install.sh script is downloaded with the pi-timolo-install.sh script. You can also download it separately using wget per
+The rclone-install.sh script is downloaded with the pi-timolo-install.sh script. You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
 
     wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
     chmod +x rclone-install.sh
