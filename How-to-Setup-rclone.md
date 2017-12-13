@@ -57,4 +57,4 @@ The best way to automate rclone is to add a crontab entry to run command on at r
 
     */5 * * * * /usr/bin/rclone sync /home/pi/pi-timolo/media/motion gdmedia:media/motion > /dev/null"
 
-This will run rclone every five minutes and
+This will run rclone every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files.
