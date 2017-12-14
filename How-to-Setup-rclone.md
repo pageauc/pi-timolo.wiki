@@ -20,7 +20,7 @@ The rclone-install.sh script is downloaded with the pi-timolo-install.sh script.
     cd ~/pi-timolo
     ./rclone-install.sh
     
-Follow wiki or script instructions after install is complete. ***Note*** Instructions were tested with google drive.
+Follow [wiki](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-service-using-rclone) or basic script instructions after install is complete. ***Note*** Instructions were tested with google drive. You will need to follow slightly different prompt instructions for other remote storage services.
 
 ***Manual Install***   
 You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
