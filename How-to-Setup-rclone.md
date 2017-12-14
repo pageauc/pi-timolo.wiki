@@ -1,7 +1,7 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#introduction)  
 * [Installation](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone)  
-* [Configure a Remote Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone)   
+* [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone)   
 * [Testing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
