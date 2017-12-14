@@ -32,7 +32,7 @@ You can also download it separately using wget and manually install.  This allow
     ./rclone-install.sh
 
 ***Upgrade***
-To upgrade existing installation specify any parameter eg.
+To upgrade/repair existing installation specify any parameter eg.
 
     ./rclone-install.sh upgrade 
 
