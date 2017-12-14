@@ -5,7 +5,7 @@
 * [Testing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
-***NOTICE***  Although gdrive is currently installed with pi-timolo, I have been testing rclone and plan to make it the default and remove gdrive from the install. I recommend you install rclone per instructions below.
+***NOTICE***  Although gdrive is currently installed with pi-timolo, I have been testing rclone and plan to make it the default and remove gdrive from the install. I recommend you [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configuree](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
 
 ### Quick Install
 Copy and paste curl command below into logged in RPI putty SSH session
