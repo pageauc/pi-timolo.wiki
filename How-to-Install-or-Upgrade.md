@@ -4,7 +4,7 @@
 * [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#run-pi-timolo)  
 * [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)  
-* [Turn Off Camera LED]()  
+* [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
 
 ### Quick Install
 For easy pi-timolo install onto raspbian Raspberry Pi Computer.
