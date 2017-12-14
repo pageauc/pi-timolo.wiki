@@ -60,9 +60,9 @@ For more details see [https://rclone.org/drive/](https://rclone.org/drive/)
 ### How to Test rclone
 To test connection to remote service. Execute the following command where gdmedia is the name you gave your remote storage service.  After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as remote:path
 
-list files
+list All files on remote storage service
 
-    rclone ls gdmedia:/
+    rclone ls gdmedia:
 
 list directories
 
