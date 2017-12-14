@@ -1,7 +1,8 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Minimal Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#minimal-upgrade)  
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)  
-* []()
+* [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
+*[]()
 
 
 
