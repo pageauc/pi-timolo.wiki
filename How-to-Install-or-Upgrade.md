@@ -1,5 +1,5 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
-*
+* [Minimal Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#minimal-upgrade)  
 
 ### Quick Install
 For easy pi-timolo install onto raspbian Raspberry Pi Computer.
