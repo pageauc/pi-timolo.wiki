@@ -1,4 +1,4 @@
-***NOTICE***  Although gdrive is currently installed with pi-timolo, I have been testing rclone and plan to make it the default and remove gdrive from the install. I recommend you install rclone per [Wiki - How to Setup Rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)
+***NOTICE***  rclone is now the default installed by pi-timolo-install.sh script. gdrive is still supported. If not already installed, I recommend you install rclone per [Wiki - How to Setup Rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)
 
 ### Introduction How to Sync Local Files to Users Google Drive
 sync.sh manages gdrive syncing of files between pi-timolo and a users google drive. Before this can
