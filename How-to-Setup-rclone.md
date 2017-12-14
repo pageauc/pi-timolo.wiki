@@ -73,7 +73,7 @@ To avoid multiple instances of rclone running, create a small batch file called 
     cd ~/pi-timolo
     nano rclone-sync.sh
 
-copy and paste the code below into nano editor.
+Copy and paste the code below into nano editor.
 
     #!/bin/bash
     echo "$0 ver 1.0  written by Claude Pageau"
