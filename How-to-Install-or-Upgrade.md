@@ -3,9 +3,8 @@
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)  
 * [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#run-pi-timolo)  
-* []()  
-
-
+* [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)  
+* [Turn Off Camera LED]()  
 
 ### Quick Install
 For easy pi-timolo install onto raspbian Raspberry Pi Computer.
@@ -75,17 +74,6 @@ Test edit changes.
 
     ./pi-timolo.py
 
-### Turn Off Camera LED
-The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
-
-    sudo nano /boot/config.txt
-
-Using the nano editor add the following line to the end of the file.
-
-    disable_camera_led=1
-
-ctrl-x y to save change then reboot the Raspberry Pi for the change to take effect.
-
 ### Upgrade
 You can either rerun the setup above or run the pi-timolo-install.sh from the pi-timolo folder  
 Note: The existing config.py will be saved to config.py.orig and will be updated with the latest github config.py. Any customization will be overwriten.  Previous customized config.py backups will be saved initially as a .orig and subsequently as a .prev file extenstions.
@@ -99,6 +87,17 @@ To restore most recent config.py from backup
 
 This will restore the most recent config.py customizations.  
 Note if global variables have been added then you may get an error message.  You will then need to customize the latest pi-timolo GitHub config.py version with custom settings in backup config.py.prev or config.py.orig
+
+### Turn Off Camera LED
+The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
+
+    sudo nano /boot/config.txt
+
+Using the nano editor add the following line to the end of the file.
+
+    disable_camera_led=1
+
+ctrl-x y to save change then reboot the Raspberry Pi for the change to take effect.
 
 [How to Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
 
