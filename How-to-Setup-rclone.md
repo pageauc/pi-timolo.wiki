@@ -11,8 +11,8 @@ Copy and paste curl command below into logged in RPI putty SSH session
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
 
 ### Introduction
-Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services.    
-For more information about rclone See https://rclone.org/ and https://github.com/ncw/rclone
+Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See  
+ https://rclone.org/ and/or https://github.com/ncw/rclone
     
 ### How to Install rclone
 The rclone-install.sh script is downloaded with the pi-timolo-install.sh script. To run the install script from pi-timolo folder, execute the following commands
