@@ -23,7 +23,7 @@ pi-timolo release 9.x should now be compatible with python3 but will require ope
 
 #### opencv3 is Required
 If you plan to run pi-timolo.py under python3 you will need to have opencv installed for python3.
-For more information about compiling and installing python3 opencv3 support see my repo   
+For more information about compiling and installing python3 opencv3 support see my GitHub repo   
 here https://github.com/pageauc/opencv3-setup
 
 #### Optional pyexiv2 Support
