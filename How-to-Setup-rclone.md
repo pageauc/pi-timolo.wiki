@@ -58,7 +58,7 @@ To configure one rclone remote service on a raspbery pi computer follow the step
 For more details see [https://rclone.org/drive/](https://rclone.org/drive/)
 
 ### How to Test rclone
-To test connection to remote service. Execute the following command where gdmedia is the name you gave your remote storage service.  After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as remote:path
+To test connection to remote service. Execute the following command where gdmedia is the name you gave your remote storage service.  After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
 
 list All files on remote storage service
 
@@ -67,6 +67,8 @@ list All files on remote storage service
 list directories
 
     rclone lsd gdmedia:
+
+To get command help, type ***rclone*** with no parameters or ***rclone --help***
 
 ***Example sync*** 
 From RPI Folder media/motion
