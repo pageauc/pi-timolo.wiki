@@ -80,7 +80,7 @@ To remote service name gdmedia: and media/motion folder
 
 ### How to Automate rclone
 
-To avoid multiple instances of rclone running, a small batch file called rclone-sync.sh will only allow one instance to run. To Edit the rclone-sync.sh variables edit with nano per commands below.
+To avoid multiple instances of rclone running, a small batch file called rclone-sync.sh will only allow one instance to run. Run commands below to edit the rclone-sync.sh script variables.
 
     cd ~/pi-timolo
     nano rclone-sync.sh
