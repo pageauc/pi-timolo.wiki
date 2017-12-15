@@ -25,8 +25,7 @@ Edit pluginEnable= variable by setting value to True.  False means plugin option
 
     pluginEnable=True
 
-Then Edit pluginName=  variable to point to a plugin file
-in the pi-timolo/plugins subfolder. Example
+Then Edit pluginName=  variable and enter a [valid plugin name](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins) to point to a plugin file in the pi-timolo/plugins subfolder. 
 
     pluginName = dashcam
 
