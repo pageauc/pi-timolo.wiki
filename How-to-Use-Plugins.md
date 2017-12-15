@@ -1,5 +1,6 @@
 * [About Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#about-plugins)  
-
+* [Enable Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-enable-plugins)  
+*[]()
 
 ## About Plugins
 Plugins configure pi-timolo for special tasks by overlaying
