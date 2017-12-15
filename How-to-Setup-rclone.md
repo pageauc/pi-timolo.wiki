@@ -36,26 +36,37 @@ To upgrade/repair existing installation specify any parameter eg.
 
     ./rclone-install.sh upgrade 
 
-### How to Configure a remote service using rclone
+## How to Configure a Remote Storage Service
 To configure one rclone remote storage service on a raspbery pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 ***Example Steps for Google Drive***    
-1 Open putty SSH login session to Raspberry Pi and execute command below, then follow ***rclone config*** interactive prompts. You will be required to have a login account on the remote storage service.
+* Open putty SSH login session to Raspberry Pi and execute command below, then follow ***rclone config*** interactive prompts. You will be required to have a login account on the remote storage service.
 
       rclone config
 
-2 Select new, At ***name>*** enter service name eg gdmedia, At ***Storage>*** enter number for google drive   
-3 Follow prompts and accept defaults where appropriate.  
-4 At ***Use auto config?*** select n  
-5 rclone will display a long url at ***link:*** prompt.    
-6 On RPI SSH session, click and hold left mouse button and highlight https url after ***link:*** (do not press enter key)    
-7 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
-8 On computer web browser service security web page, Select user if appropriate then confirm access. An Long verification code will be displayed. Use Mouse to highlight and copy verification code    
-9 On RPI SSH session right click at prompt ***Enter verification code>*** and paste verification code, Enter to accept
-10 Select n for Configure this as a team drive?
-11 Review and accept when prompted.
+* Select new, At ***name>*** prompt, Enter your choice of service name eg gdmedia   
+* At ***Storage>*** prompt enter number for google drive   
+* Follow prompts and accept defaults where appropriate.  
+* At ***Use auto config?*** select n  
+* rclone will display a long url at **link:** prompt.    
+* On RPI SSH session, click and hold left mouse button and highlight https url after ***link:*** (do not press enter key)    
+* On computer web browser that is logged into service, right click, paste and go on browser url bar.  
+* On computer web browser service security web page, Select user account if appropriate. On service security web page confirm access.   
+* On confirmation page a Long verification code will be displayed. Use mouse left button to highlight code then right click to copy verification code.    
+* On RPI SSH session at prompt ***Enter verification code>*** right click, paste verification code then Enter to accept  
+* At **team drive?** prompt Select n if the drive is not part of a team   
+* Review and accept settings when prompted.  
  
-For more details see [https://rclone.org/drive/](https://rclone.org/drive/)
+For more Setup Details see
+* [Google Drive](https://rclone.org/drive/)     
+* [Drop Box](https://rclone.org/dropbox/)  
+* [Amazon Drive](https://rclone.org/amazonclouddrive/)  
+* [Amazon S3](https://rclone.org/s3/)  
+* [Microsoft OneDrive](https://rclone.org/onedrive/)  
+* [Backblaze B2](https://rclone.org/b2/)  
+* [Box](https://rclone.org/box/)  
+
+For a Full list Select [***Storage Systems*** pull down menu at top of rclone.org Home Page](https://rclone.org/).
 
 ### How to Test rclone
 To test connection to remote service. Execute the following command where ***gdmedia:*** is the name you gave your remote storage service. After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
