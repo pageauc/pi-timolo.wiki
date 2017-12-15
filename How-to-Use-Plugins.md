@@ -31,7 +31,7 @@ To enable pi-timolo plugins perform the following commands From a logged in cons
 
 Edit pluginEnable= variable by setting value to True.  False means plugin option is disabled.
 
-    pluginEnable=True
+    pluginEnable = True
 
 Then Edit pluginName=  variable and enter a [valid plugin name](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins) in quotes. This will point to a plugin file in the pi-timolo/plugins subfolder.  It will be imported and plugin variables will overlay config.py variables. 
 
