@@ -1,5 +1,7 @@
-## About Plugins
+* [About Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#about-plugins)  
 
+
+## About Plugins
 Plugins configure pi-timolo for special tasks by overlaying
 the plugin variables over the current config.py settings.
 Plugin Files can be found in the pi-timolo/plugins subfolder.
