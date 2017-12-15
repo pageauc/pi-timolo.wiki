@@ -2,8 +2,9 @@
 
 ### Verify if pi-timolo.py runs without issues
 
-Check if pi-timolo.py will Run from command prompt with config.py variable   
-verbose=True    
+Check if pi-timolo.py will Run from command prompt with config.py variable
+   
+    verbose=True    
 
 From a logged in Putty SSH (secure shell) or desktop terminal session run the following commands 
 
