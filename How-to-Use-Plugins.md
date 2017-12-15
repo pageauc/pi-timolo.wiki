@@ -5,7 +5,7 @@
 * [Description of Available Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins)
   * [shopcam](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#shopcam---take-a-series-of-timelapse-images-on-motion-tracking-event)
   * [secfast](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secfast---takes-fast-video-stream-image-on-motion-tracking-event)  
-  * []()
+  * [secQTL](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secqtl---security-camera-with-quick-timelapse-on-motion-track-event)
 
 ## About Plugins
 Plugins configure pi-timolo for special tasks by overlaying
