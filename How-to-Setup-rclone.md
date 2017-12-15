@@ -1,7 +1,7 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#introduction)  
 * [Installation](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone)  
-* [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone)   
+* [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)   
 * [Testing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
@@ -36,7 +36,7 @@ To upgrade/repair existing installation specify any parameter eg.
 
     ./rclone-install.sh upgrade 
 
-## How to Configure a Remote Storage Service
+### How to Configure a Remote Storage Service
 To configure one rclone remote storage service on a raspbery pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 ***Example Steps for Google Drive***    
