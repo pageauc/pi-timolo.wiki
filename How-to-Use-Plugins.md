@@ -15,7 +15,7 @@ You can customize a particular plugin or create your own.
 ### menubox.sh method
 The easiest way to edit configuration files is by using [menubox.sh whiptail menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh). 
 
-### Manual command line menthod
+### Manual command line method
 To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
 
     cd ~/pi-timolo
