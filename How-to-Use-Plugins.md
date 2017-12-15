@@ -25,9 +25,9 @@ Edit pluginEnable= variable by setting value to True.  False means plugin option
 
     pluginEnable=True
 
-Then Edit pluginName=  variable and enter a [valid plugin name](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins) to point to a plugin file in the pi-timolo/plugins subfolder. 
+Then Edit pluginName=  variable and enter a [valid plugin name](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins) in quotes. This will point to a plugin file in the pi-timolo/plugins subfolder.  It will be imported and plugin variables will overlay config.py variables. 
 
-    pluginName = dashcam
+    pluginName = "dashcam"
 
 Do Not include .py extension. Press ctrl-x y to save changes and exit nano editor.
 
