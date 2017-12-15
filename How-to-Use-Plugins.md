@@ -51,7 +51,7 @@ variable settings.  You can add any valid variable from config.py to
 the plugin.  
 Press ctrl-x y to save changes and exit nano editor or n to exit without saving.
 
-### How to Download plugins from GitHub
+## How to Download plugins from GitHub
 Plugins will be installed as part of the pi-timolo install script but you
 may want to return to a default plugin setup.  To download a fresh copy of one
 plugin. delete or rename the desired plugin and run the plugins_install.py   
@@ -81,7 +81,6 @@ if you do not need it per the following commands
     rm -r plugins_bak   
 
 ## Description of Available Plugins
-
 ### shopcam - Take a Series of Timelapse Images on Motion Tracking Event
 The shopcam settings below will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a sequence of
