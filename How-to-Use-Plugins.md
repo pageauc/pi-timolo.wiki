@@ -156,10 +156,10 @@ slow motion videos when manually started.
 ### TLlong - Take Long Duration Timelapse Images 
 This plugin is suitable for a multi week/month long duration day and night timelapse.
 
-This setup will save images continuously in number sequence in case date/time is not maintained
-due to a reboot and no internet NTP server is available. subfolders will be created
+This setup will save HD images continuously bu number sequence in case date/time is not maintained
+due to a reboot and no internet NTP Time server is available. subfolders will be created
 every ten thousand images to make managing files easier. Depending on the full duration
-of the timelapse sequence it is advised saving files to an attached USB hard drive or large memory stick.
+of the timelapse sequence it is advised you save files to an attached USB hard drive or large memory stick.
 It is recommended that an uninteruptible power supply (UPS) be used in case there is a power failure.
 
 After testing to ensure correct operation, setup a crontab for sync.sh to force a reboot if
