@@ -4,7 +4,7 @@
 
 Check if pi-timolo.py will Run from command prompt with config.py variable
    
-    verbose=True    
+    verbose = True    
 
 From a logged in Putty SSH (secure shell) or desktop terminal session run the following commands 
 
