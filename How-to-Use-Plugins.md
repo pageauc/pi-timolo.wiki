@@ -7,7 +7,7 @@
   * [secfast](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secfast---takes-fast-video-stream-image-on-motion-tracking-event)  
   * [secQTL](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secqtl---security-camera-with-quick-timelapse-on-motion-track-event)
   * [secstill](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secstill---high-quality-image-taken-on-motion-track-event)
-  * []()
+  * [secvid](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secvid---takes-a-short-hd-video-on-motion-tracking-event)
 
 ## About Plugins
 Plugins configure pi-timolo for special tasks by overlaying
