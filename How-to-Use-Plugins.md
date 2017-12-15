@@ -8,7 +8,7 @@
   * [secQTL](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secqtl---security-camera-with-quick-timelapse-on-motion-track-event)
   * [secstill](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secstill---high-quality-image-taken-on-motion-track-event)
   * [secvid](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secvid---takes-a-short-hd-video-on-motion-tracking-event)
-
+  * [dashcam](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#dashcam---takes-continuous-series-of-videos)
 ## About Plugins
 Plugins configure pi-timolo for special tasks by overlaying
 the plugin variables over the current config.py settings.
