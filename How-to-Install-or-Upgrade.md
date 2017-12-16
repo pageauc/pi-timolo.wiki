@@ -2,17 +2,17 @@
 * [Minimal Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#minimal-upgrade)  
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)  
 * [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
-* [Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#run-pi-timolo)  
+* [Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
 * [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)  
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
 
 ### Quick Install
-For easy pi-timolo install onto raspbian Raspberry Pi Computer.
+Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
+Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash  
 
-From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
-Then select ssh(Putty) window, mouse right click, paste. The command will download and execute the GitHub pi-timolo-install.sh script.  Note Internet connection required.
+Command above will download and Run pi-timolo-install.sh script.
 
 ### Minimal Upgrade
 
@@ -51,7 +51,7 @@ If an update was done then reboot and perform a raspberry pi update and upgrade
     sudo apt-get update
     sudo apt-get upgrade
 
-### Run pi-timolo
+### Test Run pi-timolo
 
 To Run pi-timolo perform the following commands.    
 
