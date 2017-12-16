@@ -24,11 +24,13 @@
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
   
 ## Easy Install Instructions 
+Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.     
+Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.  
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash
 
-From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.
-Then select ssh(Putty) window, mouse right click, paste. The command should download and execute the github install.sh script for pi-timolo.  Note this install does a Raspbian apt-get update and upgrade so if you have not recently done this then it could take a while ......
+The command should download and execute the github install.sh script for pi-timolo.   
+***IMPORTANT*** The pi-timolo-install.sh does a Raspbian apt-get update and upgrade. if you have not recently done this, it could take a while ......
 
 ### or Manual Installation
 
