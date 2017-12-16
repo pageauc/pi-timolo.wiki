@@ -60,11 +60,6 @@ To Run pi-timolo perform the following commands.
 
 Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py. This will create any required image storage folder(s) per settings in config.py (default motion only with timelapse disabled)     
 
-****NOTE:*** If you are running Jessie Lite and get an error regarding fonts then this may be due to the upgrade.  Reboot
-and rerun install for font dependencies per command below
-
-    sudo apt-get install -yq fonts-freefont-ttf
-
 Edit config.py file using nano editor to change any desired settings per code comments.
 
     nano config.py
