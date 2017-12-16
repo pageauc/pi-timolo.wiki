@@ -32,7 +32,7 @@ Step 2 On RPI putty SSH or terminal session right click, select paste then Enter
 The command should download and execute the github install.sh script for pi-timolo.   
 ***IMPORTANT*** The pi-timolo-install.sh does a Raspbian apt-get update and upgrade. if you have not recently done this, it could take a while ......
 
-### or Manual Installation
+### Manual Install
 
     cd ~
     wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
