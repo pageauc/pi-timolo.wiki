@@ -17,7 +17,7 @@ Rclone is a command line program to sync files and directories to and from many 
  https://rclone.org/ and/or https://github.com/ncw/rclone
     
 ### How to Install rclone
-The rclone-install.sh script is downloaded with the pi-timolo-install.sh script but is currently not automatically installed. To run the install script from pi-timolo folder, execute the following commands
+The rclone is installed with the pi-timolo-install.sh script. If you want to run rclone-install.sh separately execute the following commands.
 
     cd ~/pi-timolo
     ./rclone-install.sh
@@ -37,7 +37,7 @@ To upgrade/repair existing installation specify any parameter eg.
     ./rclone-install.sh upgrade 
 
 ### How to Configure a Remote Storage Service
-To configure one rclone remote storage service on a raspbery pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
+To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 ***Example Steps for Google Drive***    
 * Open putty SSH login session to Raspberry Pi and execute command below, then follow ***rclone config*** interactive prompts. You will be required to have a login account on the remote storage service.
