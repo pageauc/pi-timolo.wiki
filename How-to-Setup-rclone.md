@@ -5,7 +5,7 @@
 * [Testing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
-***NOTICE:***  rclone is now the current pi-timolo default installed by pi-timolo-install.sh. If previous /usr/local/bin/gdrive file exist is will remain. If rclone not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
+***NOTICE:***  rclone is now the current pi-timolo default installed by pi-timolo-install.sh. ***If previous /usr/local/bin/gdrive file exist is Will Remain.*** If rclone not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
 
 ### Quick Install (if not already installed by pi-timolo-install.sh)
 Copy and paste curl command below into logged in RPI putty SSH session
@@ -17,7 +17,7 @@ Rclone is a command line program to sync files and directories to and from many 
  https://rclone.org/ and/or https://github.com/ncw/rclone
     
 ### How to Install rclone
-The rclone is installed with the pi-timolo-install.sh script. If you want to run rclone-install.sh separately execute the following commands.
+Rclone is installed with the pi-timolo-install.sh script. If you want to run rclone-install.sh separately execute the following commands.
 
     cd ~/pi-timolo
     ./rclone-install.sh
