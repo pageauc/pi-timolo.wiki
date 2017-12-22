@@ -39,7 +39,7 @@ To upgrade/repair existing installation specify any parameter eg.
     ./rclone-install.sh upgrade 
 
 ### How to Configure a Remote Storage Service
-To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
+To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one. The example below is for setting up a google drive. For other remote services see [listings for other services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services)
 
 ***Example Steps for Google Drive***    
 * Open putty SSH login session to Raspberry Pi and execute command below, then follow ***rclone config*** interactive prompts. You will be required to have a login account on the remote storage service.
