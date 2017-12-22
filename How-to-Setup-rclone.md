@@ -23,7 +23,7 @@ Rclone is installed with the pi-timolo-install.sh script and is located at ***/u
     cd ~/pi-timolo
     ./rclone-install.sh
     
-To install a remote storage service, follow [wiki](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-service-using-rclone) or basic script instructions after install is complete. ***Note*** Instructions were tested with google drive. You will need to follow slightly different prompt instructions for other remote storage services.
+To install a remote storage service, follow [wiki](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-service-using-rclone) or basic script instructions after install is complete. ***Note*** Instructions were tested with google drive. You will need to follow slightly different prompt instructions for other [remote storage services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services).
 
 ***Manual Install***   
 You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
