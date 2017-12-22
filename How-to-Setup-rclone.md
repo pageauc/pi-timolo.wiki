@@ -10,7 +10,7 @@
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
  https://rclone.org/ and/or https://github.com/ncw/rclone
     
-### How to Install rclone
+### How to Install rclone (if Not already installed by pi-timolo-install.sh)
 Rclone is installed with the pi-timolo-install.sh script and is located at ***/usr/bin/rclone***. If you want to run rclone-install.sh separately execute the following commands.
 
     cd ~/pi-timolo
