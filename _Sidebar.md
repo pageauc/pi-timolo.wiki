@@ -13,7 +13,7 @@
 * [Web Server View Files](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
 * [Make Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [Join or Convert h264 to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)  
-* [rclone Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)  
+* [Rclone Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)  
 * [gdrive Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [gdrive Automate](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)  
 * [sync.sh Re Purpose](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)  
