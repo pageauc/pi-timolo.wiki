@@ -4,7 +4,7 @@
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 * [Installation (optional if not already installed)](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh)  
 
-***NOTICE:***  Rclone is now the current pi-timolo default installed by pi-timolo-install.sh. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
+***NOTICE:***  Rclone is now the current pi-timolo default installed by pi-timolo-install.sh and is at ***/usr/bin/rclone***. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is Not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
 
 ### Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
