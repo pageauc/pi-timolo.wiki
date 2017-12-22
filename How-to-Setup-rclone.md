@@ -58,7 +58,7 @@ To configure one rclone remote storage service on a raspberry pi computer follow
 * At **team drive?** prompt Select n if the drive is not part of a team   
 * Review and accept settings when prompted.  
  
-For more Setup Details see
+#### Install Details for other remote storage services
 * [Google Drive](https://rclone.org/drive/)     
 * [Drop Box](https://rclone.org/dropbox/)  
 * [Amazon Drive](https://rclone.org/amazonclouddrive/)  
