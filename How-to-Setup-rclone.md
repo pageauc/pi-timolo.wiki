@@ -1,4 +1,3 @@
-* [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#introduction)  
 * [Installation](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone)  
 * [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)   
@@ -6,14 +5,6 @@
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
 ***NOTICE:***  Rclone is now the current pi-timolo default installed by pi-timolo-install.sh. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
-
-### Quick Install (if not already installed by pi-timolo-install.sh)
-Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
-Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
-
-    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
-
-This will install rclone in ***/usr/bin/rclone***
 
 ### Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
@@ -27,7 +18,15 @@ Rclone is installed with the pi-timolo-install.sh script and is located at ***/u
     
 To install a remote storage service, follow [wiki](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-service-using-rclone) or basic script instructions after install is complete. ***Note*** Instructions were tested with google drive. You will need to follow slightly different prompt instructions for other [remote storage services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services).
 
-***Manual Install***   
+#### Quick Install (if not already installed by pi-timolo-install.sh)
+Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
+Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
+
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
+
+This will install rclone in ***/usr/bin/rclone***
+
+#### Manual Install   
 You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
 
     wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
