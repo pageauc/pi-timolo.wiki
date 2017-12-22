@@ -5,10 +5,11 @@
 * [Testing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 
-***NOTICE:***  rclone is now the current pi-timolo default installed by pi-timolo-install.sh. ***If previous /usr/local/bin/gdrive file exist is Will Remain.*** If rclone not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
+***NOTICE:***  Rclone is now the current pi-timolo default installed by pi-timolo-install.sh. ***If previous /usr/local/bin/gdrive file exist is Will Remain.*** If rclone not already installed see [install](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone) and [configure](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
 
 ### Quick Install (if not already installed by pi-timolo-install.sh)
-Copy and paste curl command below into logged in RPI putty SSH session
+Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
+Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
 
