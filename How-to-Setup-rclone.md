@@ -4,13 +4,12 @@
 * [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 * [Installation (optional if not already installed)](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh)  
 
-***NOTICE:***  Rclone is now the current pi-timolo default installed by pi-timolo-install.sh and is at ***/usr/bin/rclone***. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is Not already installed upgrade pi-timolo per [pi-timolo-install.sh script](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade). You can also install rclone separately per these [Rclone Install Instructions](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh).  If you have another project where you want rclone support see [my rclone4pi GitHub repo](https://github.com/pageauc/rclone4pi)
+***NOTICE:***  Rclone is now the current pi-timolo default installed by pi-timolo-install.sh and is at ***/usr/bin/rclone***. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is Not already installed upgrade pi-timolo per [pi-timolo-install.sh script](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade). You can also install rclone separately per these [Rclone Install Instructions](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh).  If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
 
 ### Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
  https://rclone.org/ and/or https://github.com/ncw/rclone
     
-
 ### How to Configure a Remote Storage Service
 To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one. The example below is for setting up a google drive. For other remote services see [listings for other services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services)
 
