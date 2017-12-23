@@ -1,7 +1,7 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
+* [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Minimal Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#minimal-upgrade)  
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
-* [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
@@ -12,7 +12,32 @@ Step 2 On RPI putty SSH or terminal session right click, select paste then Enter
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash  
 
-Command above will download and Run pi-timolo-install.sh script.
+Command above will perform the following
+
+* Create a pi-timolo folder if it Does Not Exist   
+* wget pi-timolo files from GitHub Repo
+* Update executable permissions
+* Perform a RPI ***apt-get update*** and ***apt-get upgrade***
+* Install/upgrade Required Dependencies
+* install plugins if not already installed. Note: Delete/rename plugin to download a fresh copy.
+* Install rclone into /usr/bin if not already installed 
+
+### Upgrade
+To upgrade an existing pi-timolo installation you can
+* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or  
+[Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)   
+* Run Menubox.sh and select UPGRADE option from Main Menu.  
+
+***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub versions will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
+To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
+
+### Manual Install
+if you wish to review install script prior to execution
+
+    cd ~
+    wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
+    chmod +x pi-timolo-install.sh
+    ./pi-timolo-install.sh
 
 ### Minimal Upgrade
 
@@ -24,31 +49,6 @@ If you are just interested in a minimal upgrade (must have pi-timolo previously 
     wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py   
 
 Edit config.py to transfer any customized settings from config.py.old
-
-### Manual Install
-if you wish to review install script prior to execution
-
-    cd ~
-    wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
-    chmod +x pi-timolo-install.sh
-    ./pi-timolo-install.sh
-
-pi-timolo-install.sh will perform the following
-* wget pi-timolo files from GitHub Repo
-* Update executable permissions
-* Perform a RPI apt-get update and upgrade
-* install required dependencies
-* install plugins if not already installed.  Delete/rename plugin to download a fresh copy.
-* Install rclone into /usr/bin 
-
-### Upgrade
-To upgrade an existing pi-timolo installation you can
-* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or  
-[Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)   
-* Run Menubox.sh and select UPGRADE option from Main Menu.  
-
-***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub versions will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
-To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
 
 ### Update Firmware (optional)
 
