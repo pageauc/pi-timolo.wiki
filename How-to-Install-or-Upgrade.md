@@ -24,7 +24,7 @@ Command above will perform the following
 
 ### Upgrade
 To upgrade an existing pi-timolo installation you can
-* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or  
+* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or
 [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)   
 * Run Menubox.sh and select UPGRADE option from Main Menu.  
 
