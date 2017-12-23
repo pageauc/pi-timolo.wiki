@@ -7,8 +7,8 @@
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
 
 ### Quick Install
-Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
-Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
+**Step** 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
+**Step 2** On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash  
 
