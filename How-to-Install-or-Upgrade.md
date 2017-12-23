@@ -14,8 +14,8 @@
 
 Command above will perform the following
 
-* Create a pi-timolo folder if it Does Not Exist   
-* wget ~/pi-timolo files from GitHub Repo
+* Create a ~/pi-timolo folder if it Does Not Exist   
+* wget pi-timolo files from GitHub Repo
 * Update executable permissions
 * Perform a RPI ***apt-get update*** and ***apt-get upgrade***
 * Install/upgrade Required Dependencies
