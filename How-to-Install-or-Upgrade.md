@@ -1,7 +1,7 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
-* [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
+* [Optional Update RPI Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
 
