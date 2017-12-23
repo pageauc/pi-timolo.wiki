@@ -1,9 +1,9 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Minimal Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#minimal-upgrade)  
-* [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)  
+* [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
+* [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
-* [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)  
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
 
 ### Quick Install
@@ -38,7 +38,17 @@ pi-timolo-install.sh will perform the following
 * Update executable permissions
 * Perform a RPI apt-get update and upgrade
 * install required dependencies
-* Install gdrive into /usr/local/bin
+* install plugins if not already installed.  Delete/rename plugin to download a fresh copy.
+* Install rclone into /usr/bin 
+
+### Upgrade
+To upgrade an existing pi-timolo installation you can
+* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or  
+[Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)   
+* Run Menubox.sh and select UPGRADE option from Main Menu.  
+
+***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub versions will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
+To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
 
 ### Update Firmware (optional)
 
@@ -69,19 +79,7 @@ Test edit changes.
 
     ./pi-timolo.py
 
-### Upgrade
-You can either rerun the setup above or run the pi-timolo-install.sh from the pi-timolo folder  
-Note: The existing config.py will be saved to config.py.orig and will be updated with the latest github config.py. Any customization will be overwriten.  Previous customized config.py backups will be saved initially as a .orig and subsequently as a .prev file extenstions.
-* If the config.py.orig already exists then a config.py.prev will save a copy of the current config.py.  
-* If no new global variables are in the new update then you can restore the orig or prev file to overwrite the config.py 
 
-To restore most recent config.py from backup
-    
-    cd ~/pi-timolo  
-    cp config.py.prev config.py
-
-This will restore the most recent config.py customizations.  
-Note if global variables have been added then you may get an error message.  You will then need to customize the latest pi-timolo GitHub config.py version with custom settings in backup config.py.prev or config.py.orig
 
 ### Turn Off Camera LED
 The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
