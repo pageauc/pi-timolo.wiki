@@ -1,9 +1,9 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
-* [Optional RPI Firmware Update](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
-* [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)  
+* [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)    
+* [Optional RPI Firmware Update](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 
 ### Quick Install
 **Step** 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
@@ -38,16 +38,6 @@ if you wish to review install script prior to execution
     chmod +x pi-timolo-install.sh
     ./pi-timolo-install.sh
 
-### Update Firmware (optional)
-
-***IMPORTANT:***  pi-timolo.py release 4.50 or greater fixes problems with green or tinted images.  If you are still experiencing issues with pi-camera images you may want to update the raspberry pi firmware using the following command.  Caution You should Backup any essential files if needed. Make sure Raspberry Pi has internet access.  From a SSH console or desktop terminal session execute the following command to update firmware.  If the firmware is out of date you will be asked to upgrade or you will just get a message that you have the latest firmware.
-
-    sudo rpi-update   
-
-If an update was done then reboot and perform a raspberry pi update and upgrade
-
-    sudo apt-get update
-    sudo apt-get upgrade
 
 ### Test Run pi-timolo
 
@@ -83,5 +73,18 @@ ctrl-x y to save change then reboot the Raspberry Pi for the change to take effe
 [How to Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
 
 [How to Troubleshoot Basic Problems](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)
+
+### Update Firmware (optional)
+
+***IMPORTANT:***  The latest Raspbian versions should automatically update firmware as part of normal apt-get update and /or upgrade.  There may be situations where you may want to manually update firmware.
+
+pi-timolo.py release 4.50 or greater fixes problems with green or tinted images.  If you are still experiencing issues with pi-camera images you may want to update the raspberry pi firmware using the following command.  ***Caution*** You should Backup any essential files if needed. Make sure Raspberry Pi has internet access.  From a SSH console or desktop terminal session execute the following command to update firmware.  If the firmware is out of date you will be asked to upgrade or you will just get a message that you have the latest firmware.
+
+    sudo rpi-update   
+
+If an update was done then reboot and perform a raspberry pi update and upgrade
+
+    sudo apt-get update
+    sudo apt-get upgrade
 
 
