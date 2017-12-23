@@ -45,7 +45,7 @@ To upgrade an existing pi-timolo installation you can
 * Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or
 [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)    
 
-***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub versions will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
+***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub configuration files will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
 To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
 
 ### Manual Install
