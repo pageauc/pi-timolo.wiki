@@ -1,6 +1,5 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
-* [Minimal Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#minimal-upgrade)  
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
 * [Update Firmware](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
@@ -38,17 +37,6 @@ if you wish to review install script prior to execution
     wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
     chmod +x pi-timolo-install.sh
     ./pi-timolo-install.sh
-
-### Minimal Upgrade
-
-If you are just interested in a minimal upgrade (must have pi-timolo previously installed) from a logged in ssh or terminal session execute the following commands.
-
-    cd ~/pi-timolo
-    cp config.py config.py.old
-    wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py
-    wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py   
-
-Edit config.py to transfer any customized settings from config.py.old
 
 ### Update Firmware (optional)
 
