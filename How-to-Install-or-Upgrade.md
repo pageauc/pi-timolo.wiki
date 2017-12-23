@@ -1,7 +1,7 @@
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
+* [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
 * [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
-* [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)    
 * [Optional RPI Firmware Update](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 
@@ -21,26 +21,7 @@ Command above will perform the following
 * install plugins if not already installed. Note: Delete/rename plugin to download a fresh copy.
 * Install rclone into /usr/bin if not already installed 
 
-### Upgrade
-To upgrade an existing pi-timolo installation you can
-* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or
-[Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)   
-* [Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) and select UPGRADE option from Main Menu.  
-
-***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub versions will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
-To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
-
-### Manual Install
-if you wish to review install script prior to execution
-
-    cd ~
-    wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
-    chmod +x pi-timolo-install.sh
-    ./pi-timolo-install.sh
-
-
 ### Test Run pi-timolo
-
 To Run pi-timolo perform the following commands.    
 
     cd ~/pi-timolo
@@ -57,7 +38,22 @@ Test edit changes.
 
     ./pi-timolo.py
 
+### Upgrade
+To upgrade an existing pi-timolo installation you can
+* Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or
+[Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)   
+* [Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) and select UPGRADE option from Main Menu.  
 
+***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub versions will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
+To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
+
+### Manual Install
+if you wish to review install script prior to execution
+
+    cd ~
+    wget https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh
+    chmod +x pi-timolo-install.sh
+    ./pi-timolo-install.sh
 
 ### Turn Off Camera LED
 The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
