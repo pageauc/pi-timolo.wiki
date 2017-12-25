@@ -141,7 +141,5 @@ You can also download it separately using wget and manually install.  This allow
     chmod +x rclone-install.sh
     ./rclone-install.sh
 
-***Upgrade***
-To upgrade/repair existing installation specify any parameter eg.
-
-    ./rclone-install.sh upgrade 
+#### Upgrade
+To upgrade/repair Rclone simply rerun the pi-timolo-install.sh curl command or manual install.  You can also upgrade from menubox.sh menu pick.  
