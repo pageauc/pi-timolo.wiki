@@ -73,7 +73,7 @@ Several sample rclone- sync scripts have been provided with the filename prefix 
 
     rclone --help
 
-***IMPORTANT*** If you are syncing from several RPI's to the same remote storage service. You should change the variable remoteSyncDir to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
+***IMPORTANT :*** If you are syncing from several RPI's to the same remote storage service. You should change the variable remoteSyncDir to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
 
     rclone -clean gdmedia:
 
