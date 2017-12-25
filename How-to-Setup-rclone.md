@@ -78,8 +78,9 @@ To copy a sample sync script
 
 Edit the variables as desired then ctrl-x y to save and exit nano
 
+#### Use menubox.sh to customize sync script Files
 You can also use menubox.sh to select and edit an existing rclone- sync script and use
-nano to customize and save it to a new filename.  You can also test execution of the 
+nano to customize and save it to a new filename.  You can also test execution of the script from menubox.sh
 
 ### How to Automate rclone
 
