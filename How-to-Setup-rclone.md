@@ -69,9 +69,13 @@ To remote service name gdmedia: and media/motion folder
 ***Important*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
 ### Sample rclone Scripts
-Several sample rclone- sync scripts have been provided with the filename prefix rclone- and .sh extension.  You use or copy one of these files and edit it for your needs. Refer to rclone --help for command parameters. If you are syncing from several RPI's to the same remote storage service. You should change the variable remoteSyncDir to be unique for each pi-timolo installation.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally.
+Several sample rclone- sync scripts have been provided with the filename prefix rclone- and .sh extension.  You use or copy one of these files and edit it for your needs. Refer to rclone --help for command parameters. 
 
     rclone --help
+
+***IMPORTANT*** If you are syncing from several RPI's to the same remote storage service. You should change the variable remoteSyncDir to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
+
+    rclone -clean gdmedia:
 
 To copy a sample sync script
 
