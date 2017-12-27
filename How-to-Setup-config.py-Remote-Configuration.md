@@ -38,13 +38,13 @@ Note you can specify a unique identifier.  This folder will automatically be cre
 Run watch-app.sh per
 
     cd ~/pi-timolo
-    ./watcj-app.sh
+    ./watch-app.sh
 
-This will run sync.sh and perform the following
-* if a local folder in ~/pi-timolo does not exist then sync.sh will create a google drive folder per REMOTE_CONFIG_DIR variable setting.
-* gdrive will create a folder per the variable REMOTE_CONFIG_DIR setting on the root of the gdrive
+This will run watch-app.sh and perform the following
+* if a local folder in ~/pi-timolo does not exist then watch-app.sh will create a remote drive folder per ***sync_dir***variable setting.
+* If Required Create a folder per the variable ***sync_dir** on root of remote storage drive 
 * A copy of the config.py called config.py.orig will be saved into the google drive folder created above
-* If gdrive was successful in doing the above the a local copy of the REMOTE_CONFIG_DIR variable folder will be created and a config.py.prev will be created into the local folder.
+* If watch-app.sh was successful in doing the above, then a local copy of the REMOTE_CONFIG_DIR variable folder will be created and a config.py.prev will be created into the local folder.
 * sync.sh will then check for a remote config.py file in the google drive REMOTE_CONFIG_DIR variable folder
 * If remote config.py is found then a copy of the local config.py will be created called config.prev.
 * gdrive will then copy the remote config.py down and overwrite the origina ~/pi-timolo/config.py
