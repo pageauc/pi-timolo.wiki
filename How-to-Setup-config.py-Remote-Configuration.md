@@ -45,7 +45,7 @@ This will run watch-app.sh and perform the following if watch_app_on=true
 * rclone will then sync the local folder to a folder on of the same name on the remote storage drive folder.  
 * A copy of the config.py called config.py.orig and config.done will be saved into the sync_dir folder name created above.  
 * If watch-app.sh was successful in doing the above, then a local copy of the ***sync_dir*** variable folder will be created and a config.py.prev will be created into the local folder.
-* watch-app.sh will then check for a remote config.py file in the google drive REMOTE_CONFIG_DIR variable folder
+* watch-app.sh will then check for a remote config.py file in the remote storage drive sync_dir variable folder
 * If remote config.py is found then a copy of the local config.py will be created called config.prev.
 * rclone will then copy the remote config.py down and overwrite the original ~/pi-timolo/config.py
 * If the config.py replacement was successful then the remote config.py will be renamed config.done.  This will indicate to the user that the update was done successfully.  If pi-timolo.py did not successfully restart then changes will be undone and the returned file will have a .err extension.
