@@ -6,15 +6,10 @@ Before doing the steps in this wiki section, make sure that you have successfull
 * [How To Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
 * [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
 
-Make sure to test and verify remote file sync of image files is working OK by running watch-app.sh per below
-
-   cd ~/pi-timolo
-   ./watch-app.sh
-
 ### Edit watch-app.sh variables
 watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files on tp remotely update settings.  This is useful if you have a camera that is in a remote location.  Note the camera must have an internet connection for this to work.
 
-Edit sync.sh using nano editor (or similar)
+Edit watch-app.sh using nano editor (or similar)
 
     cd ~/pi-timolo
     nano watch-app.sh
@@ -33,8 +28,13 @@ Edit variables below per comments
 
     # List of files to monitor for updates
     sync_files=("config.py" "pi-timolo.py" "convid.conf" "makevideo.conf" "watch-app-err.log")
+
+ctrl-x y to save nano editor changes
  
-Note you can specify a unique identifier.  This folder will automatically be created in the remote storage drive root folder and a corresponding local folder in pi-timolo folder.  You can leave the last two settings as default.
+***Note*** You can specify a unique identifier for ***sync_dir***. This allows managing multiple configurations eg tx-deck-conf-sync.  This folder will automatically be created locally using copies of files specified in ***sync_files*** with one having a .done and another with a .orig extension.  These will initially be identical.and on remote storage drive root folder with the same name.  You can leave the sync_files settings as default unless you want to be able to remotely edit other pi-timolo files.
+
+
+
 Run watch-app.sh per
 
     cd ~/pi-timolo
