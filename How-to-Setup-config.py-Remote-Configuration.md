@@ -4,7 +4,7 @@
 Before doing the steps in this wiki section, make sure that you have successfully performed and configured file gdrive security and file synchronization per 
  
 * [How To Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
-* [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
+* [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
 
 Make sure to test and verify remote file sync of image files is working OK by running watch-app.sh per below
 
