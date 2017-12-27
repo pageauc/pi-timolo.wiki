@@ -19,7 +19,7 @@ Edit sync.sh using nano editor (or similar)
     cd ~/pi-timolo
     nano watch-app.sh
 
-    Change the following variables per comments
+Edit variables below per comments
 
     watch_config_on=false    # true=Remotely Manage Files from Remote Storage  false=off
     watch_app_on=false       # true=Monitor watch_app_fname and attempt restart false=off
