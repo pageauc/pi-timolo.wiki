@@ -13,11 +13,14 @@
 * [Web Server View Files](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
 * [Make Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [Join or Convert h264 to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)  
-* [Rclone Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)  
-* [gdrive Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
-* [gdrive Automate](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)  
+* [Rclone Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
 * [sync.sh Re Purpose](https://github.com/pageauc/pi-timolo/wiki/Instructions-to-Re-Purpose-sync.sh)  
 * [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [Utilities Summary](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
+
+gdrive is no longer default.
+* [gdrive Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
+* [gdrive Automate](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More) 
+
