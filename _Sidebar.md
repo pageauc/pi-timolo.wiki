@@ -21,6 +21,7 @@
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
 
 gdrive is no longer default.
+
 * [gdrive Setup](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
 * [gdrive Automate](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More) 
 
