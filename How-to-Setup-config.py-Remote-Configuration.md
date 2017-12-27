@@ -1,4 +1,4 @@
-## How to Remotely Manage Configuration
+## How to Remotely Manage Configuration Files
 
 ### Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully [Configured a remote storage service using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
