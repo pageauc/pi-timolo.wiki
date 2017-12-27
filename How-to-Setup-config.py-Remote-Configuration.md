@@ -3,34 +3,42 @@
 ### Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully performed and configured file gdrive security and file synchronization per 
  
-* [How To Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
-* [How to Automate gdrive with sync.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
+* [How To Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)
+* [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)
 
-Make sure to test and verify remote file sync of image files is working OK
+Make sure to test and verify remote file sync of image files is working OK by running watch-app.sh per below
 
-### Edit sync.sh variables
-sync.sh can remotely manage config.py variable settings file for pi-timolo.py via gdrive and your google drive.  This allows changing config.py settings on your google drive and remotely updating the camera.  This is useful if you have a camera that is in a remote location.  Note the camera must have an internet connection for this to work.
+   cd ~/pi-timolo
+   ./watch-app.sh
+
+### Edit watch-app.sh variables
+watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files on tp remotely update settings.  This is useful if you have a camera that is in a remote location.  Note the camera must have an internet connection for this to work.
 
 Edit sync.sh using nano editor (or similar)
 
     cd ~/pi-timolo
-    nano sync.sh
+    nano watch-app.sh
 
-Change the following variables per comments
+    Change the following variables per comments
 
-    # ------------------ Remote Sync Config Settings -------------------
-    # Remote configuration will copy a new configuration file from remote google drive 
-    # to local pi-timolo config.py file and restart pi-timolo.
-    REMOTE_CONFIG_ON=true                  # true - Check for remote config file and install, false - Ignore Checking
-    REMOTE_CONFIG_DIR='sync_config_cam1'   # Remote Config Folder on google drive (Will be Created if Does Not Exist)
-    REMOTE_CONFIG_FILE='config.py'         # Name of new pi-timolo config file on google drive
-    LOCAL_CONFIG_FILE='config.py'          # pi-timolo configuration variables file (default)
+    watch_config_on=false    # true=Remotely Manage Files from Remote Storage  false=off
+    watch_app_on=false       # true=Monitor watch_app_fname and attempt restart false=off
+    watch_reboot_on=false    # true= Reboot RPI If watch_app_fname Down false=0ff
+
+    watch_app_fname="pi-timolo.py"  # Filename of Program to Monitor for Run Status
+
+    rclone_name="gdmedia"       # Name you gave remote storage service
+
+    sync_dir="mycam-conf-sync"  # Name of folder to manage when watch_config_on=true
+
+    # List of files to monitor for updates
+    sync_files=("config.py" "pi-timolo.py" "convid.conf" "makevideo.conf" "watch-app-err.log")
  
-Note you can specify a unique identifier.  This folder will automatically be created in the remote google drive root folder and a corresponding local folder in pi-timolo folder.  You can leave the last two settings as default.
-Run sync.sh per
+Note you can specify a unique identifier.  This folder will automatically be created in the remote storage drive root folder and a corresponding local folder in pi-timolo folder.  You can leave the last two settings as default.
+Run watch-app.sh per
 
     cd ~/pi-timolo
-    ./sync.sh
+    ./watcj-app.sh
 
 This will run sync.sh and perform the following
 * if a local folder in ~/pi-timolo does not exist then sync.sh will create a google drive folder per REMOTE_CONFIG_DIR variable setting.
