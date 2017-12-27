@@ -48,8 +48,8 @@ This will run watch-app.sh and perform the following
 * sync.sh will then check for a remote config.py file in the google drive REMOTE_CONFIG_DIR variable folder
 * If remote config.py is found then a copy of the local config.py will be created called config.prev.
 * gdrive will then copy the remote config.py down and overwrite the origina ~/pi-timolo/config.py
-* If the config.py replacement was successful then the remote config.py will be renamed config.done.  This will indicate to the user that the update was done successfully.
-* The REMOTE_CONFIG_DIR variable folder will then be synced with the associated remote google drive folder
+* If the config.py replacement was successful then the remote config.py will be renamed config.done.  This will indicate to the user that the update was done successfully.  If pi-timolo.py did not successfully restart then changes will be undone and the returned file will have a .err extension.
+* The sync_dir variable folder will then be synced with the associated remote storage drive folder
 * pi-timolo will then be restarted or rebooted depending on the FORCE_REBOOT variable setting.
 
 ### How to Remotely Update config.py 
