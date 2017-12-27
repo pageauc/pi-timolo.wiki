@@ -7,7 +7,9 @@ Before doing the steps in this wiki section, make sure that you have successfull
 * [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
 
 ### Edit watch-app.sh variables
-watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files on tp remotely update settings.  This is useful if you have a camera that is in a remote location.  Note the camera must have an internet connection for this to work.
+watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files from a folder on a remote storage service eg google drive.  This is useful if you have a camera that is in a remote location.  ***Note*** the camera Must have an internet connection for this to work.
+
+***IMPORTANT*** You can also manage watch-app.sh settings using ***./menubox.sh***
 
 Edit watch-app.sh using nano editor (or similar)
 
@@ -31,11 +33,9 @@ Edit variables below per comments
 
 ctrl-x y to save nano editor changes
  
-***Note*** You can specify a unique identifier for ***sync_dir***. This allows managing multiple configurations eg tx-deck-conf-sync.  This folder will automatically be created locally using copies of files specified in ***sync_files*** with one having a .done and another with a .orig extension.  These will initially be identical.and on remote storage drive root folder with the same name.  You can leave the sync_files settings as default unless you want to be able to remotely edit other pi-timolo files.
+***Note*** You can specify a unique identifier for ***sync_dir***. This allows managing multiple configurations eg I call one of mine tx-deck-conf-sync.  This folder will automatically be created locally using copies of files specified in ***sync_files*** list.  One copy will have a .done and another with .orig extension.  These will initially be identical. the folder specified by sync_dir will then be synced to the specified remote storage drive root folder and will have the same name and contents.  You can leave the ***sync_files*** list as default unless you want to be able to remotely edit other pi-timolo files.
 
-
-
-Run watch-app.sh per
+To Run watch-app.sh execute the following commands
 
     cd ~/pi-timolo
     ./watch-app.sh
