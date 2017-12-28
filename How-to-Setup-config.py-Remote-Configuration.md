@@ -58,8 +58,8 @@ To Run watch-app.sh execute the following commands
 
 This will run watch-app.sh and perform the following if watch_app_on=true
 * If a local folder in ~/pi-timolo per ***sync_dir*** variable does not exist then watch-app.sh will create one.
-* rclone will then sync the local folder to a folder on of the same name on the remote storage drive folder.  
-* A copy of the config.py called config.py.orig and config.done will be saved into the sync_dir folder name created above.  
+* rclone will then sync the local folder to a remote folder of the same name on the remote storage drive folder. It will be created if it does not already exist.  
+* A copy of the config.py called config.py.orig and config.py.done will be saved into the ***sync_dir*** variable folder name created above.  All files in the ***sync_files*** variable will also have .orig and .done extensions.  
 * If watch-app.sh was successful in doing the above, then a local copy of the ***sync_dir*** variable folder will be created and a config.py.prev will be created into the local folder.
 * watch-app.sh will then check for a remote config.py file in the remote storage drive sync_dir variable folder
 * If remote config.py is found then a copy of the local config.py will be created called config.prev.
