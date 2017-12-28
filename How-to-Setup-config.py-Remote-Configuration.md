@@ -74,10 +74,6 @@ This will run watch-app.sh and perform the following if watch_app_on=true
 * The sync_dir variable folder will then be synced with the associated remote storage drive folder
 * pi-timolo will then be restarted or rebooted depending on the FORCE_REBOOT variable setting.
 
-## How to Remotely Update config.py 
-There will be a config.orig on the google drive.  This will be the original config.py that was made when the folder was created.  There will also be a config.py.prev that is a copy of the last changes made to config.py.  The config.done will be the last config.py update.  To force an update of the config.py simply edit one of the above files and after edits rename it to config.py.  The update will happen the next time sync.sh is run as a cron job or manually by the user.  You can also modify one of the orig, prev or done files and rename to config.py.  Once the update is complete the file will be renamed to config.py.done to indicate update was completed.
-
-Review images to verify that updated images per config.py changes are occuring.  If not then you may have to review the config.py setting to verify there are no typo's or errors that would cause pi-timolo.py to have a runtime error.  In that case fix the problem or restore a known good copy until the issue is resolved.
  
 
 
