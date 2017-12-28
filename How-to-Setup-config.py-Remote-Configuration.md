@@ -7,7 +7,7 @@
 * Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
 * Optionally Edit ***sync_dir*** and/or ***sync_list*** variables  
 * Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_list*** variable list   
-* Configure a crontab entry to run watch-app.sh per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
+* Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
 
 Entry below will run watch-app.sh every 10 minutes as pi user
 
