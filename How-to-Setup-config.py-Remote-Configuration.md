@@ -1,5 +1,19 @@
 ## How to Remotely Manage Configuration Files
 
+### How to Implement
+* Edit watch-app.sh variable ***watch_config_on=true***   
+* Edit ***rclone-name=*** variable for a previously setup rclone remote storage service   
+* Optionally Edit ***sync_dir*** and/or ***sync_list***
+* Run ./watch-app.sh and the local and remote sync folders will be created with .done and .orig for each file in the ***sync_list*** variable list
+* Configure a crontab entry to run watch-app.sh per your schedule needs eg every 10 minutes.
+
+### How to Manage pi-timolo Files from the Remote Storage Service folder
+watch-app.sh allows editing config.py and other allowed pi-timolo files per ***sync_list*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root.  Files are given extensions .done, .orig and .prev . To implement a change remove the extension from one of the files. 
+
+The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.err*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  .orig will be a backup copy of the original working file when the the sync folder was created. 
+
+Changed config.py or other allowed files can be modified and uploaded to the remote watch_app.sh subfolder per ***sync_dir*** variable.  You can also modify them directly on the remote storage service (eg google drive notepad).  You can do this by temporarily renaming file with a ***.txt*** extension eg config.py.done.txt edit the file then rename it to config.py and the change will be synced per next crontab schedule.  If successful, file will be returned with ***.done*** and previous (un modified version) with .prev extension. If change failed (pi-timolo.py did not restart successfully) then file(s) will have ***.err*** extension.
+
 ### Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully [Configured a remote storage service using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
  
