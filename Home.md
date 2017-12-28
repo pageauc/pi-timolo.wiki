@@ -7,7 +7,7 @@
 * [Basic Troubleshooting]( https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)      
 * [How To Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
-* [How To Remotely Manage config.py Settings and Files](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
+
 * [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 * [How To Run menubox.sh Admin Menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
 * [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
@@ -15,6 +15,7 @@
 * [How To Make a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [How To Join or Convert h264 Videos to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)  
 * [How to Setup Rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)    
+* [How To Remotely Manage config.py Settings and Files](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
 * [How To Mount USB External Storage Device](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [How To Mount a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
 * [Utilities Summary](https://github.com/pageauc/pi-timolo/wiki/Utilities)    
