@@ -4,7 +4,7 @@
 ***NOTE:*** Changes below can be done using menubox.sh WATCH menu pick
 
 * Edit watch-app.sh variable ***watch_config_on=true***   
-* Edit ***rclone_name=*** variable for a [previously setup rclone remote storage service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
+* Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
 * Optionally Edit ***sync_dir*** and/or ***sync_list*** variables  
 * Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** for each file in the ***sync_list*** variable list   
 * Configure a crontab entry to run watch-app.sh per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
