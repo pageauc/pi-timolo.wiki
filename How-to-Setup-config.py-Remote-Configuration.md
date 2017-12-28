@@ -1,6 +1,6 @@
-## How to Remotely Manage Configuration Files
+# How to Remotely Manage Configuration Files
 
-### How to Implement
+## How to Implement
 ***NOTE:*** Changes below can be done using menubox.sh WATCH menu pick
 
 * Edit watch-app.sh variable ***watch_config_on=true***   
@@ -13,7 +13,7 @@ Entry below will run watch-app.sh every 10 minutes as pi user
 
     */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul"
 
-### How to Manage pi-timolo Files from the Remote Storage Service folder
+## How to Manage pi-timolo Files from the Remote Storage Service folder
 ***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_list*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
 
 The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.err*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  ***.orig*** will be a backup copy of the original working file when the the sync folder was created (unless later modified locally on the RPI or a new local sync folder is created). 
@@ -28,7 +28,7 @@ Before doing the steps in this wiki section, make sure that you have successfull
 * [How To Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
 * [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
 
-### Edit watch-app.sh Variables
+## Edit watch-app.sh Variables
 watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files from a folder on a remote storage service eg google drive.  This is useful if you have a camera that is in a remote location.  ***Note*** the camera Must have an internet connection for this to work.
 
 ***IMPORTANT*** You can also manage watch-app.sh settings using ***./menubox.sh***
@@ -74,7 +74,7 @@ This will run watch-app.sh and perform the following if watch_app_on=true
 * The sync_dir variable folder will then be synced with the associated remote storage drive folder
 * pi-timolo will then be restarted or rebooted depending on the FORCE_REBOOT variable setting.
 
-### How to Remotely Update config.py 
+## How to Remotely Update config.py 
 There will be a config.orig on the google drive.  This will be the original config.py that was made when the folder was created.  There will also be a config.py.prev that is a copy of the last changes made to config.py.  The config.done will be the last config.py update.  To force an update of the config.py simply edit one of the above files and after edits rename it to config.py.  The update will happen the next time sync.sh is run as a cron job or manually by the user.  You can also modify one of the orig, prev or done files and rename to config.py.  Once the update is complete the file will be renamed to config.py.done to indicate update was completed.
 
 Review images to verify that updated images per config.py changes are occuring.  If not then you may have to review the config.py setting to verify there are no typo's or errors that would cause pi-timolo.py to have a runtime error.  In that case fix the problem or restore a known good copy until the issue is resolved.
