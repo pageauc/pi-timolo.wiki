@@ -9,7 +9,7 @@
 * Run ./watch-app.sh and the local and remote sync folders will be created with .done and .orig for each file in the ***sync_list*** variable list   
 * Configure a crontab entry to run watch-app.sh per your schedule needs eg every 10 minutes.
 
-example
+Example crontab entry using ***sudo crontab -e*** command
 
     */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul"
 
