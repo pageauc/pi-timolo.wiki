@@ -1,7 +1,7 @@
 ## How to Remotely Manage Configuration Files
 
 ### How to Implement
-***NOTE:*** Changes below can be done using menubox.sh
+***NOTE:*** Changes below can be done using menubox.sh WATCH menu pick
 
 * Edit watch-app.sh variable ***watch_config_on=true***   
 * Edit ***rclone-name=*** variable for a previously setup rclone remote storage service   
