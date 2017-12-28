@@ -5,8 +5,8 @@
 
 * Edit watch-app.sh variable ***watch_config_on=true***   
 * Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
-* Optionally Edit ***sync_dir=*** and/or ***sync_list=*** variables  
-* Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_list*** variable list   
+* Optionally Edit ***sync_dir=*** and/or ***sync_files=*** variables  
+* Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_files*** variable list   
 * Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
 
 Entry below will run watch-app.sh every 10 minutes as pi user
@@ -16,11 +16,11 @@ Entry below will run watch-app.sh every 10 minutes as pi user
 ***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py only per config.py setting ***pluginEnable = False***
 
 ## How to Manage pi-timolo Files from the Remote Storage Service folder
-***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_list*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
+***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_files*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
 
-The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.err*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  ***.orig*** will be a backup copy of the original working file when the the sync folder was created (unless later modified locally on the RPI or a new local sync folder is created). 
+The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.bad*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  ***.orig*** will be a backup copy of the original working file when the the sync folder was created (unless later modified locally on the RPI or a new local sync folder is created). 
 
-Changed config.py or other allowed files can be modified and uploaded to the remote watch_app.sh subfolder per ***sync_dir*** variable.  You can also modify them directly on the remote storage service (eg google drive notepad).  You can do this by temporarily renaming file with a ***.txt*** extension eg config.py.done.txt edit the file then rename it to config.py and the change will be synced per next crontab schedule.  If successful, file will be returned with ***.done*** and previous (un modified version) with .prev extension. If change failed (pi-timolo.py did not restart successfully) then file(s) will have ***.err*** extension.
+Changed config.py or other allowed files can be modified and uploaded to the remote watch_app.sh subfolder per ***sync_dir*** variable.  You can also modify them directly on the remote storage service (eg google drive notepad).  You can do this by temporarily renaming file with a ***.txt*** extension eg config.py.done.txt edit the file then rename it to config.py and the change will be synced per next crontab schedule.  If successful, file will be returned with ***.done*** and previous (un modified version) with .prev extension. If change failed (pi-timolo.py did not restart successfully) then file(s) will have ***.bad*** extension.
 
 If you delete the local or remote folder specified by ***sync_dir*** variable it will automatically be recreated the next time watch-app.sh is run manually or via crontab entry.  This can be useful if you intentionally or unintentionally delete the local or remove folder.  It can also be handy for refreshing files.
 
@@ -64,19 +64,13 @@ To Run watch-app.sh execute the following commands
     cd ~/pi-timolo
     ./watch-app.sh
 
-This will run watch-app.sh and perform the following if watch_app_on=true
-* If a local folder in ~/pi-timolo per ***sync_dir*** variable does not exist then watch-app.sh will create one.
-* rclone will then sync the local folder to a remote folder of the same name on the remote storage drive folder. It will be created if it does not already exist.  
-* A copy of the config.py called config.py.orig and config.py.done will be saved into the ***sync_dir*** variable folder name created above.  All files in the ***sync_files*** variable will also have .orig and .done extensions.  
-* If watch-app.sh was successful in doing the above, then a local copy of the ***sync_dir*** variable folder will be created and a config.py.prev will be created into the local folder.
-* watch-app.sh will then check for a remote config.py file in the remote storage drive sync_dir variable folder
-* If remote config.py is found then a copy of the local config.py will be created called config.prev.
-* rclone will then copy the remote config.py down and overwrite the original ~/pi-timolo/config.py
-* If the config.py replacement was successful then the remote config.py will be renamed config.done.  This will indicate to the user that the update was done successfully.  If pi-timolo.py did not successfully restart then changes will be undone and the returned file will have a .err extension.
-* The sync_dir variable folder will then be synced with the associated remote storage drive folder
-* pi-timolo will then be restarted or rebooted depending on the FORCE_REBOOT variable setting.
+If this is the first time run and ***watch_config_on=true*** then the sync dir will be created and required file on the ***sync_files*** variable will be copied into the new folder with ***.orig and .done*** extensions.  The folder will then be sync to the designed remote storage service using rclone.
 
- 
+If the sync folder per ***sync_dir*** exists rclone will sync the remote storage folder to the local folder and scan for files that exist in the ***sync_files*** and copy them into the pi-timolo folder after taking a ***.prev*** version.
+
+After all files are processed pi-timolo.py will be restarted.  If pi-timolo.py execution fails then ***.prev*** version will be reinstated and files will be named with a ***.bad*** extension and synced back to remote storage folder.  If pi-timolo.py started OK then file(s) will have ***.done*** extension and include the ***.prev*** then be sync'd to remote storage folder to indicate successful implementation.  Review media files for any appropriate changes (if media files are being sync'd to remote storage)
+
+
 
 
 
