@@ -1,7 +1,7 @@
 # How to Remotely Manage Configuration Files
 
 ## How to Implement
-***NOTE:*** Changes below can be done using menubox.sh WATCH menu pick
+***NOTE:*** Changes below can be done using menubox.sh REMOTE menu pick
 
 * Edit watch-app.sh variable ***watch_config_on=true***   
 * Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
