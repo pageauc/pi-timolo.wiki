@@ -57,7 +57,7 @@ See if there are any error messages in the webserver.py console.  Note you canno
 
 Open a second terminal session and type
 
-    pgrep -f webserver,py
+    pgrep -f webserver.py
 
 to check if the webserver.py started OK.  A pid number will be returned if it is running OK. pgrep -f parameter looks at the complete command since the primary command is python and webserver.py is a parameter.  You can always do a 
 
