@@ -13,6 +13,8 @@ Entry below will run watch-app.sh every 10 minutes as pi user
 
     */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul"
 
+***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py only per config.py setting ***pluginEnable = False***
+
 ## How to Manage pi-timolo Files from the Remote Storage Service folder
 ***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_list*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
 
