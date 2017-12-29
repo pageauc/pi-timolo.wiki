@@ -11,7 +11,7 @@
 
 Entry below will run watch-app.sh every 10 minutes as pi user
 
-    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul" 2>&1
+    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul 2>&1"
 
 ***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py only per config.py setting ***pluginEnable = False***
 
