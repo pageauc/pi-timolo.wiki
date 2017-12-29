@@ -70,7 +70,8 @@ If the sync folder per ***sync_dir*** exists rclone will sync the remote storage
 
 After all files are processed pi-timolo.py will be restarted.  If pi-timolo.py execution fails then ***.prev*** version will be reinstated and files will be named with a ***.bad*** extension and synced back to remote storage folder.  If pi-timolo.py started OK then file(s) will have ***.done*** extension and include the ***.prev*** then be sync'd to remote storage folder to indicate successful implementation.  Review media files for any appropriate changes (if media files are being sync'd to remote storage)
 
-
+## Force Reboot from Remote Storage Service
+If variable ***watch_config_on=true*** and a file called ***reboot.force*** is placed in the remote storage service folder specified by variable ***sync_dir*** then ***watch-app.sh*** will reboot the Raspbery Pi.  Log history will be stored in the reboot.force and it will be renamed reboot.force.log.  There should already be a reboot.force.log file when the ***sync_dir=*** was created.  You can rename this file by removing the .log from the filename. The file will contain the reboot log history.  
 
 
 
