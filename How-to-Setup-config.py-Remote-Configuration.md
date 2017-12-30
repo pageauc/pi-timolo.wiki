@@ -1,4 +1,4 @@
-# How to Remotely Manage Configuration Files
+## How to Remotely Manage Configuration Files and More
 
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#introduction)
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#prerequisites)
