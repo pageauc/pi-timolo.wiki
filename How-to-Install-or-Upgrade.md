@@ -18,7 +18,7 @@ Command above will perform the following
 * wget required pi-timolo files from GitHub Repo
 * Update executable permissions
 * Install/upgrade Required Dependencies
-* install plugins if not already installed. Note: Delete/rename plugin to download a fresh copy.
+* Install plugins if not already installed. ***Note:*** Delete/Rename plugin(s) to download a fresh copy.
 * Install rclone into **/usr/bin/rclone** if not already installed  
 * ***Note:*** You should run ***sudo apt-get update*** and ***sudo apt-get upgrade*** prior to install/upgrade since this is not longer included with the ***pi-timolo-install.sh*** script
 
