@@ -21,7 +21,7 @@ You can customize a particular plugin or create your own.
 
 ## How to Enable plugins
 ### menubox.sh method
-The easiest way to edit configuration files is by using [menubox.sh whiptail menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh). 
+The easiest way to edit configuration files is by using [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) whiptail menu. 
 
 ### Manual command line method
 To enable pi-timolo plugins perform the following commands From a logged in console or SSH session
@@ -29,7 +29,7 @@ To enable pi-timolo plugins perform the following commands From a logged in cons
     cd ~/pi-timolo
     nano config.py
 
-Edit pluginEnable= variable by setting value to True.  False means plugin option is disabled.
+Edit ***pluginEnable=*** variable by setting value to True.  False means plugin option is disabled.
 
     pluginEnable = True
 
