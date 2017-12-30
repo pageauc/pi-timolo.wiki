@@ -17,7 +17,7 @@
 * Remotely Run a script named ***remote-run.sh*** if allowed
 * Remotely force a reboot of RPI if a file called ***reboot.force*** is sync'd from the remote storage service. 
 
-***NOTE:*** watch-app.sh could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out you can download a version per
+***NOTE:*** [watch-app.sh](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out you can download a version per
 
     wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
     chmod +x watch-app.sh
