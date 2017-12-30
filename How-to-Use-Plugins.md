@@ -1,7 +1,7 @@
 * [About Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#about-plugins)  
 * [Enable Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-enable-plugins)  
 * [Customize a Plugin](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-customize-a-plugin)
-* [Download Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-download-plugins-from-github)  
+* [Download or Upgrade Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-download-plugins-from-github)  
 * [Description of Available Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins)
   * [shopcam](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#shopcam---take-a-series-of-timelapse-images-on-motion-tracking-event)
   * [secfast](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secfast---takes-fast-video-stream-image-on-motion-tracking-event)  
