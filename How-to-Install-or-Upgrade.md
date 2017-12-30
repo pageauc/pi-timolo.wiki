@@ -14,14 +14,13 @@ Will perform a ***New*** Install or ***Upgrade*** Existing Install. ***Note:*** 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash  
 
 Command above will perform the following
-
 * Create a ~/pi-timolo folder if it Does Not Exist   
 * wget pi-timolo files from GitHub Repo
 * Update executable permissions
-* Perform a RPI ***apt-get update*** and ***apt-get upgrade***
 * Install/upgrade Required Dependencies
 * install plugins if not already installed. Note: Delete/rename plugin to download a fresh copy.
-* Install rclone into /usr/bin if not already installed 
+* Install rclone into **/usr/bin/rclone** if not already installed  
+* ***Note:*** You should run ***sudo apt-get update*** and ***sudo apt-get upgrade*** prior to install/upgrade since this is not longer included with the ***pi-timolo-install.sh*** script
 
 ### Test Run pi-timolo
 To Run pi-timolo perform the following commands.    
