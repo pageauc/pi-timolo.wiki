@@ -42,7 +42,7 @@ Do Not include .py extension. Press ctrl-x y to save changes and exit nano edito
 ## How to Customize a plugin
 
 Plugins can be edited with a text editor like nano.  All plugins
-can be found in the pi-timolo/plugins subfolder. To edit
+can be found in the ***pi-timolo/plugins*** subfolder. To edit
 a plugin you can use menubox.sh and select the PLUGINS menu selection
 
     cd ~/pi-timolo.py
@@ -60,9 +60,9 @@ the plugin.
 Press ctrl-x y to save changes and exit nano editor or n to exit without saving.
 
 ## How to Download plugins from GitHub
-Plugins will be installed as part of the pi-timolo install script but you
+Plugins will be installed as part of the ***pi-timolo-install.sh*** script but you
 may want to return to a default plugin setup.  To download a fresh copy of one
-plugin. delete or rename the desired plugin and run the ***plugins_install.py***   
+plugin. Delete or rename the desired plugin(s) and run the ***plugins-install.sh*** curl script per steps below. 
 
 #### How to Replace a Copy of one plugin    
 Note: replace dashcam with name of plugin you are replacing.
