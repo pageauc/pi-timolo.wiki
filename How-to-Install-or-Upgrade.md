@@ -23,26 +23,25 @@ Command above will perform the following
 * ***Note:*** You should run ***sudo apt-get update*** and ***sudo apt-get upgrade*** prior to install/upgrade since this is not longer included with the ***pi-timolo-install.sh*** script
 
 ### Test Run pi-timolo
-To Run pi-timolo perform the following commands.    
+To Test Run pi-timolo and view logging perform the following commands.    
 
     cd ~/pi-timolo
     ./pi-timolo.py
 
-Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py. This will create any required image storage folder(s) per settings in config.py (default motion only with timelapse disabled)     
+Verify motion (per screen log entries) then ctrl-c to exit pi-timolo.py. This will create any required image storage folder(s) per settings in config.py (default motion Track HD image and timelapse HD image at 5 min interval enabled)     
 
-Edit config.py file using nano editor to change any desired settings per code comments.
+Edit config.py file using nano editor to change desired settings per variable comments.
 
     nano config.py
 
-ctrl-x y to Save  
-Test edit changes.
+ctrl-x y to Save changes, Then Test and review logging and images output for desired operation.
 
     ./pi-timolo.py
 
 ### Upgrade
 To upgrade an existing pi-timolo installation you can
 
-* [Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) and select UPGRADE option from Main Menu.  
+* [Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) and select UPGRADE option from Main Menu ***Recommended***.  
 * Rerun [Quick](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or
 [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install)    
 
