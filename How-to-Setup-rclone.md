@@ -2,7 +2,7 @@
 * [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)   
 * [How to Test rclone sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Sample rclone- scripts](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#sample-rclone-scripts) 
-* [Automate](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
+* [How to Automate using crontab](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 * [Installation (optional if not already installed)](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh)  
 
 ***NOTICE :***  Rclone is now the current pi-timolo default installed by ***pi-timolo-install.sh*** and is at ***/usr/bin/rclone***. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is Not already installed upgrade pi-timolo per [pi-timolo-install.sh script](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade). You can also install rclone separately per these [Rclone Install Instructions](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh).  If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
