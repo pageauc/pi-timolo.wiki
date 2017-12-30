@@ -27,6 +27,12 @@ If you delete the local or remote folder specified by ***sync_dir*** variable it
 ### How To Force Reboot RPI from Remote Storage Service
 If variable ***watch_config_on=true*** and a file called ***reboot.force*** is placed in the remote storage service folder specified by variable ***sync_dir*** then ***watch-app.sh*** will reboot the Raspbery Pi.  Log history will be stored in the reboot.force and it will be renamed reboot.force.log.  There should already be a reboot.force.log file when the ***sync_dir=*** was created.  You can rename this file by removing the .log from the filename. The file will contain the reboot log history. 
 
+### How to Run a Bash Script remote-run.sh
+If variable ***watch_config_on=true*** and a file called ***remote-run.sh*** is in the remote storage service folder 
+specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists in the pi-timolo folder (default install) then ***watch-app.sh*** will attempt to run the script as a background task.  If an existing remote-run.sh script is already running, it will be killed and the new version run.  Output will be sent to ***remote-run.sh.log*** and the previous version of the script will be named ***remote-run.sh.prev***.
+
+This will allow you to remotely perform tasks specified in the remote-run.sh script eg special rclone job or some file maintenance.
+
 ## Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully [Configured a remote storage service using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
  
