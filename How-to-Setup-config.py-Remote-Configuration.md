@@ -9,7 +9,7 @@
 * [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
 
-***NOTE:*** [watch-app.sh](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out you can download a copy per
+***NOTE:*** [watch-app.sh](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out, Download a copy to a RPI or Debian OS per commands below.
 
     wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
     chmod +x watch-app.sh
