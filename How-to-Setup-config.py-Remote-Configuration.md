@@ -22,6 +22,9 @@
     wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
     chmod +x watch-app.sh
 
+Then customize variables for your requirements per below.  Let me know if you use this on any of your projects.
+Claude ....
+
 ## Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully [Configured a remote storage service using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
  
