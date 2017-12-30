@@ -1,5 +1,6 @@
 # How to Remotely Manage Configuration Files
 
+* [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#introduction)
 * [How to Implement Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-implement-remote-config)  
 * [How to Manage pi-timolo Files from the Remote Storage Service Folder]()  
 * [How To Force Reboot RPI from Remote Storage Service]()  
