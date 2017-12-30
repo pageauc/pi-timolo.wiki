@@ -2,11 +2,12 @@
 
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#introduction)
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#prerequisites)
+* [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables)   
 * [How to Implement Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-implement-remote-config)  
 * [How to Manage pi-timolo Files from the Remote Storage Service Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
 * [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
-* [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables)
+
 ## Introduction
 watch-app.sh is a bash script that uses rclone to sync a designated sync folder name per variable sync_dir.  This folder resides on the local RPI and remote storage service and can automatically sync updates placed on the remote storage service syn folder. When an update occurs the files are scanned and files that match the sync_files list are transferred to the pi-timolo folder after a .prev backup is saved.  pi-timolo.py is then restarted and new settings will be used.  It pi-timolo.py does not restart the changes are rolled back.  You can manage specified files contained in a watch-app.sh list variable called sync_files. These files must reside in the same folder as watch-app.sh normally pi-timolo. watch-app.sh script perform the following tasks.
 * Auto restart of an application (usually pi-timolo.py) if it stops
@@ -20,40 +21,6 @@ Before doing the steps in this wiki section, make sure that you have successfull
  
 * [How To Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
 * [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
-
-
-## How to Implement Remote Config
-***NOTE:*** Changes below can be done using menubox.sh REMOTE menu pick
-
-* Edit watch-app.sh variable ***watch_config_on=true***   
-* Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
-* Optionally Edit ***sync_dir=*** and/or ***sync_files=*** variables  
-* Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_files*** variable list   
-* Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
-
-Entry below will run watch-app.sh every 10 minutes as pi user
-
-    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul 2>&1"
-
-***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py only per config.py setting ***pluginEnable = False***
-
-## How to Manage pi-timolo Files from the Remote Storage Service folder
-***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_files*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
-
-The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.bad*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  ***.orig*** will be a backup copy of the original working file when the the sync folder was created (unless later modified locally on the RPI or a new local sync folder is created). 
-
-Changed config.py or other allowed files can be modified and uploaded to the remote watch_app.sh subfolder per ***sync_dir*** variable.  You can also modify them directly on the remote storage service (eg google drive notepad).  You can do this by temporarily renaming file with a ***.txt*** extension eg config.py.done.txt edit the file then rename it to config.py and the change will be synced per next crontab schedule.  If successful, file will be returned with ***.done*** and previous (un modified version) with ***.prev*** extension. If change failed (pi-timolo.py did not restart successfully) then file(s) will have ***.bad*** extension.
-
-If you delete the local or remote folder specified by ***sync_dir*** variable it will automatically be recreated the next time watch-app.sh is run manually or via crontab entry.  This can be useful if you intentionally or unintentionally delete the local or remove folder.  It can also be handy for refreshing files.
-
-### How To Force Reboot RPI from Remote Storage Service
-If variable ***watch_config_on=true*** and a file called ***reboot.force*** is placed in the remote storage service folder specified by variable ***sync_dir*** then ***watch-app.sh*** will reboot the Raspbery Pi.  Log history will be stored in the reboot.force and it will be renamed reboot.force.log.  There should already be a reboot.force.log file when the ***sync_dir=*** was created.  You can rename this file by removing the .log from the filename. The file will contain the reboot log history. 
-
-### How to Remotely Run a ***remote-run.sh*** Bash Script
-If variable ***watch_config_on=true*** and a file called ***remote-run.sh*** is in the remote storage service folder 
-specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists in the pi-timolo folder (default install) then ***watch-app.sh*** will attempt to run the script as a background task.  If an existing ***remote-run.sh*** script is already running, it will be killed and the new version will be started as a background task.  Output will be sent to ***remote-run.sh.log*** and the previous version of the script will be named ***remote-run.sh.prev***. The uploaded remote-run.sh on the remote storage service will be renamed ***remote-run.sh.done***
-
-This will allow you to remotely perform tasks specified in the remote-run.sh script eg special rclone job or some file maintenance. ***IMPORTANT:*** Make sure you test the custom ***remote-run.sh*** script before you upload it to the folder specified by the watch-app.sh ***sync_dir*** variable.
 
 ## How to Edit ***watch-app.sh*** Variables
 watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files from a folder on a remote storage service eg google drive.  This is useful if you have a camera that is in a remote location.  ***Note*** the camera Must have an internet connection for this to work.
@@ -94,6 +61,40 @@ If this is the first time run and ***watch_config_on=true*** then the sync dir w
 If the sync folder per ***sync_dir*** exists rclone will sync the remote storage folder to the local folder and scan for files that exist in the ***sync_files*** and copy them into the pi-timolo folder after taking a ***.prev*** version.
 
 After all files are processed pi-timolo.py will be restarted.  If pi-timolo.py execution fails then ***.prev*** version will be reinstated and files will be named with a ***.bad*** extension and synced back to remote storage folder.  If pi-timolo.py started OK then file(s) will have ***.done*** extension and include the ***.prev*** then be sync'd to remote storage folder to indicate successful implementation.  Review media files for any appropriate changes (if media files are being sync'd to remote storage)
+
+## How to Implement Remote Config
+***NOTE:*** Changes below can be done using menubox.sh REMOTE menu pick
+
+* Edit watch-app.sh variable ***watch_config_on=true***   
+* Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
+* Optionally Edit ***sync_dir=*** and/or ***sync_files=*** variables  
+* Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_files*** variable list   
+* Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
+
+Entry below will run watch-app.sh every 10 minutes as pi user
+
+    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul 2>&1"
+
+***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py only per config.py setting ***pluginEnable = False***
+
+## How to Manage pi-timolo Files from the Remote Storage Service folder
+***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_files*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
+
+The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.bad*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  ***.orig*** will be a backup copy of the original working file when the the sync folder was created (unless later modified locally on the RPI or a new local sync folder is created). 
+
+Changed config.py or other allowed files can be modified and uploaded to the remote watch_app.sh subfolder per ***sync_dir*** variable.  You can also modify them directly on the remote storage service (eg google drive notepad).  You can do this by temporarily renaming file with a ***.txt*** extension eg config.py.done.txt edit the file then rename it to config.py and the change will be synced per next crontab schedule.  If successful, file will be returned with ***.done*** and previous (un modified version) with ***.prev*** extension. If change failed (pi-timolo.py did not restart successfully) then file(s) will have ***.bad*** extension.
+
+If you delete the local or remote folder specified by ***sync_dir*** variable it will automatically be recreated the next time watch-app.sh is run manually or via crontab entry.  This can be useful if you intentionally or unintentionally delete the local or remove folder.  It can also be handy for refreshing files.
+
+### How To Force Reboot RPI from Remote Storage Service
+If variable ***watch_config_on=true*** and a file called ***reboot.force*** is placed in the remote storage service folder specified by variable ***sync_dir*** then ***watch-app.sh*** will reboot the Raspbery Pi.  Log history will be stored in the reboot.force and it will be renamed reboot.force.log.  There should already be a reboot.force.log file when the ***sync_dir=*** was created.  You can rename this file by removing the .log from the filename. The file will contain the reboot log history. 
+
+### How to Remotely Run a ***remote-run.sh*** Bash Script
+If variable ***watch_config_on=true*** and a file called ***remote-run.sh*** is in the remote storage service folder 
+specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists in the pi-timolo folder (default install) then ***watch-app.sh*** will attempt to run the script as a background task.  If an existing ***remote-run.sh*** script is already running, it will be killed and the new version will be started as a background task.  Output will be sent to ***remote-run.sh.log*** and the previous version of the script will be named ***remote-run.sh.prev***. The uploaded remote-run.sh on the remote storage service will be renamed ***remote-run.sh.done***
+
+This will allow you to remotely perform tasks specified in the remote-run.sh script eg special rclone job or some file maintenance. ***IMPORTANT:*** Make sure you test the custom ***remote-run.sh*** script before you upload it to the folder specified by the watch-app.sh ***sync_dir*** variable.
+
 
  
 
