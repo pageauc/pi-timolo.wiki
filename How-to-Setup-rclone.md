@@ -103,7 +103,7 @@ Test script per commands below. After a short delay you should see sync progress
 
     ./rclone-sync.sh
 
-The best way to automate rclone is to add a crontab entry to run rclone-sync.sh at regular intervals. See example below
+The best way to automate rclone is to add a crontab entry to run sync script(s) at regular intervals. See example below
 
     sudo crontab -e
     
