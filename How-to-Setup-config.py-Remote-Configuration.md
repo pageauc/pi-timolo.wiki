@@ -3,7 +3,8 @@
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#introduction)
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#prerequisites)
 * [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables)   
-* [How to Implement Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-implement-remote-config)  
+* [How to Implement Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-implement-remote-config)
+* [How to Setup a ***watch-app.sh*** crontab Schedule]() 
 * [How to Manage pi-timolo Files from Remote Storage Sync Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
 * [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
@@ -69,13 +70,20 @@ After all files are processed pi-timolo.py will be restarted.  If pi-timolo.py e
 * Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
 * Optionally Edit ***sync_dir=*** and/or ***sync_files=*** variables  
 * Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_files*** variable list   
-* Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg every 10 minutes per Example crontab entry below using ***sudo crontab -e*** command   
+* You can also enable ***watch_reboot_on=true*** and/or watch_app_on=true*** to turn on these features. default is false or turned off.  Note the watch_reboot_on will give a 15 second warning message if run from console.  This should only be used with running unattended to avoid surprise reboots if pi-timolo fails for some reason.   
 
-Entry below will run watch-app.sh every 10 minutes as pi user
+## How to Setup a ***watch-app.sh*** crontab Schedule
+Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg every 10 minutes per Example crontab entry below using command 
+
+    sudo crontab -e
+
+Add Entry below to Run ***watch-app.sh*** every 10 minutes as pi user.
 
     */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul 2>&1"
 
-***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py only per config.py setting ***pluginEnable = False***
+ctrl-x y to save and exit.
+
+***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py by setting config.py variable ***pluginEnable = False***.  
 
 ## How to Manage pi-timolo Files from the Remote Storage Service folder
 ***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_files*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
