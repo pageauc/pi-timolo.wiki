@@ -55,7 +55,7 @@ specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists
 
 This will allow you to remotely perform tasks specified in the remote-run.sh script eg special rclone job or some file maintenance. ***IMPORTANT:*** Make sure you test the custom ***remote-run.sh*** script before you upload it to the folder specified by the watch-app.sh ***sync_dir*** variable.
 
-## Edit watch-app.sh Variables
+## How to Edit ***watch-app.sh*** Variables
 watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files from a folder on a remote storage service eg google drive.  This is useful if you have a camera that is in a remote location.  ***Note*** the camera Must have an internet connection for this to work.
 
 ***IMPORTANT*** You can also manage watch-app.sh settings using ***./menubox.sh***
