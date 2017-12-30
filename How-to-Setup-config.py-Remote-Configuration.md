@@ -29,7 +29,7 @@ If variable ***watch_config_on=true*** and a file called ***reboot.force*** is p
 
 ### How to Remotely Run a Bash Script remote-run.sh
 If variable ***watch_config_on=true*** and a file called ***remote-run.sh*** is in the remote storage service folder 
-specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists in the pi-timolo folder (default install) then ***watch-app.sh*** will attempt to run the script as a background task.  If an existing ***remote-run.sh*** script is already running, it will be killed and the new version will be started as a background task.  Output will be sent to ***remote-run.sh.log*** and the previous version of the script will be named ***remote-run.sh.prev***.
+specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists in the pi-timolo folder (default install) then ***watch-app.sh*** will attempt to run the script as a background task.  If an existing ***remote-run.sh*** script is already running, it will be killed and the new version will be started as a background task.  Output will be sent to ***remote-run.sh.log*** and the previous version of the script will be named ***remote-run.sh.prev***. The uploaded remote-run.sh on the remote storage service will be renamed ***remote-run.sh.done***
 
 This will allow you to remotely perform tasks specified in the remote-run.sh script eg special rclone job or some file maintenance. ***IMPORTANT:*** Make sure you test the custom ***remote-run.sh*** script before you upload it to the folder specified by the watch-app.sh ***sync_dir*** variable.
 
