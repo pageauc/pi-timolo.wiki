@@ -3,8 +3,8 @@
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#introduction)
 * [How to Implement Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-implement-remote-config)  
 * [How to Manage pi-timolo Files from the Remote Storage Service Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
-* [How To Force Reboot RPI from Remote Storage Service]()  
-*
+* [How To Force Reboot RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)   
+* [How to Remotely Run a ***remote-run.sh*** Bash Script]()
 
 ## Introduction
 watch-app.sh is a bash script that uses rclone to sync a designated sync folder name per variable sync_dir.  This folder resides on the local RPI and remote storage service and can automatically sync updates placed on the remote storage service syn folder. When an update occurs the files are scanned and files that match the sync_files list are transferred to the pi-timolo folder after a .prev backup is saved.  pi-timolo.py is then restarted and new settings will be used.  It pi-timolo.py does not restart the changes are rolled back.  You can manage specified files contained in a watch-app.sh list variable called sync_files. These files must reside in the same folder as watch-app.sh normally pi-timolo. watch-app.sh script perform the following tasks.
@@ -41,7 +41,7 @@ If you delete the local or remote folder specified by ***sync_dir*** variable it
 ### How To Force Reboot RPI from Remote Storage Service
 If variable ***watch_config_on=true*** and a file called ***reboot.force*** is placed in the remote storage service folder specified by variable ***sync_dir*** then ***watch-app.sh*** will reboot the Raspbery Pi.  Log history will be stored in the reboot.force and it will be renamed reboot.force.log.  There should already be a reboot.force.log file when the ***sync_dir=*** was created.  You can rename this file by removing the .log from the filename. The file will contain the reboot log history. 
 
-### How to Remotely Run a Bash Script
+### How to Remotely Run a ***remote-run.sh*** Bash Script
 If variable ***watch_config_on=true*** and a file called ***remote-run.sh*** is in the remote storage service folder 
 specified by variable ***sync_dir*** and a dummy file named remote-run.sh exists in the pi-timolo folder (default install) then ***watch-app.sh*** will attempt to run the script as a background task.  If an existing ***remote-run.sh*** script is already running, it will be killed and the new version will be started as a background task.  Output will be sent to ***remote-run.sh.log*** and the previous version of the script will be named ***remote-run.sh.prev***. The uploaded remote-run.sh on the remote storage service will be renamed ***remote-run.sh.done***
 
