@@ -65,7 +65,7 @@ may want to return to a default plugin setup.  To download a fresh copy of one
 plugin. Delete or rename the desired plugin(s) and run the ***plugins-install.sh*** curl script per steps below. 
 
 #### How to Replace a Copy of one plugin    
-Note: replace dashcam with name of plugin you are replacing.
+***Note:*** Replace **dashcam.py*** with name of plugin you want to replace.
 
     cd ~/pi-timolo/plugins
     cp dashcam.py dashcam.py.bak
