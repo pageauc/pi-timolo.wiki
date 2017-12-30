@@ -14,7 +14,6 @@ watch-app.sh is a bash script that uses rclone to sync a designated sync folder 
 * Remotely Run a script named ***remote-run.sh*** if allowed
 * Remotely force a reboot of RPI if a file called ***reboot.force*** is sync'd from the remote storage service. 
 
-
 ## How to Implement Remote Config
 ***NOTE:*** Changes below can be done using menubox.sh REMOTE menu pick
 
