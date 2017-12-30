@@ -9,14 +9,6 @@
 * [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
 
-## Introduction
-[***watch-app.sh***](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) is a bash script that uses [***rclone***](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) to sync a designated folder name per variable ***sync_dir*** default is ***sync_dir*** = "***mycam-config-sync***".  This folder resides on the local RPI and remote storage service and can automatically sync configuration file changes placed on the remote storage service sync folder. When an update occurs the files are scanned and files that match entries in the ***sync_files*** list variable are transferred to the same folder that watch-app.sh was launched from (usually pi-timolo folder) after a ***.prev*** backup is saved.  pi-timolo.py is then restarted and new settings will be used. If the application per ***watch_app_fname=** variable (usually pi-timolo.py) does not restart, then changes are rolled back and app will be restarted.  You can manage specified files contained in a ***watch-app.sh*** list variable called ***sync_files*** . These files must reside in the same folder as watch-app.sh normally pi-timolo folder. watch-app.sh script performs the following tasks.
-* Auto restart of an application (usually pi-timolo.py) if it Stops
-* Auto Reboot if application (usually pi-timolo.py) if it Fails to restart  
-* Remotely update specified files in sync_files list variable that exist in pi-timolo folder  
-* Remotely Run a script named ***remote-run.sh*** if allowed
-* Remotely force a reboot of RPI if a file called ***reboot.force*** is sync'd from the remote storage service. 
-
 ***NOTE:*** [watch-app.sh](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out you can download a version per
 
     wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
@@ -24,6 +16,14 @@
 
 Then customize variables for your requirements per below.  Let me know if you use this on any of your projects.
 Claude ....
+
+## Introduction
+[***watch-app.sh***](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) is a bash script that uses [***rclone***](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) to sync a designated folder name per variable ***sync_dir*** default is ***sync_dir*** = "***mycam-config-sync***".  This folder resides on the local RPI and remote storage service and can automatically sync configuration file changes placed on the remote storage service sync folder. When an update occurs the files are scanned and files that match entries in the ***sync_files*** list variable are transferred to the same folder that watch-app.sh was launched from (usually pi-timolo folder) after a ***.prev*** backup is saved.  pi-timolo.py is then restarted and new settings will be used. If the application per ***watch_app_fname=** variable (usually pi-timolo.py) does not restart, then changes are rolled back and app will be restarted.  You can manage specified files contained in a ***watch-app.sh*** list variable called ***sync_files*** . These files must reside in the same folder as watch-app.sh normally pi-timolo folder. watch-app.sh script performs the following tasks.
+* Auto restart of an application (usually pi-timolo.py) if it Stops
+* Auto Reboot if application (usually pi-timolo.py) if it Fails to restart  
+* Remotely update specified files in sync_files list variable that exist in pi-timolo folder  
+* Remotely Run a script named ***remote-run.sh*** if allowed
+* Remotely force a reboot of RPI if a file called ***reboot.force*** is sync'd from the remote storage service. 
 
 ## Prerequisites
 Before doing the steps in this wiki section, make sure that you have successfully [Configured a remote storage service using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
