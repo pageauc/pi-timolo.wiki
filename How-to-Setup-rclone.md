@@ -138,4 +138,4 @@ You can also download it separately using wget and manually install.  This allow
     ./rclone-install.sh
 
 #### Upgrade
-To upgrade/repair Rclone simply rerun the Quick Install curl script above, Run the ***pi-timolo-install.sh*** curl command or manual install.  You can also upgrade pi-timolo from ***menubox.sh*** UPGRADE Main Menu pick.  
+To upgrade/repair Rclone simply rerun the [Quick Install curl script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install-if-not-already-installed-by-pi-timolo-installsh) above, Run the ***pi-timolo-install.sh*** curl command or manual install.  You can also upgrade pi-timolo from ***menubox.sh*** UPGRADE Main Menu pick.  
