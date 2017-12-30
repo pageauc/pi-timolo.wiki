@@ -14,7 +14,7 @@
     wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
     chmod +x watch-app.sh
 
-Then [customize variable](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables) for your requirements per details in this Wiki.  Let me know if you use this on any of your projects.
+Then [customize variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables) for your requirements per details in this Wiki.  Let me know if you use this on any of your projects.
 Claude ....
 
 ## Introduction
