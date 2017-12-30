@@ -13,7 +13,7 @@
 * [How To Join or Convert h264 Videos to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)
 * [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
 * [How to Setup Rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)    
-* [How To use watch-app.sh for Remote Mgmt of config.py, Files and More](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
+* [How To use watch-app.sh for Remote Mgmt of config Files and More](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
 * [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)  
 * [How To Mount USB External Storage Device](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [How To Mount a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
