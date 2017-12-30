@@ -1,5 +1,19 @@
 # How to Remotely Manage Configuration Files
 
+* [How to Implement Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-implement-remote-config)  
+* [How to Manage pi-timolo Files from the Remote Storage Service Folder]()  
+* [How To Force Reboot RPI from Remote Storage Service]()  
+*
+
+## Introduction
+watch-app.sh is a bash script that uses rclone to sync a designated sync folder name per variable sync_dir.  This folder resides on the local RPI and remote storage service and can automatically sync updates placed on the remote storage service syn folder. When an update occurs the files are scanned and files that match the sync_files list are transferred to the pi-timolo folder after a .prev backup is saved.  pi-timolo.py is then restarted and new settings will be used.  It pi-timolo.py does not restart the changes are rolled back.  You can manage specified files contained in a watch-app.sh list variable called sync_files. These files must reside in the same folder as watch-app.sh normally pi-timolo. watch-app.sh script perform the following tasks.
+* Auto restart of an application (usually pi-timolo.py) if it stops
+* Auto Reboot if application (usually pi-timolo.py) fails to restart  
+* Remotely update specified files in sync_files list variable that exist in pi-timolo folder  
+* Remotely Run a script named ***remote-run.sh*** if allowed
+* Remotely force a reboot of RPI if a file called ***reboot.force*** is sync'd from the remote storage service. 
+
+
 ## How to Implement Remote Config
 ***NOTE:*** Changes below can be done using menubox.sh REMOTE menu pick
 
