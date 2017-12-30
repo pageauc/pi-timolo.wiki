@@ -6,7 +6,7 @@
 * [Optional RPI Firmware Update](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 
 ### Quick Install
-Will perform a ***New*** Install or ***Upgrade*** Existing Install. ***Note:*** Existing Configuration and plugin Files will Not be overwritten. Most recent config's will have .new extension to avoid loosing customization settings.
+Will perform a ***New*** Install or ***Upgrade*** Existing Install. ***Note:*** Existing Configuration and plugin Files will Not be overwritten. Most recent config's will have ***.new*** extension to avoid loosing customization settings.
 
 **Step** 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
 **Step 2** On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
