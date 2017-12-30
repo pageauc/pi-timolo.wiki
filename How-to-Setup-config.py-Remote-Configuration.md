@@ -6,7 +6,7 @@
 * [How to Manage pi-timolo Files from the Remote Storage Service Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
 * [How To Force Reboot RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
-* [Edit watch-app.sh Variables]()
+* [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables)
 ## Introduction
 watch-app.sh is a bash script that uses rclone to sync a designated sync folder name per variable sync_dir.  This folder resides on the local RPI and remote storage service and can automatically sync updates placed on the remote storage service syn folder. When an update occurs the files are scanned and files that match the sync_files list are transferred to the pi-timolo folder after a .prev backup is saved.  pi-timolo.py is then restarted and new settings will be used.  It pi-timolo.py does not restart the changes are rolled back.  You can manage specified files contained in a watch-app.sh list variable called sync_files. These files must reside in the same folder as watch-app.sh normally pi-timolo. watch-app.sh script perform the following tasks.
 * Auto restart of an application (usually pi-timolo.py) if it stops
