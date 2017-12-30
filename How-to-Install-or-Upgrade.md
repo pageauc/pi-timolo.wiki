@@ -15,7 +15,7 @@ Will perform a ***New*** Install or ***Upgrade*** Existing Install. ***Note:*** 
 
 Command above will perform the following
 * Create a ~/pi-timolo folder if it Does Not Exist   
-* wget pi-timolo files from GitHub Repo
+* wget required pi-timolo files from GitHub Repo
 * Update executable permissions
 * Install/upgrade Required Dependencies
 * install plugins if not already installed. Note: Delete/rename plugin to download a fresh copy.
