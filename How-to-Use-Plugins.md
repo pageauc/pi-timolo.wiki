@@ -29,7 +29,7 @@ To enable pi-timolo plugins perform the following commands From a logged in cons
     cd ~/pi-timolo
     nano config.py
 
-Edit ***pluginEnable=*** variable by setting value to True.  False means plugin option is disabled.
+Edit ***pluginEnable = True*** variable by setting value to True (default is False).  False means plugin option is disabled.
 
     pluginEnable = True
 
