@@ -21,7 +21,7 @@ watch-app.sh is a bash script that uses rclone to sync a designated sync folder 
 Before doing the steps in this wiki section, make sure that you have successfully [Configured a remote storage service using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
  
 * [How To Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)
-* [How to Automate rclone with watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
+* [How to Automate Media Sync using rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)
 
 ## How to Edit ***watch-app.sh*** Variables
 watch-app.sh can remotely manage config.py and other variable settings file for pi-timolo.py via rclone and your selected remote storage service.  This allows changing config.py and other designated files from a folder on a remote storage service eg google drive.  This is useful if you have a camera that is in a remote location.  ***Note*** the camera Must have an internet connection for this to work.
