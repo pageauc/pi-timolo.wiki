@@ -62,7 +62,7 @@ Press ctrl-x y to save changes and exit nano editor or n to exit without saving.
 ## How to Download plugins from GitHub
 Plugins will be installed as part of the pi-timolo install script but you
 may want to return to a default plugin setup.  To download a fresh copy of one
-plugin. delete or rename the desired plugin and run the plugins_install.py   
+plugin. delete or rename the desired plugin and run the ***plugins_install.py***   
 
 #### How to Replace a Copy of one plugin    
 Note: replace dashcam with name of plugin you are replacing.
@@ -70,8 +70,7 @@ Note: replace dashcam with name of plugin you are replacing.
     cd ~/pi-timolo/plugins
     cp dashcam.py dashcam.py.bak
     rm dashcam.py
-    cd ..
-    ./plugins-install.sh
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/plugins-install.sh | bash
 
 The deleted plugin will be replaced by the latest GitHub version.
 
@@ -79,7 +78,7 @@ The deleted plugin will be replaced by the latest GitHub version.
 
     cd ~/pi-timolo
     mv plugins plugins_bak
-    ./plugins-install.sh
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/plugins-install.sh | bash
 
 All latest plugins will be downloaded from pi-timolo GitHub Repo.
 The previous plugins will be in the plugins_bak subfolder.  You can delete this folder
