@@ -3,7 +3,7 @@
 * [Test webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#test-webserver)
 * [How To Access the webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-access-the-webserver)
 * [Accessing Other File Types](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#accessing-other-file-types)
-* [How to Use webserver.sh]()
+* [How to Use webserver.sh](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-use-webserversh)
 * [How to Run Multiple Webservers]()
 * [How To Run on Boot]()
 * [Optional Download]()
