@@ -1,4 +1,4 @@
-Instructions for Easy curl Install or Manually
+Instructions for Easy curl or Manual Install
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
 * [How to Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#how-to-upgrade)   
