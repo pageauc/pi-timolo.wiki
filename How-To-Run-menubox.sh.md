@@ -1,5 +1,5 @@
 menubox.sh is a pi-timolo whiptail admin menu interface.  Most common tasks can be accessed via the menu
-* [Description]()
+* [Description](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh#description)
 * [How to Run menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh#how-to-run-menuboxsh)
 
 ## Description
