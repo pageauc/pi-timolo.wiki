@@ -73,7 +73,7 @@ If ./webserver.py appears to run OK then the problem may be with the network, ro
 
 Other than a port being blocked (by RPI, Browser, OS firewall, or used by another process, misconfigured webserver.py variable, permissions or network issue that is the only things I can think of.  I have run this on quite a few RPI's with different Raspbian versions and hardware vintages without problem.
 
-***Note:*** This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
+***IMPORTANT:*** This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  Use webserver.sh or menubox.sh to run webserver.py as a background daemon.   
 
 ## How To Access the webserver
 On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.   
