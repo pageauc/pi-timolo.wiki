@@ -1,5 +1,5 @@
 ## pi-timolo Wiki Home  
-### Raspberry (Pi) - (Ti)melapse, (Mo)tion, (Lo)wlight  
+### Raspberry (Pi) - (Ti)melapse, (Mo)tion, (Lo)wlight  {Features](https://github.com/pageauc/pi-timolo/wiki/Introduction#program-features)
 ### More Details at [Github Repo](https://github.com/pageauc/pi-timolo) and [YouTube Videos](https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)    
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
