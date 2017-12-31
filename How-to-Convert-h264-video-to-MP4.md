@@ -1,11 +1,11 @@
 Join MP4 Files or Convert h264 video to MP4
-* [Description[()
-* [How to Run convid.sh]()
-* [How To Edit convid.sh Settings]()
-* [How to Turn on Video Mode in pi-timolo]()
-* [webserver setting to sort Videos by filename]()
-* [Convert h264 files to MP4 format]()
-* [How to Automate joining of MP4 Videos]()
+* [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#description)
+* [How to Run convid.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-run-convidsh)
+* [How To Edit convid.sh Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-edit-convidsh-settings)
+* [How to Turn on Video Mode in pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-turn-on-video-mode-in-pi-timolo)
+* [webserver Setting to Sort Videos by filename](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#webserver-setting-to-sort-videos-by-filename)
+* [Convert h264 files to MP4 format](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#convert-h264-files-to-mp4-format)
+* [How to Automate joining of MP4 Videos](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-automate-joining-of-mp4-videos)
 * [Configure rclone to automate upload of mp4 videos]()
 
 ## Description
@@ -105,7 +105,7 @@ You can run convid.sh manually to bulk convert h264 files.  Be sure that permiss
     cd ~/pi-timolo
     ./convid.sh convert
 
-## How to automate joining of MP4 Videos
+## How to Automate joining of MP4 Videos
 
 You can run convid.sh join in a crontab if you wish to bulk join mp4 videos per the following
 
