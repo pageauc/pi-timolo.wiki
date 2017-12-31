@@ -20,8 +20,8 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 
 ### Program Features
 
-- Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
-- pi-timolo.py can run Time lapse and motion detection together or separately
+- Includes pi-timolo-install.sh script for Easy [install/upgrade of pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
+- pi-timolo.py can run Time lapse and motion tracking together or separately plus other video features like dashcam mode and motion quick timelapse.
 - Night Timelapse and Motion images use low light long exposure
 - pi-timolo.py auto detects day, night and twilight changes without using a clock. This is useful if the RPI reboots without an internet connection.
 - Image date/time and name can be put directly on images. Position and color can be specified.
