@@ -5,7 +5,7 @@
 * [How to Run Multiple Webservers](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-run-multiple-webservers)
 * [Accessing Other File Types](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#accessing-other-file-types)
 * [How to Use webserver.sh](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-use-webserversh)
-* [How To Run on Boot]()
+* [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-run-on-boot)
 * [Optional Download]()
 ## Description
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
@@ -72,18 +72,6 @@ Other than a port being blocked (by RPI, Browser, OS firewall, or used by anothe
 
 ***Note:*** This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
 
-## How To Run on Boot
-You can start webserver.py on boot using the webserver.sh script from an entry in the /etc/rc.local file as the pi user rather than root. From a logged in SSH or RPI desktop terminal start nano per the following 
-
-    sudo nano /etc/rc.local
-
-Then add the following command before the exit 0 command. This will launch the webserver in the background under the pi user (not root). Note the webserver run on boot is optional.
-
-    su pi -c "nohup /home/pi/pi-timolo/webserver.sh start >/dev/null 2>&1 &"
-
-ctrl-x y to save changes    
-For Additional Details See Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
-
 ## How To Access the webserver
 On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.   
 **Note** - The page defaults to refresh every 180 seconds.  To view an image select an image (or other file type) url on right side panel listing, and it will be displayed in the left side panel.
@@ -116,6 +104,17 @@ To just check status execute command with no parameters
 
 Do not try to run webserver.py once webserver.sh has been started in the background or you will get a socket.error address already in use message.
 
+## How To Run on Boot
+You can start webserver.py on boot using the webserver.sh script from an entry in the /etc/rc.local file as the pi user rather than root. From a logged in SSH or RPI desktop terminal start nano per the following 
+
+    sudo nano /etc/rc.local
+
+Then add the following command before the exit 0 command. This will launch the webserver in the background under the pi user (not root). Note the webserver run on boot is optional.
+
+    su pi -c "nohup /home/pi/pi-timolo/webserver.sh start >/dev/null 2>&1 &"
+
+ctrl-x y to save changes    
+For Additional Details See Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ## Optional Download
 The webserver utility is automatically installed as part of the [pi-timolo project](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.  You can modify the folder name or change to an existing folder if you wish.
