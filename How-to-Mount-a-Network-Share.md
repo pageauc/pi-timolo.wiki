@@ -1,8 +1,10 @@
-* [Description]()
-* [How to Mount Point a Network Share]()
-* [Create Media Subfolders on Network Share]()
-* [Change config.py To Save Media to Mount Point Subfolder]()
-* [Saving Video Files to Share Point]()
+Manage Archiving and Sending Media to Network Storage Devices
+* [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share#description)
+* [How to Mount Point a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share#how-to-mount-point-a-network-share)
+* [Setup fstab to Connect Mount Point on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share#setup-fstab-to-connect-mount-point-on-boot)
+* [Create Media Subfolders on Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share#create-media-subfolders-on-network-share)
+* [Change config.py To Save Media to Mount Point Subfolder](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share#change-configpy-to-save-media-to-mount-point-subfolder)
+* [Saving Video Files to Share Point](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share#saving-video-files-to-share-point)
 
 ## Description
 This section will describe how to automatically save pi-timolo media files to a remote network share.  You will need to have a writeable share setup on a remote computer or device.  It is recommended that you manually configure a fixed IP address since a router may change a DHCP IP address when lease is renewed.
@@ -23,7 +25,7 @@ This should mount the remote drive share to the /home/pi/pi-timolo/mnt folder. C
 
 You should see the directory structure of the remote share if the share connected OK.
 
-### Setup fstab to Connect Mount Point on Boot
+## Setup fstab to Connect Mount Point on Boot
 To automatically connect the network share on boot (make change permanent) you need to put an entry at the end of the /etc/fstab file 
 
     sudo nano /etc/fstab
