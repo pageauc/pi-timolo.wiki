@@ -6,7 +6,7 @@
 * [Accessing Other File Types](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#accessing-other-file-types)
 * [How to Use webserver.sh](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-use-webserversh)
 * [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-run-on-boot)
-* [Optional Download]()
+* [Optional Download](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#optional-download)
 ## Description
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
 
