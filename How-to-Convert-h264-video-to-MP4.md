@@ -1,4 +1,12 @@
-## Editing How Join MP4 or Convert h264 video to MP4
+Join MP4 Files or Convert h264 video to MP4
+* [Description[()
+* [How to Run convid.sh]()
+* [How To Edit convid.sh Settings]()
+* [How to Turn on Video Mode in pi-timolo]()
+* [webserver setting to sort Videos by filename]()
+* [Convert h264 files to MP4 format]()
+* [How to automate joining of MP4 Videos]()
+* []()
 
 ## Description
 convid.sh will automate conversion of h264 files to mp4 format per the takeVideo function subprocess call.  It uses the MP4Box utility that is installed as part of gpac when the latest pi-timolo-install.sh script is run.  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. It will convert all available h264 files and wait for the most recent file since it may still be in progress.  The h264 files can optionally (default) be deleted or renamed after conversion per the del_h264 variable.  Deleting the smaller source videos will save disk space.
@@ -81,7 +89,7 @@ To reduce video file sizes you can also reduce the video resolution by editing t
     imageWidth = 640          # Full Size Image Width in px  default=1024
     imageHeight = 480         # Full Size Image Height in px default=768 
 
-## webserver.py setting to sort Videos by filename
+## webserver setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
 
     show_by_datetime = False
@@ -118,9 +126,9 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 
 Use convid.sh join command to automate bulk joining per instructions above
 
-## Configure sync.sh to automate upload of mp4 videos
-You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this.    
-For Details See [How to Configure sync.sh to Automate uploads](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)    
+## Configure rclone to automate upload of mp4 videos
+You can configure an rclone script to upload mp4 files.  See rclone script variables to do this.    
+For Details See [How to Setup Rclone](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)    
 **Note**: This will require a reasonably fast internet connection. To optimize you can reduce video resolution and recording time per recommendations above
 
 
