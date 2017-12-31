@@ -1,6 +1,6 @@
 Some basic trouble shooting steps to confirm correct operation
 
-* [Verify pi-timolo.py Runs Without Issues]()
+* [Verify pi-timolo.py Runs Without Issues](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#verify-pi-timolopy-runs-without-issues)
 * [Some Trouble Shooting Suggestions]()
 
 ## Verify pi-timolo.py Runs Without Issues
