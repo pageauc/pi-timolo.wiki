@@ -1,6 +1,6 @@
 Auto start pi-timolo.py and/or webserver.py from /etc/rc.local
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#description)
-* [How to Automate Boot Startup using rc.local]()
+* [How to Automate Boot Startup using rc.local](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#how-to-automate-boot-startup-using-rclocal)
 * [Test Reboot]()
 * [How To Control Operation From crontab]()
 
