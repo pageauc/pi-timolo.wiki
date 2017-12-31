@@ -1,4 +1,4 @@
-How to mount external usb storage drives, devices and network shares
+How to mount external usb storage drives, devices, directory softlinks and more.
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#description) 
 * [How to Install usbmount](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-install-usbmount)
 * [How To Install Additional File System Support](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-install-additional-file-system-support)
