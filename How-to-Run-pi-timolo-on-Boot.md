@@ -3,7 +3,7 @@ Auto start pi-timolo.py and/or webserver.py from /etc/rc.local
 * [How to Automate Boot Startup using rc.local](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#how-to-automate-boot-startup-using-rclocal)
 * [Test Reboot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#test-reboot)
 * [How To Control Operation From crontab](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#how-to-control-operation-from-crontab)
-* [Manual Contro]()
+* [Manual Control]()
 
 ## Description
 pi-timolo.sh is a bash script that runs pi-timolo.py as a background task after a short wait period.  If the script is run a second time it will display the PID of the background task.  pi-timolo.sh can be edited using nano to send verbose logging to a log file when running as a background task.  See code comments for changing the default behavior.  Default is no redirection of verbose logging. There is a 10 second wait in the script to allow time for startup services to complete before starting pi-timolo.py This can be increased if there is a problem.    
