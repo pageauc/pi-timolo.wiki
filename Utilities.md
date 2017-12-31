@@ -79,11 +79,11 @@ This is a single file stand alone webserver that needs minimal or no setup. This
 For Details See GitHub Wiki [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
 GitHub Code Here [webserver.py](https://github.com/pageauc/pi-timolo/blob/master/source/webserver.py)
 
-### sync.sh
-Uses gdrive to push (sync) local files to a folder on the users google drive. This script can also be re purposed to sync files other than pi-timolo images. 
+### Rclone rclone-sync Files
+Uses rclone to sync specified local files to a folder on the users remote storage service eg dropbox, google drive, Etc. Several sync scripts with ***rclone-*** prefix can also be copied or edited sync pi-timolo media files but can also be copied or edited for syncing files other than pi-timolo media. 
   
-For Details See GitHub Wiki [How to Setup gdrive Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync)   
-GitHub Code Here [sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/sync.sh)
+For Details See GitHub Wiki [How to Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
+GitHub Code Here [rclone-sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/rclone-sync.sh)
 
 ### convid.sh
 This utility will automate single or bulk file conversion of h264 files to mp4 format.  It uses the MP4Box utility that is installed as part of gpac (per pi-timolo-install.sh script).  Default is to process h264 files in the /home/pi/pi-timolo/motion folder.  
