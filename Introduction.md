@@ -22,14 +22,14 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 
 - Includes pi-timolo-install.sh script to [install/update pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
 - pi-timolo.py can run Time lapse and motion detection together or separately
+- pi-timolo.py auto detects day, night and twilight changes without using a clock.
+  This is useful if the RPI reboots without an internet connection.
 - Configuration variables are saved in a config.py or .conf files. This allows 
   pi-timolo.py to be updated without having to redo variable values.
   This also allows swapping in different saved configurations.
-- menubox.sh admin menuing system makes it easier to manage and run program features
-- includes a standalone customizable web server for viewing media files from another LAN connected computer via web browser.
-- watch-app.sh allows remotely managing pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) restart, reboot, running admin script, Etc using rclone sync folder on a remote storage service of your choice.
-- pi-timolo.py auto detects day, night and twilight changes without using a clock.
-  This is useful if the RPI reboots without an internet connection.
+- [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) admin menuing system makes it easier to manage and run program features
+- includes a standalone customizable [web server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) for viewing media files from another LAN connected computer via web browser.
+- watch-app.sh allows [remotely managing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) restart, reboot, running admin script, Etc using rclone sync folder on a remote storage service of your choice.
 - Image date/time and name can be put directly on images. Position and color
   can be specified.
 - Night motion and images use low light long exposure
