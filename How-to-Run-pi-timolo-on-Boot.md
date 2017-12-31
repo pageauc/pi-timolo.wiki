@@ -2,7 +2,8 @@ Auto start pi-timolo.py and/or webserver.py from /etc/rc.local
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#description)
 * [How to Automate Boot Startup using rc.local](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#how-to-automate-boot-startup-using-rclocal)
 * [Test Reboot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#test-reboot)
-* [How To Control Operation From crontab]()
+* [How To Control Operation From crontab](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot#how-to-control-operation-from-crontab)
+* [Manual Contro]()
 
 ## Description
 pi-timolo.sh is a bash script that runs pi-timolo.py as a background task after a short wait period.  If the script is run a second time it will display the PID of the background task.  pi-timolo.sh can be edited using nano to send verbose logging to a log file when running as a background task.  See code comments for changing the default behavior.  Default is no redirection of verbose logging. There is a 10 second wait in the script to allow time for startup services to complete before starting pi-timolo.py This can be increased if there is a problem.    
@@ -48,14 +49,17 @@ Then add these lines to the end of the file and press enter:
     @reboot su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1"
     @reboot su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1"
 
-To stop the pi-timolo and or webserver background task.
+## Manual Control
+To stop the pi-timolo and or webserver background task  You can use [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/Utilities) or use command line.
+
+    cd ~/pi-timolo
+    ./menubox.sh
+
+or from terminal console
 
     cd ~/pi-timolo
     ./pi-timolo.sh stop 
     ./webserver.sh stop
-
-You can also do this using [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/Utilities)
-
 
 Trouble shoot problems as required.
 
