@@ -79,8 +79,8 @@ This is a single file stand alone webserver that needs minimal or no setup. This
 For Details See GitHub Wiki [How to View Files via webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)   
 GitHub Code Here [webserver.py](https://github.com/pageauc/pi-timolo/blob/master/source/webserver.py)
 
-### Rclone rclone-sync Files
-Uses rclone to sync specified local files to a folder on the users remote storage service eg dropbox, google drive, Etc. Several sync scripts with ***rclone-*** prefix can also be copied or edited sync pi-timolo media files but can also be copied or edited for syncing files other than pi-timolo media. 
+### rclone-sync.sh Media Files
+Media syncing to a variety of remote storage services uses rclone to sync specified local folders and files to a folder on a users remote storage service eg DropBox, google drive, Etc. Several sync scripts with ***rclone-*** prefix can also be copied or edited tp sync various pi-timolo media files but can also be re-purposed to sync other than pi-timolo media. 
   
 For Details See GitHub Wiki [How to Setup rclone Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)   
 GitHub Code Here [rclone-sync.sh](https://github.com/pageauc/pi-timolo/blob/master/source/rclone-sync.sh)
