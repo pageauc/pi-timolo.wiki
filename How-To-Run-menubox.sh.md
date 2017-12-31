@@ -3,7 +3,7 @@ menubox.sh is a pi-timolo whiptail admin menu interface.  Most common tasks can 
 * [How to Run menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh#how-to-run-menuboxsh)
 
 ## Description
-menubox.sh allow easy management of various tasks such as
+menubox.sh allows easy management of various tasks such as
 * Starting and stopping pi-timolo.py and webserver.py
 * Edit configuration files using nano
 * View configuration settings
