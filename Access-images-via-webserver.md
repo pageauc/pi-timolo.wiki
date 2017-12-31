@@ -1,6 +1,6 @@
 * [Description](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#description)
 * [How To Edit Webserver Settings]()
-* [Test webserver]()
+* [Test webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#test-webserver)
 * [How To Access the webserver]()
 * [Accessing Other File Types]()
 * [How to Use webserver.sh]()
