@@ -36,7 +36,8 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - Allows logging of summary data to a file or detailed verbose data when enabled   
 - Includes Rclone and sync scripts to [sync media files to a remote storage service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) like google drive, drop box, Etc. for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
 - Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to dynamically view files (images/videos) from a network computer web browser.
-- Option to use threaded video streaming for motion detection.  This speeds image frame rate 
+- Has a number of [plugins[(https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) for specialized tasks that can overlay config.py settings.
+- Option to use threaded video streaming for opencv motion tracking detection that avoids most false positive events.  Threading also speeds image frame rate.  Option to take save a fast video frame image rather than a still image that would take time.  
 - Option for creating DateTime named motion and/or timelapse subfolders with new folder creation triggered by MaxFiles or MaxHours settings.
 - Option for maintaining a specified number of the most recent files in separate motion or timelapse recent folders
 - Option to manage disk space by deleting older files.  A free space setting is used as trigger for deletion of oldest files
