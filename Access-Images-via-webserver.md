@@ -1,4 +1,4 @@
-How to configure, Access and manage the Local LAN webserver
+How to configure, Access and Manage the Local LAN webserver
 * [Description](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#description)
 * [How To Edit Webserver Settings](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-edit-webserver-settings)
 * [Test webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#test-webserver)
