@@ -1,11 +1,11 @@
 ## Editing How Join MP4 or Convert h264 video to MP4
 
-### convid.sh Description
+## Description
 convid.sh will automate conversion of h264 files to mp4 format per the takeVideo function subprocess call.  It uses the MP4Box utility that is installed as part of gpac when the latest pi-timolo-install.sh script is run.  Default is to process h264 files in the /home/pi/pi-timolo/motion folder. It will convert all available h264 files and wait for the most recent file since it may still be in progress.  The h264 files can optionally (default) be deleted or renamed after conversion per the del_h264 variable.  Deleting the smaller source videos will save disk space.
 
 convid.sh can join multiple mp4 videos into one bigger datetime named Output file and optionally delete source files.  The max number of joins can be controlled with the max_joins variable. Joining is handy for preserving archives videos, when pi-timolo.py is set to recycle filenames.  This can be run in a crontab once a day or on a specific time schedule depending on your needs.  Deleting the source mp4's will prevent joined output file duplications.
 
-### How to Run convid.sh
+## How to Run convid.sh
 
 You Must Specify a Valid Parameter per below.  Help will be displayed if no parameter is specified.
 
@@ -29,7 +29,7 @@ Then add a line per sample below to execute convid.sh join once a day at 10pm as
 
 It is recommended you test the script before adding a crontab entry.
 
-### convid.sh Variable Settings
+## How To Edit convid.sh Settings
 Use nano to edit the convid.sh script variables to suit per github code here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
     cd ~/pi-timolo
@@ -54,7 +54,7 @@ You can also choose to rename or delete h264 files after processing by setting t
 
 The convid.sh join variables set the maximum number of joins per larger output video plus source, destination, output file prefix, etc.  You should not touch the command_to_run variable
 
-### How to Turn on Video Mode in pi-timolo
+## How to Turn on Video Mode in pi-timolo
 To enable pi-timolo motion video mode edit /home/pi/pi-timolo/config.py and change the following variable(s).
 
     cd ~/pi-timolo
@@ -81,14 +81,14 @@ To reduce video file sizes you can also reduce the video resolution by editing t
     imageWidth = 640          # Full Size Image Width in px  default=1024
     imageHeight = 480         # Full Size Image Height in px default=768 
 
-### webserver.py setting to sort Videos by filename
+## webserver.py setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
 
     show_by_datetime = False
 
 This will sort by file name and put the files in the correct order
 
-### Convert h264 files to MP4 format
+## Convert h264 files to MP4 format
 
 **IMPORTANT** pi-timolo.py ver 3.0 or later defaults to run convid.sh in a subprocess as each video is recorded.  The h264 file will be passed to convid.sh as a parameter and convid will convert it to MP4 format and sync (touch -t) to sync the file dates then optionally delete the h264 file (default). 
 
@@ -97,7 +97,7 @@ You can run convid.sh manually to bulk convert h264 files.  Be sure that permiss
     cd ~/pi-timolo
     ./convid.sh convert
 
-### How to automate joining of MP4 Videos
+## How to automate joining of MP4 Videos
 
 You can run convid.sh join in a crontab if you wish to bulk join mp4 videos per the following
 
@@ -118,7 +118,7 @@ TIP -  To join two compatible videos (must be same resolution and framerate) use
 
 Use convid.sh join command to automate bulk joining per instructions above
 
-### Configure sync.sh to automate upload of mp4 videos
+## Configure sync.sh to automate upload of mp4 videos
 You can configure sync.sh to upload mp4 files.  See sync.sh script variables to do this.    
 For Details See [How to Configure sync.sh to Automate uploads](https://github.com/pageauc/pi-timolo/wiki/sync.sh---Automate-gdrive-Uploads-and-More)    
 **Note**: This will require a reasonably fast internet connection. To optimize you can reduce video resolution and recording time per recommendations above
