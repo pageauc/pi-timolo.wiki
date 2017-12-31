@@ -1,19 +1,17 @@
-## How to View Folder Content via webserver
-
-### webserver.py
+* [Description]()
+* [How To Edit Webserver Settings]()
+* [Test webserver]()
+* [How To Access the webserver]()
+* [Accessing Other File Types]()
+* [How to Use webserver.sh]()
+* [How to Run Multiple Webservers]()
+* [How To Run on Boot]()
+* [How to Use webserver.sh]()
+* [Optional Download]()
+## Description
 This is a LAN (local area network) console web server. Access the web root images from another computer on the same LAN via it's web browser. Note: Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
 
-The webserver utility is automatically installed as part of the [pi-timolo project](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.  You can modify the folder name or change to an existing folder if you wish.
-
-    cd ~
-    makedir webserver
-    cd webserver
-    wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
-    wget -O webserver.sh https://raw.github.com/pageauc/pi-timolo/master/source/webserver.sh  
-    chmod +x webserver.py
-    chmod +x webserver.sh
-
-#### Edit Settings
+## How To Edit Webserver Settings
 To customize webserver.py settings use nano editor or editor of your choice
 
     cd ~/pi-timolo
@@ -48,9 +46,10 @@ You can customize the web server root folder path, sort order, web port number (
 
 There is a setting to limit the max number of files to show in the right pane listing.  This feature works better if sorted by date descending (default) or by filename if named by number not date.  That way you can browse the last 100 .. 200 or so images Up to 500 works OK as well,  Note with a long list you may want to turn off refresh or set to a longer time period.  Default is 180 seconds (3 minutes).   Also you can setup a second web server by copying the existing webserver.py and sh to another name eg webserver-mo.py and sh.  Change the web_server_root and port number different from the first one.  You can then have two web servers pointing at two locations if you wish.
 
-#### Test webserver
+## Test webserver
 To test settings, access the RPI via SSH or Desktop terminal session and change directory to the location of the webserver.py (default is /home/pi/pi-timolo) and start the webserver per the following command.  Make sure there are more than two jpg files in the web_server_root folder.   
 
+    cd ~/pi-timolo
     ./webserver.py
 
 See if there are any error messages in the webserver.py console.  Note you cannot ctrl-c or end the terminal session when this is running since it will stop the webserver port from opening.  The webserver should be accessible on a web browser via the ip and specified port and web activity will be shown in the console or terminal session that is running pi-timolo.py.  It appears that nothing else is using port 8080.  You could always try another port eg 8081, 8090 or similar 
@@ -72,9 +71,9 @@ If ./webserver.py appears to run OK then the problem may be with the network, ro
 
 Other than a port being blocked (by RPI, Browser, OS firewall, or used by another process, misconfigured webserver.py variable, permissions or network issue that is the only things I can think of.  I have run this on quite a few RPI's with different Raspbian versions and hardware vintages without problem.
 
-Note: This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
+***Note:*** This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  See webserver.sh below for running webserver.py as a background daemon.   
 
-#### Run on Boot
+## How To Run on Boot
 You can start webserver.py on boot using the webserver.sh script from an entry in the /etc/rc.local file as the pi user rather than root. From a logged in SSH or RPI desktop terminal start nano per the following 
 
     sudo nano /etc/rc.local
@@ -86,16 +85,16 @@ Then add the following command before the exit 0 command. This will launch the w
 ctrl-x y to save changes    
 For Additional Details See Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
-#### How To Access the webserver
+## How To Access the webserver
 On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.   
 **Note** - The page defaults to refresh every 180 seconds.  To view an image select an image (or other file type) url on right side panel listing, and it will be displayed in the left side panel.
 
-#### Accessing Other File Types
+## Accessing Other File Types
 Although this was mainly developed to view jpg files, it can be setup as a normal local area network web server to view other file types or download unrecognized file types. If you have an index.html then no right pane is displayed and the index.html takes up the whole page. If you create a folder and put txt, html (no index.html) or other similar files in the folder, then you can create a sub web server.  When you click on the folder the list of files is displayed. html files only seem to work locally, no access to internet. You could use this for looking at txt, html or other types of files besides jpg.  This server does work with javascript, css and most web content that is installed locally.  Enjoy
 
-#### IMPORTANT: This is an insecure web server for use on a local secure network so caution is advised.
+#### ***IMPORTANT:*** This is an insecure web server for use on a local secure network so caution is advised.
 
-### webserver.sh
+## How to Use webserver.sh
 This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
 
     ./webserver.sh start
@@ -109,11 +108,24 @@ To just check status execute command with no parameters
 
     ./webserver.sh
 
-Do not try to run webserver.py once webserver.sh has been started in the background or you will get a socket.error address already in use message.   
+Do not try to run webserver.py once webserver.sh has been started in the background or you will get a socket.error address already in use message.
+
+** How to Run Multiple Webservers   
 Of course if you want more than one webserver.py you can make a copy of webserver.py eg
 
     cp webserver.py webserver_1.py
 
 You can then edit it to set a different socket eg 8081 and folder so you can have two or more web server processes running.  Of course you would have to copy and edit a complementary webserver.sh script to run it as a background process.
+
+## Optional Download
+The webserver utility is automatically installed as part of the [pi-timolo project](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.  You can modify the folder name or change to an existing folder if you wish.
+
+    cd ~
+    makedir webserver
+    cd webserver
+    wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
+    wget -O webserver.sh https://raw.github.com/pageauc/pi-timolo/master/source/webserver.sh  
+    chmod +x webserver.py
+    chmod +x webserver.sh
 
 [How to Make a Timelapse Video from Images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
