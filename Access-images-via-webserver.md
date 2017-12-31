@@ -2,7 +2,7 @@
 * [How To Edit Webserver Settings](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-edit-webserver-settings)
 * [Test webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#test-webserver)
 * [How To Access the webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-access-the-webserver)
-* [Accessing Other File Types]()
+* [Accessing Other File Types](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#accessing-other-file-types)
 * [How to Use webserver.sh]()
 * [How to Run Multiple Webservers]()
 * [How To Run on Boot]()
