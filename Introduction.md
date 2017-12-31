@@ -27,14 +27,14 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
   This also allows swapping in different saved configurations.
 - menubox.sh admin menuing system makes it easier to manage and run program features
 - includes a standalone customizable web server for viewing media files from another LAN connected computer via web browser.
-- watch-app.sh allows remotely managing pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) settings, reboot, running admin script, etc using rclone sync folder on a remote storage service of your choice
+- watch-app.sh allows remotely managing pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) restart, reboot, running admin script, Etc using rclone sync folder on a remote storage service of your choice.
 - pi-timolo.py auto detects day, night and twilight changes without using a clock.
   This is useful if the RPI reboots without an internet connection.
 - Image date/time and name can be put directly on images. Position and color
   can be specified.
 - Night motion and images use low light long exposure
 - Allows logging of summary data to a file or detailed verbose data when enabled   
-- Includes Rclone and sync scripts to [sync files remote storage service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) like google drive, drop box, Etc. for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
+- Includes Rclone and sync scripts to [sync media files to a remote storage service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) like google drive, drop box, Etc. for remotely viewing files from internet devices/computers via google drive browser web interface or computer/android/IOS Apps 
 - Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to dynamically view files (images/videos) from a network computer web browser.
 - Option to use threaded video streaming for motion detection.  This speeds image frame rate 
 - Option for creating DateTime named motion and/or timelapse subfolders with new folder creation triggered by MaxFiles or MaxHours settings.
