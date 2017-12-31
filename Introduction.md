@@ -3,20 +3,17 @@
 pi-timolo.py is a python2 picamara module application for a Raspberry PI computer. A RPI camera
 module must be attached. It is designed for Long Duration Night (lowlight) Time Lapse and/or Motion Detection.  Twilight transitions are auto detected based on a camera light threshold setting, so a clock is not required. Customization settings are saved in a config.py file.
 
-I mainly use pi-timolo for headless security cameras using the makedailymovie.sh to a remote NAS.
-and also syncing images to my google drive using gdrive.  It is also handy for timelapse and web cam tasks.
+I mainly use pi-timolo for local and remote (300 km away) headless security cameras and managing configuration and media uploads to a remote storage service. This avoids having to use a 3rd party connection solutions since my remote camera(s) are on a private RV park network where SSH and other solutions won't work. I also sync images to my google drive using rclone that can access many remote storage services. It is also handy for timelapse and web cam tasks.  There are plugins to overlay specialized usage tasks over the config.py settings.
 Image file names can be saved by Number Sequence or Date/Time Naming.  Time Lapse and Motion
 image files can be named and saved to different folders or the same folder if desired since there is an
 optional prefix setting for each.
  
-Optionally files can be uploaded (synchronized) to your web based google drive using 
-a github program called gdrive (compiled binary included).  No dependencies are required for gdrive.
 NOTE:
 pi-timolo uses low light long exposure for night motion and/or time lapse images.
 The program can detect motion during low light, although the long exposure times
 can cause blurring of moving objects.
 
-This application uses the picamera python module and requires recent Raspberry PI Raspbian
+This application uses the picamera python module and a recent Raspberry PI Raspbian
 firmware and updates to work properly.
 Here are some motion and time lapse sample YouTube videos
 
