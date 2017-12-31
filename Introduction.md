@@ -24,7 +24,7 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 - pi-timolo.py can run Time lapse and motion detection together or separately
 - pi-timolo.py auto detects day, night and twilight changes without using a clock.
   This is useful if the RPI reboots without an internet connection.
-- Configuration variables are saved in a config.py or .conf files. This allows 
+- [Configuration variables](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) are saved in a config.py or .conf files. This allows 
   pi-timolo.py to be updated without having to redo variable values.
   This also allows swapping in different saved configurations.
 - [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) admin menuing system makes it easier to manage and run program features
