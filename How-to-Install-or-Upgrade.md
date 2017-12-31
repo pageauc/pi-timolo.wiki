@@ -1,7 +1,7 @@
 Instructions for Easy curl Install or Manually
 * [Quick Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install)  
 * [Test Run pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)  
-* [Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
+* [How to Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#upgrade)   
 * [Manual Install](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#manual-install) 
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)    
 * [Optional RPI Firmware Update](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
@@ -39,7 +39,7 @@ ctrl-x y to Save changes, Then Test and review logging and images output for des
 
     ./pi-timolo.py
 
-### Upgrade
+### How To Upgrade
 To upgrade an existing pi-timolo installation you can
 
 * [Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) and select UPGRADE option from Main Menu ***Recommended***.  
