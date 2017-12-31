@@ -1,21 +1,23 @@
+
+## Description
 Quite often you will need to save image/video files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
 
-### How to use usbmount to auto mount USB storage devices
+## How to use usbmount to auto mount USB storage devices
 
-#### Install usbmount
+## Install usbmount
 
     sudo apt-get install usbmount 
 
 Note by default, mount points will be created in /media folder eg usb0, usb1 etc.  When a usb storage device is inserted, it will mount at the next available mount point starting at usb0.  Note default mountpoints can be changed by editing /etc/usbmount/usbmount.conf  MOUNTPOINTS=  variable 
 
-#### Install Additional File system support (if required)
+## Install Additional File system support (if required)
 
 If you need NTFS and/or EXFAT file systems support then install the required support files per commands below. (note latest full jessie should already have ntfs and vfat libraries installed).
 
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse
 
-#### Configure usbmount
+## Configure usbmount
 
     sudo nano /etc/usbmount/usbmount.conf
 
@@ -34,7 +36,7 @@ ctrl-x y to save changes
 For additional usbmount configuration information see   
 https://raspberrypi.stackexchange.com/questions/41959/automount-various-usb-stick-file-systems-on-jessie-lite 
 
-Test usbmount
+## Test usbmount
 
 Insert a usb mass storage device. By default it will mount at /media/usb0-7  0-7 is a sequence number for each usb storage device plugged in. Test if you can write to the device.  If not then edit the /etc/usbmount/usbmount.conf file
 
@@ -43,7 +45,7 @@ You can create links from pi-timolo to a one of the mount points per example bel
     cd ~/pi-timolo/media
     ln -s /media/usb0 usb0
 
-### Prepare storage drive
+## Prepare storage drive
 
 You do not need to change pi-timolo.py code. config.py will need to be edited to point to the drive mount point or a link to the mount point. I normally attach an external usb Hard drive, partition and formated with to ext4 file system using gparted. 
  
