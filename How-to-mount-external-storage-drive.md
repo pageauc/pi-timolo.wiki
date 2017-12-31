@@ -1,23 +1,33 @@
+How to mount external usb storage and network shares
+* [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#description) 
+* [How to Install usbmount]()
+* [How To Install Additional File System Support]()
+* [How To Configure usbmount]()
+* [Test usbmount]()
+* [How To Prepare A USB Storage Drive]()
+* [How to Create fstab entry]()
+* [How to Setup Directory Soft Link To Mount Point]()
+
 
 ## Description
 Quite often you will need to save image/video files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
 
 ## How to use usbmount to auto mount USB storage devices
 
-## Install usbmount
+## How to Install usbmount
 
     sudo apt-get install usbmount 
 
 Note by default, mount points will be created in /media folder eg usb0, usb1 etc.  When a usb storage device is inserted, it will mount at the next available mount point starting at usb0.  Note default mountpoints can be changed by editing /etc/usbmount/usbmount.conf  MOUNTPOINTS=  variable 
 
-## Install Additional File system support (if required)
+## How To Install Additional File System Support
 
 If you need NTFS and/or EXFAT file systems support then install the required support files per commands below. (note latest full jessie should already have ntfs and vfat libraries installed).
 
     sudo apt-get install ntfs-3g
     sudo apt-get install exfat-fuse
 
-## Configure usbmount
+## How To Configure usbmount
 
     sudo nano /etc/usbmount/usbmount.conf
 
@@ -45,7 +55,7 @@ You can create links from pi-timolo to a one of the mount points per example bel
     cd ~/pi-timolo/media
     ln -s /media/usb0 usb0
 
-## Prepare storage drive
+## How To Prepare A USB Storage Drive
 
 You do not need to change pi-timolo.py code. config.py will need to be edited to point to the drive mount point or a link to the mount point. I normally attach an external usb Hard drive, partition and formated with to ext4 file system using gparted. 
  
@@ -58,6 +68,7 @@ You can also use a normal Fat32 formatted drive if you like. Once the drive is r
     mkdir mnt
     mkdir mnt/hd_usb1
 
+## How to Create fstab entry
 Now create an entry in the /etc/fstab to auto mount your new drive. 
 
     sudo nano /etc/fstab
@@ -78,6 +89,7 @@ mount the drive and check if it mounts OK. fix any issues.
     mkdir data1
     ls
 
+## How to Setup Directory Soft Link To Mount Point 
 Add a soft link to the relevant pi-timolo folder and created a link to the drive.  Note change folder_name below to suit your needs.
 
     cd ~/pi-timolo
