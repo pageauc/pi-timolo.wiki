@@ -2,9 +2,9 @@
 * [How To Edit Webserver Settings](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-edit-webserver-settings)
 * [Test webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#test-webserver)
 * [How To Access the webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-access-the-webserver)
+* [How to Run Multiple Webservers]()
 * [Accessing Other File Types](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#accessing-other-file-types)
 * [How to Use webserver.sh](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#how-to-use-webserversh)
-* [How to Run Multiple Webservers]()
 * [How To Run on Boot]()
 * [Optional Download]()
 ## Description
@@ -93,6 +93,13 @@ Although this was mainly developed to view jpg files, it can be setup as a norma
 
 #### ***IMPORTANT:*** This is an insecure web server for use on a local secure network so caution is advised.
 
+## How to Run Multiple Webservers   
+Of course if you want more than one webserver.py you can make a copy of webserver.py eg
+
+    cp webserver.py webserver_1.py
+
+You can then edit it to set a different socket eg 8081 and folder so you can have two or more web server processes running.  Of course you would have to copy and edit a complementary webserver.sh script to run it as a background process.
+
 ## How to Use webserver.sh
 This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
 
@@ -109,12 +116,6 @@ To just check status execute command with no parameters
 
 Do not try to run webserver.py once webserver.sh has been started in the background or you will get a socket.error address already in use message.
 
-** How to Run Multiple Webservers   
-Of course if you want more than one webserver.py you can make a copy of webserver.py eg
-
-    cp webserver.py webserver_1.py
-
-You can then edit it to set a different socket eg 8081 and folder so you can have two or more web server processes running.  Of course you would have to copy and edit a complementary webserver.sh script to run it as a background process.
 
 ## Optional Download
 The webserver utility is automatically installed as part of the [pi-timolo project](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.  You can modify the folder name or change to an existing folder if you wish.
