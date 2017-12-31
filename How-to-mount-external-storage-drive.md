@@ -1,18 +1,16 @@
-How to mount external usb storage and network shares
+How to mount external usb storage drives, devices and network shares
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#description) 
-* [How to Install usbmount]()
-* [How To Install Additional File System Support]()
-* [How To Configure usbmount]()
-* [Test usbmount]()
-* [How To Prepare A USB Storage Drive]()
-* [How to Create fstab entry]()
-* [How to Setup Directory Soft Link To Mount Point]()
+* [How to Install usbmount](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-install-usbmount)
+* [How To Install Additional File System Support](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-install-additional-file-system-support)
+* [How To Configure usbmount](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-configure-usbmount)
+* [Test usbmount](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#test-usbmount)
+* [How To Prepare A USB Storage Drive](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-prepare-a-usb-storage-drive)
+* [How to Create fstab entry](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-create-fstab-entry)
+* [How to Setup Directory Soft Link To Mount Point](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive#how-to-setup-directory-soft-link-to-mount-point)
 
 
 ## Description
 Quite often you will need to save image/video files to a NAS, external share or USB attached thumb or Hard Drive.  This is important when you are saving a large number of images and/or videos.  There is also added security since the system SD card can occasionally fail.  This procedure assumes you are familiar with ssh, nano and a few unix command line commands.
-
-## How to use usbmount to auto mount USB storage devices
 
 ## How to Install usbmount
 
