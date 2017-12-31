@@ -1,7 +1,9 @@
-## Basic Trouble Shooting Steps
+Some basic trouble shooting steps to confirm correct operation
 
-### Verify if pi-timolo.py runs without issues
+* [Verify pi-timolo.py Runs Without Issues]()
+* [Some Trouble Shooting Suggestions]()
 
+## Verify pi-timolo.py Runs Without Issues
 Check if pi-timolo.py will Run from command prompt with config.py variable
    
     verbose = True    
@@ -13,7 +15,7 @@ From a logged in Putty SSH (secure shell) or desktop terminal session run the fo
 
 Trigger motion or wait for timelapse and monitor screen messages. If it fails please note console error message(s). Also note version of Raspbian you are running and RPI model. Note pi-timolo.py has been tested and will run under all recent versions of Raspbian as long as the pi-camera firmware is current. Also note you cannot run pi-timolo.py from both /etc/rc.local and crontab although you can run pi-timolo.sh from both since it checks if process is already running and will not try to rerun.
 
-### Some trouble shooting suggestions
+## Trouble Shooting Suggestions
 * Does raspberry pi camera run OK from raspistill when pi-timolo is not trying to run. Make sure no other program is accessing the pi-camera since it cannot be shared. Also verify that the pi-camera has been enabled from sudo raspi-config. For more detail see https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera
 * Rerun github curl script to ensure it completed successfully. Note any error messages.
 * Update firmware per wiki https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional
