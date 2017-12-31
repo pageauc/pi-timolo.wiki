@@ -1,4 +1,4 @@
-### Editing config.py
+## Editing config.py
 
 The config.py script allows the use of a number sequence to restrict
 the total number of files that need to get sync'd to my google drive
@@ -23,18 +23,7 @@ camera module mounting position in the fake security camera case.
 Review the various config.py settings and edit as desired.
 use ctrl-x to save file and exit nano editor.
 
-### Disable Camera LED
-
-To disable the red LED you simply need to add the following line to your config.txt file :
-
-    disable_camera_led=1
-
-To edit the config.txt file you can use Nano :
-
-    sudo nano /boot/config.txt
-
-
-### Image Quality Settings
+## Image Quality Settings
 
 The default config.py motion track setting is
 
