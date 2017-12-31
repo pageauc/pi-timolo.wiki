@@ -4,7 +4,7 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 * [Basic Troubleshooting]( https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)
-* [Tuning config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)    
+* [Tuning Variable Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)    
 * [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) 
 * [Customize config.py](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) 
 * [Web Server View Files](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver)    
