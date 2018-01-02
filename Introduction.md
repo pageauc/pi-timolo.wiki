@@ -1,4 +1,4 @@
-About PI-TIMOLO
+About PI-TIMOLO [![Mentioned in Awesome <INSERT LIST NAME>](https://awesome.re/mentioned-badge.svg)](https://github.com/thibmaek/awesome-raspberry-pi)
 * [Program Description](https://github.com/pageauc/pi-timolo/wiki/Introduction#program-description)
 * [Program Features](https://github.com/pageauc/pi-timolo/wiki/Introduction#program-features)
 * [File Management](https://github.com/pageauc/pi-timolo/wiki/Introduction#file-management)
