@@ -81,7 +81,7 @@ To automate the camera operation, I have setup pi-timolo.py to run from
 a /etc/init.d/pi-timolo.sh bash script by copying /etc/init.d/skeleton file
 to pi-timolo.sh script (sample included).
 
-## Alternative Security Camera solutions
+## Alternative Security Camera Solutions
 If you are looking for a good web based RPI camera interactive interface, I would
 highly recommend application links below.  They are relatively easy to install
 and work well. But I still prefer pi-timolo for remote headless camera situations since I can
