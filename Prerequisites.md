@@ -11,7 +11,7 @@ This wiki assumes the user knows how to
 * Familiar with how to cut and paste data from/to command line, nano or similar text editor using a logged in ssh (putty) or desktop terminal session. 
 
 ## Internet Connection
-The pi-timolo-install.sh setup, rclone and sync.sh require an operational internet connection via wifi
+The ***pi-timolo-install.sh*** setup, rclone and sync.sh require an operational internet connection via wifi
 or wired connection. Wifi needs to be setup to work on boot with no desktop in
 order for the camera to optionally sync unattended with your google drive.  
 Once installed an internet connection is not required to run pi-timolo. Note if you use sync.sh an internet connection will be required to upload files to your google drive.
