@@ -14,7 +14,7 @@ Image file names can be saved by Number Sequence or Date/Time Naming.  Time Laps
 image files can be named and saved to different folders or the same folder if desired since there is an
 optional prefix setting for each.
  
-***NOTE:*** pi-timolo uses low light long exposure for night motion and/or time lapse images.
+***NOTE:*** PI-TIMOLO uses low light long exposure for night motion and/or time lapse images.
 The program can detect motion during low light, although the long exposure times
 can cause blurring of moving objects.
 
