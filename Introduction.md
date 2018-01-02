@@ -1,4 +1,4 @@
-* [Program Description]()
+* [Program Description](https://github.com/pageauc/pi-timolo/wiki/Introduction#program-description)
 * [Program Features]()
 * [File Management]()
 * [Background History]()
