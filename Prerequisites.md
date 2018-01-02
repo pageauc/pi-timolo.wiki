@@ -2,7 +2,7 @@ What you need for this project
 * [Hardware](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#hardware)
 * [User Skill Level](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#user-skill-level)
 * [Internet Connection](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#internet-connection)
-* [Python 3 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#python-3-support)
+* [Optional Python 3 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#python-3-support)
 * [Optional pyexiv2 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#optional-pyexiv2-support)
 * [Miscellaneous](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#miscellaneous)
 
@@ -24,7 +24,7 @@ or wired connection. Wifi needs to be setup to work on boot with no desktop in
 order for the camera to optionally sync unattended with your google drive.  
 Once installed an internet connection is not required to run pi-timolo. Note if you use rclone syncing, an internet connection will be required to upload files to your rclone remote storage drive name.
 
-## Python 3 Support
+## Optional Python 3 Support
 PI-TIMOLO release 9.x is now be compatible with python3 but will require opencv3 installed for python3.
 Opencv3 is Required If you plan to run ***pi-timolo.py*** with python3. For detailed information about compiling and installing python3 Opencv3 support see my GitHub [Opencv3 Setup project](https://github.com/pageauc/opencv3-setup)
 
