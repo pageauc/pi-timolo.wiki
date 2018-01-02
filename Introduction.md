@@ -20,7 +20,7 @@ can cause blurring of moving objects.
 
 This application uses the picamera python module and a recent Raspberry PI Raspbian
 firmware and updates to work properly.
-Here are some motion and time lapse [YouTube videos](https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0)
+Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0)
 
 ## Program Features
 
