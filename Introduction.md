@@ -1,3 +1,4 @@
+About PI-TIMOLO
 * [Program Description](https://github.com/pageauc/pi-timolo/wiki/Introduction#program-description)
 * [Program Features](https://github.com/pageauc/pi-timolo/wiki/Introduction#program-features)
 * [File Management](https://github.com/pageauc/pi-timolo/wiki/Introduction#file-management)
