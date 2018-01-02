@@ -6,7 +6,7 @@ About PI-TIMOLO
 * [Alternative Security Camera Solutions](https://github.com/pageauc/pi-timolo/wiki/Introduction#alternative-security-camera-solutions)
 
 ## Program Description
-pi-timolo.py is a python2 picamara module application for a Raspberry PI computer. A RPI camera
+***pi-timolo.py*** is a python picamara module application for a Raspberry PI computer. A RPI camera
 module must be attached. It is designed for Long Duration Night (lowlight) Time Lapse and/or Motion Detection.  Twilight transitions are auto detected based on a camera light threshold setting, so a clock is not required. Customization settings are saved in a config.py file.
 
 I mainly use pi-timolo for local and remote (3000 km away) headless security cameras and managing configuration and media uploads to a remote storage service. This avoids having to use a 3rd party connection solutions since my remote camera(s) are on a private RV park network where SSH and other solutions won't work. I also sync images to my google drive using rclone that can access many remote storage services. It is also handy for timelapse and web cam tasks.  There are plugins to overlay specialized usage tasks over the config.py settings.
