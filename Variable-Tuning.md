@@ -6,7 +6,7 @@ Edit Variables to customize Operation and Performance
 * [Tuning to Reduce Motion Tracking False Positives](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-to-reduce-motion-tracking-false-positives)
 * [Motion Tracking Versus Motion Detection](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-detection-versus-motion-tracking)
 * [Actions When Motion Detected and Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#actions-when-motion-detected-or-motion-tracking-triggered)
-* [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
+    * [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
 
 
 ## Editing Variables
