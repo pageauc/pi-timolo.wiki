@@ -7,8 +7,14 @@ The [config.py](https://github.com/pageauc/pi-timolo/blob/master/source/config.p
 
 Use nano editor to modify any pi-timolo.py script settings per comments then ***ctrl-x y*** to save changes and exit
 
-You can also implement plugins to overlay specific variables to override the config.py ones. For more detail see [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
+### Tuning config.py Settings
+The most common config.py settings to change will be flipping or rotating the camera image, Changing camera mode(s) such as motion, timelapse, dashcam, text overlay settings, For more detail see [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 
+### Change config.py using Plugins
+You can also [implement plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) to overlay specific variables and override the config.py ones. This allows creating configurations for specific tasks.  There are a number of pre-configured plugins to choose from.  
+
+### Change config.py Remotely
+Config.py settings can also be managed from a remote storage service directory that is
 [How to Setup config.py for Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
 
 [How to Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
