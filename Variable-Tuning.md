@@ -10,7 +10,7 @@ Edit Variables to customize Operation and Performance
     * [Motion Video Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-video-mode)
     * [Motion Time Lapse Sequence Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-time-lapse-sequence-mode)
     * [Motion Quick Image from Video Stream Mode (minimal delay)](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-quick-Image-from-video-stream-mode-minimal-delay)
-    * [Force image if No Motion for Specified Time Period](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#force-image-if-no-motion-for-specified-time-period)
+    * [Force Image if No Motion for Specified Time Period](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#force-image-if-no-motion-for-specified-time-period)
     * [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
 
 
