@@ -9,7 +9,7 @@ Edit Variables to customize Operation and Performance
     * [Motion Camera Full Image Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-camera-full-image-mode)
     * [Motion Video Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-video-mode)
     * [Motion Time Lapse Sequence Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-time-lapse-sequence-mode)
-    * [Motion Quick Image from Video Stream Mode (minimal delay)](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-quick-image-from-video-stream-mode-minimal-delay)
+    * [Motion Quick Image from Video Stream Mode (minimal delay)](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-quick-Image-from-video-stream-mode-minimal-delay)
     * [Force image if No Motion for Specified Time Period](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#force-image-if-no-motion-for-specified-time-period)
     * [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
 
@@ -179,7 +179,7 @@ If motionTrackQuickPic is set to True a video frame image is saved. Note motionT
 
 Otherwise you can just take a [normal Motion Camera Full Image](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-camera-full-image-mode ) after a few seconds delay to switch from video stream to camera still mode.  Delay will be longer for low light conditions.  
 
-### Force image if No Motion for Specified Time Period
+### Force Image if No Motion for Specified Time Period
 You can also specify what to do if there is No motion for a specified period of time eg take a picture anyway if there has been no motion for an hour or specified number of seconds. Zero will disable this feature (pi-timolo ver 7.9 or greater).
 
     motionForce = 3600
