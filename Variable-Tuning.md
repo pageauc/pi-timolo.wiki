@@ -6,6 +6,11 @@ Edit Variables to customize Operation and Performance
 * [Tuning to Reduce Motion Tracking False Positives](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-to-reduce-motion-tracking-false-positives)
 * [Motion Tracking Versus Motion Detection](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-detection-versus-motion-tracking)
 * [Actions When Motion Detected and Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#actions-when-motion-detected-or-motion-tracking-triggered)
+    * [Motion Camera Full Image Mode]()
+    * [Motion Video Mode]()
+    * [Motion Time Lapse Sequence Mode]()
+    * [Motion Quick Image from Video Stream Mode (minimal delay)]()
+    * [Force image if No Motion for Specified Time Period]()
     * [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
 
 
@@ -181,7 +186,7 @@ You can also specify what to do if there is No motion for a specified period of 
 
 Sometimes I set my camera with a motionForce = 300 so it forces an image every 5 minutes that can act as an easy way to get regular updates when in motion mode only.  This will take an image immediately if motion tracking is activated, at which time the 300 second motionForce wait will restart.
 
-## Video Repeat Dash Cam Mode
+### Video Repeat Dash Cam Mode
 You can put the camera into a Dash Cam video Repeat mode where video is taken continuously.  You can specify the duration of each video segment. When video Repeat mode is enabled, it will suppress Motion and/or Time lapse modes  
 
     videoRepeatOn = True
