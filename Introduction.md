@@ -1,4 +1,4 @@
-### Program Description
+## Program Description
 
 pi-timolo.py is a python2 picamara module application for a Raspberry PI computer. A RPI camera
 module must be attached. It is designed for Long Duration Night (lowlight) Time Lapse and/or Motion Detection.  Twilight transitions are auto detected based on a camera light threshold setting, so a clock is not required. Customization settings are saved in a config.py file.
@@ -18,7 +18,7 @@ Here are some motion and time lapse sample YouTube videos
 
 https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
 
-### Program Features
+## Program Features
 
 - Includes pi-timolo-install.sh script for Easy [install/upgrade of pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
 - pi-timolo.py can run Time lapse and motion tracking together or separately plus other video features like dashcam mode and motion quick timelapse.
@@ -44,7 +44,7 @@ https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0
  
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
 
-### File Management
+## File Management
 You may want to consider using a console file manager like Midnight Commander.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
 
     sudo apt-get -y install mc
@@ -52,7 +52,7 @@ You may want to consider using a console file manager like Midnight Commander.  
 
 use the function keys for bottom options and/or mouse for selecting files and top/bottom menu options.  type exit or press F10 key to exit.
   
-### Background History
+## Background History
 I have been working on a headless internet capable security camera using two types of
 security camera cases. One is a small fake plastic security cam case
 from Amazon.  Model A or B fits inside with wifi only.
@@ -81,7 +81,7 @@ To automate the camera operation, I have setup pi-timolo.py to run from
 a /etc/init.d/pi-timolo.sh bash script by copying /etc/init.d/skeleton file
 to pi-timolo.sh script (sample included).
 
-### Alternative Security Camera solutions
+## Alternative Security Camera solutions
 If you are looking for a good web based RPI camera interactive interface, I would
 highly recommend application links below.  They are relatively easy to install
 and work well. But I still prefer pi-timolo for remote headless camera situations since I can
@@ -92,6 +92,5 @@ The web interface below can sometimes be a little finicky and do not allow
 concurrent motion and time lapse as far as I can tell. for more details see [RPI-Cam-Web-Interface](http://elinux.org/RPi-Cam-Web-Interface)
 ##### MotionPie
 MotionPie is run from a customized SD card image. For more details see 
-[MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki) and
-[MotionPie github repo](https://github.com/ccrisan/motionpie)  
+[MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki) and [MotionPie github repo](https://github.com/ccrisan/motionpie)  
 
