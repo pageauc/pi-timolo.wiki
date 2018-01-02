@@ -16,12 +16,8 @@ order for the camera to optionally sync unattended with your google drive.
 Once installed an internet connection is not required to run pi-timolo. Note if you use sync.sh an internet connection will be required to upload files to your google drive.
 
 ## Python 3 Support
-pi-timolo release 9.x should now be compatible with python3 but will require opencv3 installed for python3.
-
-## opencv3 is Required
-If you plan to run pi-timolo.py under python3 you will need to have opencv installed for python3.
-For more information about compiling and installing python3 opencv3 support see my GitHub repo   
-here https://github.com/pageauc/opencv3-setup
+PI-TIMOLO release 9.x is now be compatible with python3 but will require opencv3 installed for python3.
+Opencv3 is Required If you plan to run ***pi-timolo.py*** with python3. For detailed information about compiling and installing python3 Opencv3 support see my GitHub [Opencv3 Setup project](https://github.com/pageauc/opencv3-setup)
 
 ## Optional pyexiv2 Support
 pyexiv2 support is required to copy EXIF camera data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF data will be lost if writing text to images. You can built the python3 pyexiv2 library support per the following instructions below.  For more information see https://github.com/mcmclx/py3exiv2
@@ -37,8 +33,7 @@ pyexiv2 support is required to copy EXIF camera data when writing text to images
     ./build.sh
     sudo ./build.sh -i
 
-/usr/lib/python3/dist-packages/libexiv2python.so should be installed and you should be able to import pyexiv2 in python3.
-pi-timolo will automatically use this library if available 
+***/usr/lib/python3/dist-packages/libexiv2python.so*** should be installed and you should be able to ***import pyexiv2*** in python3. pi-timolo will automatically use this library if available 
 
 ## Miscellaneous
 I have written the pi-timolo python script and bash sync scripts to make it
