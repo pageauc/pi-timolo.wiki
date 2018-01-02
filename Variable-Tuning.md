@@ -2,8 +2,8 @@ Edit Variables to customize Operation and Performance
 * [Variable Editing](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#editing-variables)
 * [Tuning for Day and Night Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-for-day-night-settings-motion-and-timelapse)
 * [Tuning for Low Light Images](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-for-low-light-images)
-* [Tuning to Reduce Motion Tracking False Positives](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-to-reduce-motion-tracking-false-positives)
 * [Image Quality Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#image-quality-settings)
+* [Tuning to Reduce Motion Tracking False Positives](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-to-reduce-motion-tracking-false-positives)
 * [Motion Tracking Versus Motion Detection](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#motion-detection-versus-motion-tracking)
 * [Actions When Motion Detected and Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#actions-when-motion-detected-or-motion-tracking-triggered)
 * [Video Repeat Dash Cam Mode](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#video-repeat-dash-cam-mode)
@@ -56,24 +56,7 @@ Once the camera is below the capability of automatic adjustment the thresholds f
     nightMaxISO  = 800          # default= 800 Night ISO setting for Long Exposure below nightThreshold
     nightDarkAdjust = 4.7       # default= 4.7 Factor to fine tune nightDarkThreshold brightness (lower is brighter)
 
-## Tuning to Reduce Motion Tracking False Positives
-
-If pi-timolo is getting triggered regularly by two or more moving objects (eg trees near each other), You may be able to reduce this by tuning several variables.
-
-### Adjust config.py Variable motionTrackMinArea
-If you know the appoximate contour size you are interested in, like really big things, then you can just set the motionTrackMinArea to a sqpx size just below the object size you are interested in. Use verbose mode and log to file to allow viewing events.  By default value is pretty small 
-
-    motionTrackMinArea = 100
-
-Increasing this value would eliminate any smaller sqpx contours that may be triggering a motion event.  I would try increasing this slowly until you see an improvement. I set this low because I wanted to catch people farther away (smaller)
-
-### Adjust config.py Variable motionTrackTrigLen
-The config.py motionTrackTrigLen variable is the total distance in pixels a moving objects must travel in order to trigger a motion event. It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length.     
-One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two unrelated moving objects at the right distance away that can cause a false positive.  
-Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
-
 ## Image Quality Settings
-
 The default config.py motion track setting is
 
     motionTrackQuickPic=True 
@@ -91,6 +74,22 @@ Note You can also adjust default jpg image quality using the config.py image set
 20 is the default camera quality and should be OK.
 
 ***Please Note:*** The original pi-timolo.py was converted to use opencv motion tracking instead of motion detection since it greatly reduces false positives and also allows capturing a quickpic frame image from the motion track stream.
+
+## Tuning to Reduce Motion Tracking False Positives
+
+If pi-timolo is getting triggered regularly by two or more moving objects (eg trees near each other), You may be able to reduce this by tuning several variables.
+
+### Adjust config.py Variable motionTrackMinArea
+If you know the appoximate contour size you are interested in, like really big things, then you can just set the motionTrackMinArea to a sqpx size just below the object size you are interested in. Use verbose mode and log to file to allow viewing events.  By default value is pretty small 
+
+    motionTrackMinArea = 100
+
+Increasing this value would eliminate any smaller sqpx contours that may be triggering a motion event.  I would try increasing this slowly until you see an improvement. I set this low because I wanted to catch people farther away (smaller)
+
+### Adjust config.py Variable motionTrackTrigLen
+The config.py motionTrackTrigLen variable is the total distance in pixels a moving objects must travel in order to trigger a motion event. It has to be short enough to capture far away objects (if that is what you want) or increase length to trigger only when an object moves a longer pixel length.     
+One object moving (above the motionTrackMinArea) back and forth below this trig len value will not trigger motion but will start the track and then time out. Unfortunately there can be two unrelated moving objects at the right distance away that can cause a false positive.  
+Try adjusting value up or down incrementally to see if this reduces false positives. Smaller can often improve the situation if the two moving objects are relatively far away from each other.
 
 ### Change pi-timolo.py Algorithm for TRACK_TRIG_LEN_MAX
 This is an internal pi-timolo.py variable.  This variable is currently set for 1/2 screen height. This variable formula can be found at approx line 117 in the pi-timolo.py file.  It is a pixel length that is half the camera height (an arbitrary setting on my part) per formula.
