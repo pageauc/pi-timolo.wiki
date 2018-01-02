@@ -13,7 +13,7 @@ The [***config.py***](https://github.com/pageauc/pi-timolo/blob/master/source/co
 
 Use nano editor to modify any pi-timolo.py script settings [per comments](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) then ***ctrl-x y*** to save changes and exit.
 
-If settings get really messed up and you want to return to a stock configuration you can rename or delete the existing config.py and run ./pi-timolo.py and a new version will be automatically downloaded if there is an internet connection. or download one manually per commands.
+If settings get really messed up and you want to return to a stock configuration you can rename or delete the existing config.py and run ***./pi-timolo.py*** and a new version will automatically be downloaded if there is an internet connection. You can also download a new config.py manually per commands below.
 
     cd ~/pi-timolo
     cp config.py config.py.bak
