@@ -23,26 +23,6 @@ camera module mounting position in the fake security camera case.
 Review the various config.py settings and edit as desired.
 use ctrl-x to save file and exit nano editor.
 
-## Image Quality Settings
-
-The default config.py motion track setting is
-
-    motionTrackQuickPic=True 
-
-that uses a stream image since it is much faster. If you want better quality motion images, then set
-
-    motionTrackQuickPic=False 
- 
-This will stop the motion track stream and save a pi-camera image. There will be a several second delay for the pi-camera to switch between stream mode and image mode. This will take a much better image.
-
-Note You can also adjust default jpg image quality using the config.py image setting
-
-    imageJpegQuality = 20      # default = 20  Valid jpg encoder quality values 1(high) - 40(low)
-
-20 is the default camera quality and should be OK.
-
-***Please Note:*** The original pi-timolo.py was converted to use opencv motion tracking instead of motion detection since it greatly reduces false positives and also allows capturing a quickpic frame image from the motion track stream.
-
 [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 
 [How to Setup config.py for Remote Configuration](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
