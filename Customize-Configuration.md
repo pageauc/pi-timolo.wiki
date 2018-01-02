@@ -6,7 +6,7 @@ How to Manage Settings
 
 ## Editing config.py
 
-The [config.py](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) File stores pi-timolo.py configuration settings.  At run time config.py variables are imported into pi-timolo.py. Use nano editor to customize settings.
+The [***config.py***](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) File stores pi-timolo.py configuration settings.  At run time config.py variables are imported into pi-timolo.py. Use nano editor to customize settings.
 
     cd ~/pi-timolo.py
     nano config.py
