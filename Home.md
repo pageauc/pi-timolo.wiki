@@ -3,7 +3,7 @@
 ### More Details at [Github Repo](https://github.com/pageauc/pi-timolo) and [YouTube Videos](https://www.youtube.com/playlist?list=PLLXJw_uJtQLa11A4qjVpn2D2T0pgfaSG0)
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)    
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
-* [How To Install or Upgrade pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
+* [How To Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 * [Basic Troubleshooting]( https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)      
 * [How To Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
