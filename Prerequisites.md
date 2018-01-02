@@ -1,3 +1,10 @@
+* [Hardware](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#hardware)
+* [User Skill Level](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#user-skill-level)
+* [Internet Connection](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#internet-connection)
+* [Python 3 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#python-3-support)
+* [Optional pyexiv2 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#optional-pyexiv2-support)
+* [Miscellaneous](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#miscellaneous)
+
 ## Hardware
 The following hardware is required to run PI-TIMOLO
 * Raspberry Pi Computer - You must have a raspberry pi model A, A+, B, B+, B-2 or 3 with a recemt Raspbian build but will run on earlier versions.  
