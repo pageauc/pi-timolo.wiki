@@ -14,7 +14,7 @@ This wiki assumes the user knows how to
 The ***pi-timolo-install.sh*** setup, rclone and sync.sh require an operational internet connection via wifi
 or wired connection. Wifi needs to be setup to work on boot with no desktop in
 order for the camera to optionally sync unattended with your google drive.  
-Once installed an internet connection is not required to run pi-timolo. Note if you use sync.sh an internet connection will be required to upload files to your google drive.
+Once installed an internet connection is not required to run pi-timolo. Note if you use rclone syncing, an internet connection will be required to upload files to your rclone remote storage drive name.
 
 ## Python 3 Support
 PI-TIMOLO release 9.x is now be compatible with python3 but will require opencv3 installed for python3.
