@@ -11,7 +11,15 @@ The [***config.py***](https://github.com/pageauc/pi-timolo/blob/master/source/co
     cd ~/pi-timolo.py
     nano config.py
 
-Use nano editor to modify any pi-timolo.py script settings per comments then ***ctrl-x y*** to save changes and exit
+Use nano editor to modify any pi-timolo.py script settings [per comments](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) then ***ctrl-x y*** to save changes and exit.
+
+If settings get really messed up and you want to return to a stock configuration you can rename or delete the existing config.py and run ./pi-timolo.py and a new version will be automatically downloaded if there is an internet connection. or download one manually per commands.
+
+    cd ~/pi-timolo
+    cp config.py config.py.bak
+    wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py
+
+This will download a new copy of config.py from the GitHub repo.
 
 ## Tuning config.py Settings
 The most common config.py settings to change will be flipping or rotating the camera image, Changing camera mode(s) such as motion, timelapse, dashcam, text overlay settings, For more detail see [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
