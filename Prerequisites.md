@@ -1,4 +1,5 @@
 ## Hardware
+The following hardware is required to run PI-TIMOLO
 * Raspberry Pi Computer - You must have a raspberry pi model A, A+, B, B+, B-2 or 3 with a recemt Raspbian build but will run on earlier versions.  
 * Raspberry Pi Camera Module Ver 1 or 2You must have a pi camera module installed and working. There are several tutorials
 showing [how to install and setup the pi camera module[(https://www.raspberrypi.org/documentation/usage/camera/).  
