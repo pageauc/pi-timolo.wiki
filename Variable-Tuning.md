@@ -1,4 +1,4 @@
-Edit Variables to customize Operation
+Edit Variables to customize Operation and Performance
 * [Variable Editing](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#editing-variables)
 * [Tuning for Day and Night Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-for-day-night-settings-motion-and-timelapse)
 * [Tuning for Low Light Images](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning#tuning-for-low-light-images)
