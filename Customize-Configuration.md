@@ -1,8 +1,8 @@
 How to Manage Settings
-* [Editing config.py]()
-* [Tuning config.py Settings]()
-* [Change config.py using Plugins]()
-* [Change config.py Remotely]()
+* [Editing config.py](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration#editing-configpy)
+* [Tuning config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration#tuning-configpy-settings)
+* [Change config.py using Plugins](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration#change-configpy-using-plugins)
+* [Change config.py Remotely](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration#change-configpy-remotely)
 
 ## Editing config.py
 
