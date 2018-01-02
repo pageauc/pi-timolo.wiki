@@ -87,10 +87,10 @@ highly recommend application links below.  They are relatively easy to install
 and work well. But I still prefer pi-timolo for remote headless camera situations since I can
 upload to my google drive and run timelapse and motion simultaneously. 
 
-##### RPI-Cam-Web-Interface
+### RPI-Cam-Web-Interface
 The web interface below can sometimes be a little finicky and do not allow
 concurrent motion and time lapse as far as I can tell. for more details see [RPI-Cam-Web-Interface](http://elinux.org/RPi-Cam-Web-Interface)
-##### MotionPie
+### MotionPie
 MotionPie is run from a customized SD card image. For more details see 
 [MotionPie Wiki](https://github.com/ccrisan/motionPie/wiki) and [MotionPie github repo](https://github.com/ccrisan/motionpie)  
 
