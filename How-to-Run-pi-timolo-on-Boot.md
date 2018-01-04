@@ -21,8 +21,8 @@ To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
     
 In nano add the following command to the rc.local file just before the exit 0 command.  This will launch pi-timolo and the webserver in the background running under the pi user (not root).  Note the webserver startup is optional.
 
-    su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1 &"
-    su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1 &"
+    su pi -c "/home/pi/pi-timolo/pi-timolo.sh start"
+    su pi -c "/home/pi/pi-timolo/webserver.sh start"
    
 ctrl-x y to save and exit nano editor
 
@@ -38,7 +38,7 @@ Login and check if pi-timolo.sh and or webserver is running or verify they are r
     ps -ef | grep python | grep -v grep  # Full List all python tasks
 
 ## How To Control Operation From crontab
-Sometimes you want to only run during specific days or time periods. You can setup crontab entries to perform simple or complex scheduling of pi-timolo tasks.
+Sometimes you want to only run during specific days or time periods. You can setup crontab entries to perform simple or complex scheduling of pi-timolo tasks.  The ***crontab @reboot*** commands below are an alternative to using ***/etc/rc.local***  It is recommended that you Do Not use Both methods but sometimes you want to control all settings using one method so controlling autostart from crontab can simplify admin. 
 
 Control start/stop operation from a crontab entry. Open crontab per command below. 
 
@@ -46,8 +46,8 @@ Control start/stop operation from a crontab entry. Open crontab per command belo
 
 Then add these lines to the end of the file and press enter:
 
-    @reboot su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1 &"
-    @reboot su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1 &"
+    @reboot su pi -c "/home/pi/pi-timolo/pi-timolo.sh start"
+    @reboot su pi -c "/home/pi/pi-timolo/webserver.sh start"
 
 ## Manual Control
 To stop the pi-timolo and or webserver background task  You can use [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/Utilities) or use command line.
