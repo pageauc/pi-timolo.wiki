@@ -21,8 +21,8 @@ To auto launch pi-timolo.py on boot-up of raspberry pi perform the following
     
 In nano add the following command to the rc.local file just before the exit 0 command.  This will launch pi-timolo and the webserver in the background running under the pi user (not root).  Note the webserver startup is optional.
 
-    su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1"
-    su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1"
+    su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1 &"
+    su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1 &"
    
 ctrl-x y to save and exit nano editor
 
@@ -46,8 +46,8 @@ Control start/stop operation from a crontab entry. Open crontab per command belo
 
 Then add these lines to the end of the file and press enter:
 
-    @reboot su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1"
-    @reboot su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1"
+    @reboot su pi -c "/home/pi/pi-timolo/pi-timolo.sh start > /dev/null 2>&1 &"
+    @reboot su pi -c "/home/pi/pi-timolo/webserver.sh start > /dev/null 2>&1 &"
 
 ## Manual Control
 To stop the pi-timolo and or webserver background task  You can use [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/Utilities) or use command line.
