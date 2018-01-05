@@ -77,11 +77,11 @@ To reduce video file sizes you can also reduce the video resolution by editing t
     imageHeight = 480         # Full Size Image Height in px default=768 
 
 ## Using Video Plugins
-Also there are now several video [***plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) that make it easier to implement. 
+There are several video [***plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) that make it easier to implement a specialized video task. 
 
-* ***strmvid*** plugin is motion triggered and designed for upload to rclone storage name.  
-* ***secvid*** plugin is motion triggered and will take HD videos that are more suited for local records.  T
-* ***dashcam** will take a continuous series of videos
+* [***strmvid***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#strmvid---take-small-video-suitable-for-rclone-sync) plugin is motion triggered and designed for upload to rclone storage name.  
+* [***secvid***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secvid---takes-a-short-hd-video-on-motion-tracking-event) plugin is motion triggered and will take HD videos that are more suited for local records.  T
+* [***dashcam**](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#dashcam---takes-continuous-series-of-videos) will take a continuous series of videos.  This can be handy for vehicle or wildlife projects
 
 For more details see Wiki [***How to Use Plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 
