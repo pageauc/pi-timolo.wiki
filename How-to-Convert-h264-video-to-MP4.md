@@ -38,7 +38,7 @@ Then add a line per sample below to execute convid.sh join once a day at 10pm as
 It is recommended you test the script before adding a crontab entry.
 
 ## How To Edit convid.sh Settings
-Use nano to edit the video.conf settings for convid.sh script variables to suit per github code here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
+Use nano to edit the [***video.conf***](https://github.com/pageauc/pi-timolo/blob/master/source/video.conf) settings for convid.sh script variables to suit. For more detail See [convid.sh GitHub Code](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
     cd ~/pi-timolo
     nano video.conf
