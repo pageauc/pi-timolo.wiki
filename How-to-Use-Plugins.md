@@ -135,6 +135,19 @@ to still camera mode.  This may cause faster motions to be missed.
 This configuration is suitable for a local security camera or a project
 to capture high quality images of slower moving objects. 
 
+### strmvid - Take Small Video Suitable for rclone sync
+This plugin will monitor camera view using motion tracking.
+When motion tracking is triggered, the camera will take a short video
+for motionVideoTimer seconds then stop and monitor for the next
+motion tracking event.
+
+This plugin takes a small 640x480 resolution videos at 10 fps
+The Small video size makes it suitable for rclone sync to a remote storage name
+Takes numbered videos in a circular number sequence to display only
+recent motion video activity with minimal history.  Reduced size
+reduces upload bandwidth and storage space on remote storage name.
+Add crontab for rclone-strmvid.sh to regularly update videos on remote storage name
+
 ### secvid - Takes a short HD Video on Motion Tracking Event
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a short video
