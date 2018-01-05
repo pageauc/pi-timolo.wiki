@@ -147,7 +147,7 @@ The Small video size makes it suitable for rclone sync to a remote storage name
 Takes numbered videos in a circular number sequence to display only
 recent motion video activity with minimal history.  Reduced size
 reduces upload bandwidth and storage space on remote storage name.
-Add crontab for rclone-strmvid.sh to regularly update videos on remote storage name
+Add crontab for [***rclone-video.sh***](https://github.com/pageauc/pi-timolo/blob/master/source/rclone-videos.sh) to regularly update videos on remote storage name.
 
 ### secvid - Takes a short HD Video on Motion Tracking Event
 This plugin will monitor camera view using motion tracking.
