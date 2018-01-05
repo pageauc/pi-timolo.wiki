@@ -3,6 +3,7 @@ Join MP4 Files or Convert h264 video to MP4
 * [How to Run convid.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-run-convidsh)
 * [How To Edit video.conf convid.sh Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-edit-convidsh-settings)
 * [How to Turn on Video Mode in pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-turn-on-video-mode-in-pi-timolo)
+* [Using Video Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#using-video-plugins)
 * [webserver Setting to Sort Videos by filename](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#webserver-setting-to-sort-videos-by-filename)
 * [Convert h264 files to MP4 format](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#convert-h264-files-to-mp4-format)
 * [How to Automate joining of MP4 Videos](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4#how-to-automate-joining-of-mp4-videos)
