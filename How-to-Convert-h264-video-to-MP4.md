@@ -79,10 +79,10 @@ To reduce video file sizes you can also reduce the video resolution by editing t
 ## Using Video Plugins
 There are several video [***plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) that make it easier to implement a specialized video task. 
 
-* [***strmvid***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#strmvid---take-small-video-suitable-for-rclone-sync) On Motion takes 640x480 video at 10fps. Designed for efficient upload to rclone storage name. Add ***rclone-video.sh*** to sync to remote service.  
+* [***strmvid***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#strmvid---take-small-video-suitable-for-rclone-sync) On Motion take 640x480 video at 10fps. Designed for efficient upload to rclone storage name. Add ***rclone-video.sh*** to sync to remote service.  
 * [***secvid***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secvid---takes-a-short-hd-video-on-motion-tracking-event) plugin is motion triggered and will take HD videos that are more suited for local records.  T
 * [***dashcam***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#dashcam---takes-continuous-series-of-videos) will take a continuous series of HD videos.  This can be handy for vehicle or wildlife projects
-* [***slowmo***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#slowmo----take-slow-motion-video-on-motion-tracking-event) On Motion Takes 640x480 video taken at 90fps that will produce a slow motion video at 30fps
+* [***slowmo***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#slowmo----take-slow-motion-video-on-motion-tracking-event) On Motion Take 640x480 video at 90fps that will produce a slow motion video at 30fps
 
 For more details see Wiki [***How to Use Plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 
