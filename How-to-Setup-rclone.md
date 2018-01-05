@@ -7,11 +7,11 @@
 
 ***NOTICE :***  Rclone is now the current pi-timolo default installed by ***pi-timolo-install.sh*** and is at ***/usr/bin/rclone***. If a previous ***/usr/local/bin/gdrive*** File Exists, it Will Remain. If rclone is Not already installed upgrade pi-timolo per [pi-timolo-install.sh script](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade). You can also install rclone separately per these [Rclone Install Instructions](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh).  If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
 
-### Introduction
+## Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
  https://rclone.org/ and/or https://github.com/ncw/rclone
     
-### How to Configure a Remote Storage Service
+## How to Configure a Remote Storage Service
 To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one. The example below is for setting up a google drive. For other remote services see [listings for other services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services)
 
 ***Example Steps for Google Drive***    
@@ -32,7 +32,7 @@ To configure one rclone remote storage service on a raspberry pi computer follow
 * At **team drive?** prompt Select n if the drive is not part of a team   
 * Review and accept settings when prompted.  
  
-#### Install Details for Other Remote Storage Services
+### Install Details for Other Remote Storage Services
 * [Google Drive](https://rclone.org/drive/)     
 * [Drop Box](https://rclone.org/dropbox/)  
 * [Amazon Drive](https://rclone.org/amazonclouddrive/)  
@@ -43,7 +43,7 @@ To configure one rclone remote storage service on a raspberry pi computer follow
 
 For a Full listing Select ***Storage Systems*** pull down menu at [top of rclone.org Home Page](https://rclone.org/).
 
-### How to Test rclone
+## How to Test rclone
 To test connection to remote service. Execute the following command where ***gdmedia:*** is the name you gave your remote storage service. After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
 
 List configured remote storage services
@@ -68,7 +68,7 @@ To remote service name gdmedia: and media/motion folder
 
 ***IMPORTANT :*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
-### Sample rclone Scripts
+## Sample rclone Scripts
 Several sample ***rclone-*** sync scripts have been provided with the filename prefix rclone- and .sh extension.  You use or copy one of these files and edit for your needs. Refer to rclone --help for command parameters. 
 
     rclone --help
@@ -89,7 +89,7 @@ Edit the variables as desired then ***ctrl-x y*** to save and exit nano
 You can also use menubox.sh to select and edit an existing rclone- sync script and use
 nano to customize and save it to a new filename.  You can also test execution of the script from menubox.sh
 
-### How to Automate rclone
+## How to Automate rclone
 
 To avoid multiple instances of rclone running, a small batch file called rclone-sync.sh will only allow one instance to run. Run commands below to edit the rclone-sync.sh script variables.
 
@@ -119,10 +119,10 @@ Example entries to crontab per below. If using nano ctrl-x y to save changes and
 
 You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
 
-### How to Install rclone (if Not already installed by pi-timolo-install.sh)
+## How to Install rclone (if Not already installed by pi-timolo-install.sh)
 Rclone is installed with the **pi-timolo-install.sh** script. rclone is installed at ***/usr/bin/rclone***. If for some reason you want to run rclone-install.sh separately use the Quick Install curl script per below.
 
-#### Quick Install (if not already installed by pi-timolo-install.sh)
+### Quick Install (if not already installed by pi-timolo-install.sh)
 Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
 Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
@@ -130,12 +130,12 @@ Step 2 On RPI putty SSH or terminal session right click, select paste then Enter
 
 This will download latest rclone version and install in ***/usr/bin/rclone***
 
-#### Manual Install   
+### Manual Install   
 You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
 
     wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
     chmod +x rclone-install.sh
     ./rclone-install.sh
 
-#### Upgrade
+### Upgrade
 To upgrade/repair Rclone simply rerun the [Quick Install curl script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install-if-not-already-installed-by-pi-timolo-installsh) above, Run the [***pi-timolo-install.sh*** curl command](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or manual install.  You can also upgrade pi-timolo from ***menubox.sh*** UPGRADE Main Menu pick.  
