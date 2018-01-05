@@ -7,6 +7,7 @@
   * [secfast](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secfast---takes-fast-video-stream-image-on-motion-tracking-event)  
   * [secQTL](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secqtl---security-camera-with-quick-timelapse-on-motion-track-event)
   * [secstill](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secstill---high-quality-image-taken-on-motion-track-event)
+  * [strmvid](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#strmvid---take-small-video-suitable-for-rclone-sync)
   * [secvid](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#secvid---takes-a-short-hd-video-on-motion-tracking-event)
   * [dashcam](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#dashcam---takes-continuous-series-of-videos)
   * [slowmo](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#slowmo----take-slow-motion-video-on-motion-tracking-event)
