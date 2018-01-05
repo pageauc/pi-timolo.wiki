@@ -38,27 +38,14 @@ Then add a line per sample below to execute convid.sh join once a day at 10pm as
 It is recommended you test the script before adding a crontab entry.
 
 ## How To Edit convid.sh Settings
-Use nano to edit the convid.sh script variables to suit per github code here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
+Use nano to edit the video.conf settings for convid.sh script variables to suit per github code here [convid.sh](https://github.com/pageauc/pi-timolo/blob/master/source/convid.sh)
 
     cd ~/pi-timolo
-    nano convid.sh
+    nano video.conf
 
-Use nano to edit convid.sh variables below as required then ctrl-x y to save and exit nano
+Use nano to edit [***video.conf variables***](https://github.com/pageauc/pi-timolo/blob/master/source/video.conf) for convid.sh per comments then ***ctrl-x y*** to save and exit nano
 
-    # H264 Conversion Variable Settings
-    #----------------------------------
-    source_h264=/home/pi/pi-timolo/motion/*h264  # Path and file type of source files to convert
-    del_h264=true     # delete=true rename=false
-
-    # MP4 Join Variables Settings
-    #----------------------------
-    max_joins=12   # Number of videos to join before starting New Join
-    source_mp4="/home/pi/pi-timolo/motion" 
-    dest_mp4=/home/pi/pi-timolo/videos
-    video_prefix=convid  # Prefix of output join file
-    command_to_run='/usr/bin/MP4Box -add '  # Command for converting video format
-
-You can also choose to rename or delete h264 files after processing by setting the del_h264 boolean variable to true or false per code comments.  It is recommended you leave default delete option in order to save space.  The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
+You can also choose to rename or delete h264 files after processing by setting the ***mp4_del_h264*** boolean variable to true or false per code comments. The mp4 files can be easily viewed using webserver.sh on the RPI and chrome browser (tested) on a local network computer.  Other browsers may allow directly viewing mp4 files as well. 
 
 The convid.sh join variables set the maximum number of joins per larger output video plus source, destination, output file prefix, etc.  You should not touch the command_to_run variable
 
@@ -71,23 +58,31 @@ To enable pi-timolo motion video mode edit /home/pi/pi-timolo/config.py and chan
 Then edit/review the following variables.  ctrl-x y to save changes and exit nano editor
 
     motionVideoOn = True     # if True then video clip is taken rather than image
-    motionVideoTimer = 10    # Seconds of video recorded if Motion Detected default=10
+    motionVideoTimer = 30    # Seconds of video recorded if Motion Detected default=10
     motionNumOn = False      # True=On (filenames by sequenced Number) otherwise date/time used for filenames
 
-It is highly recommended that you keep the motionVideoTimer setting a short duration Eg 5 to 20 seconds.  This will reduce browser download time and also save disk space. Normally when there motion is detected, more than one video will be generated.  Motion detection is disabled while video is being recorded so setting a short duration enables motion detection faster. 
+It is recommended that you keep the ***motionVideoTimer*** setting to a short duration Eg 5 to 30 seconds.  This will reduce browser download time and also save disk space. Normally when motion is detected, more than one video will be generated.  Motion detection is disabled while video is being recorded so setting a short duration enables return to motion detection faster. 
 
 motionNumOn setting can create filenames with a date/time creation stamp as part of the video name. 
 
-If you want a date time stamp annotated directly on the video stream set showDateOnImage to True.  The font size can be controlled with the showTextFontSize variable. Default is at top middle with black text on a white background.  To change colors you will need to directly edit the pi-timolo.py script in the takeVideo function.
+If you want a date time stamp annotated directly on the video stream set config.py ***showDateOnImage = True***.  The font size can be controlled with the ***showTextFontSize*** variable. Default is at top middle with black text on a white background.  To change colors you will need to directly edit the pi-timolo.py script in the takeVideo function.
 
     showDateOnImage = True     # Set to False for No display of date/time on image default= True
     showTextFontSize = 20      # Size of image Font in pixel height
-
 
 To reduce video file sizes you can also reduce the video resolution by editing the following config.py settings (this is web cam resolution)  You may need to adjust larger for better resolution.
 
     imageWidth = 640          # Full Size Image Width in px  default=1024
     imageHeight = 480         # Full Size Image Height in px default=768 
+
+## Using Video Plugins
+Also there are now several video [***plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) that make it easier to implement. 
+
+* ***strmvid*** plugin is motion triggered and designed for upload to rclone storage name.  
+* ***secvid*** plugin is motion triggered and will take HD videos that are more suited for local records.  T
+* ***dashcam** will take a continuous series of videos
+
+For more details see Wiki [***How to Use Plugins***](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 
 ## webserver setting to sort Videos by filename
 use nano to edit webserver.py and change the variable below
