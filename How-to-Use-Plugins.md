@@ -140,9 +140,10 @@ to capture high quality images of slower moving objects.
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a short video
 for motionVideoTimer seconds then stop and monitor for the next
-motion tracking event.
+motion tracking event. There will be a small delay for the camera to
+changeover from motion tracking to video mode
 
-This plugin takes a small 640x480 resolution videos at 10 fps
+This plugin takes small 640x480 resolution videos at 10 fps.
 The Small video size makes it suitable for rclone sync to a remote storage name
 Takes numbered videos in a circular number sequence to display only
 recent motion video activity with minimal history.  Reduced size
