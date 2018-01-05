@@ -1,6 +1,6 @@
 makevideo.sh uses avconv to create timelapse videos from images
 * [How to Make a Video from Images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#how-to-make-a-video-from-images)
-* [Edit makevideo.conf Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#edit-makevideoconf-settings)
+* [Edit video.conf Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#edit-videoconf-settings)
 * [Copy Archive Video to a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#copy-archive-video-to-a-network-share)
 * [How to Automate makevideo.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#how-to-automate-makevideosh)
 
