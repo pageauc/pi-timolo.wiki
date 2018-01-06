@@ -59,7 +59,7 @@ if you wish to review install script prior to execution
     ./pi-timolo-install.sh
 
 ## Upgrade Selected Files
-You can upgrade selected pi-timolo files from the list below.  This assumes you have previously installed pi-timolo and just want to refresh a single file.   
+You can upgrade selected pi-timolo files from the list below.  This assumes you have previously installed pi-timolo and just want to refresh a single file. wget will not change file permissions.  
 
     cd ~/pi-timolo
 
