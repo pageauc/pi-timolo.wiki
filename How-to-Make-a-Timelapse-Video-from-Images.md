@@ -1,6 +1,7 @@
 makevideo.sh uses avconv to create timelapse videos from images
 * [How to Make a Video from Images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#how-to-make-a-video-from-images)
 * [Edit video.conf Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#edit-videoconf-settings)
+* [How to Run makevideo.sh]()
 * [Copy Archive Video to a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#copy-archive-video-to-a-network-share)
 * [How to Automate makevideo.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#how-to-automate-makevideosh)
 
@@ -19,6 +20,14 @@ Edit [video.conf Settings](https://github.com/pageauc/pi-timolo/blob/master/sour
 
 **IMPORTANT** - The variable ***tl_delete_source_files=true*** will delete source files (except the most recent) after encoding.  Per code comments use this option with Caution.   
 For Details see GitHub Code here [makevideo.sh](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh)
+
+## How to Run makevideo.sh
+To run makevideo.sh 
+
+    cd ~/pi-timolo.py
+    ./makevideo.sh
+
+This will use avconv to create a video from the images in the designated source folder. default is media/timelapse.
 
 ## Copy Archive Video to a Network Share
 To manage local device storage space, makevideo.sh has an option to copy/move the encoded video to a network share mount folder or alternatively a locally attached USB storage device eg thumb drive or external disk.  The specified folder must already exist. If it is a network share in must be mounted with read/write permissions per example below for window share setup with read/write permissions.
