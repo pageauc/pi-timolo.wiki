@@ -77,7 +77,7 @@ Copy selected an entry below and paste into SSH or Terminal session while in the
      wget -O config.py.new https://raw.github.com/pageauc/pi-timolo/master/source/config.py
      wget -O video.conf.new https://raw.github.com/pageauc/pi-timolo/master/source/video.conf
 
-It is recommended that you run [curl Quick Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) to get proper upgrade
+This is not a full list of files and does not include rclone samples, plugins and Others.  It is recommended that you run [curl Quick Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) to perform a proper upgrade
 
 ## Turn Off Camera LED
 The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
