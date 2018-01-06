@@ -1,6 +1,6 @@
 * [About Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#about-plugins)  
-* [Enable Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-enable-plugins)  
-* [Customize a Plugin](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-customize-a-plugin)
+* [How to Enable Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-enable-plugins)  
+* [How to Customize Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-customize-a-plugin)
 * [Download or Upgrade Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#how-to-download-plugins-from-github)  
 * [Description of Available Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins)
   * [shopcam](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#shopcam---take-a-series-of-timelapse-images-on-motion-tracking-event)
