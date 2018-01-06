@@ -59,7 +59,11 @@ if you wish to review install script prior to execution
     ./pi-timolo-install.sh
 
 ## Upgrade Selected Files
-You can update selected pi-timolo files from the list below.  Copy selected entry and paste into SSH or Terminal session in pi-timolo folder
+You can upgrade selected pi-timolo files from the list below.  This assumes you have previously installed pi-timolo and just want to refresh a single file.   
+
+    cd ~/pi-timolo
+
+Copy selected an entry below and paste into SSH or Terminal session while in the pi-timolo folder
 
      wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py
      wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
