@@ -48,7 +48,7 @@ For a Full listing Select ***Storage Systems*** pull down menu at [top of rclone
 
     rclone authorize "dropbox"
 
-A web page will open requesting authorization.  After you Allow Access on the web browser DropBox page, the command prompt window will have a long security string.  Clicked on the top left corner icon of command window then select Edit, Mark. Highlight the two lines of the security string and Enter to copy.  Paste result into a text editor and combine both lines of output into one line. Copy the security string and paste into RPI SSH session at the rclone prompt. Respond to rclone prompts and you should have access to your DropBox drive from the RPI.  T
+A DropBox web page will open requesting to Allow Rclone Access. After you Allow Access on the web browser DropBox page, the command prompt window will have a long security string.  Clicked on the top left corner icon of command window then select Edit, Mark. Highlight the two lines of the security string and Enter to copy.  Paste result into a text editor and combine both lines of output into one line. Copy the security string and paste into RPI SSH session at the rclone prompt. Respond to rclone prompts and you should have access to your DropBox drive from the RPI.  T
 
 ## How to Test rclone
 To test connection to remote service. Execute the following command where ***gdmedia:*** is the name you gave your remote storage service. After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
