@@ -57,6 +57,22 @@ if you wish to review install script prior to execution
     chmod +x pi-timolo-install.sh
     ./pi-timolo-install.sh
 
+## Upgrade Selected Files
+You can update selected pi-timolo files from the list below.  Copy selected entry and paste into SSH or Terminal session in pi-timolo folder
+
+     wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py
+     wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
+
+     wget -O menubox.sh https://raw.github.com/pageauc/pi-timolo/master/source/menubox.sh
+     wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
+     wget -O makevideo.sh https://raw.github.com/pageauc/pi-timolo/master/source/makevideo.sh
+     wget -O convid.sh https://raw.github.com/pageauc/pi-timolo/master/source/convid.sh
+
+     wget -O config.py.new https://raw.github.com/pageauc/pi-timolo/master/source/config.py
+     wget -O video.conf.new https://raw.github.com/pageauc/pi-timolo/master/source/video.conf
+
+It is recommended that you run [curl Quick Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) to get proper upgrade
+
 ## Turn Off Camera LED
 The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
 
