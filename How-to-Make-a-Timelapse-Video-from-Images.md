@@ -5,7 +5,7 @@ makevideo.sh uses avconv to create timelapse videos from images
 * [How to Automate makevideo.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images#how-to-automate-makevideosh)
 
 ## How to Make a Video from Images
-This creates a timelapse video from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering.  
+[***makevideo.sh***](https://github.com/pageauc/pi-timolo/blob/master/source/makevideo.sh) script creates a timelapse video from motion or timelapse images. avconv is used to create an mp4 or avi timelapse video from the source jpg files in source folder (default is /home/pi/pi-timolo/timelapse). A temporary working folder is created since avconv requires consecutively numbered filenames.  I often cull small images (very black or very white) so there will be gaps in the numbering.  The soft links created in the working folder are created with consecutive numbering thus eliminating the need for the source folder files to have consecutive numbering.  
 
 ## Edit video.conf Settings
 Use nano editor to change the makevideo.sh script variables per code comments. 
