@@ -37,6 +37,11 @@ Login and check if pi-timolo.sh and or webserver is running or verify they are r
     pgrep -f pi-timolo.py     # returns PID if running 
     ps -ef | grep python | grep -v grep  # Full List all python tasks
 
+or run menubox.sh to show status of pi-timolo.py and/or webserver.py
+
+   cd ~/pi-timolo
+   ./menubox.sh
+
 ## How To Control Operation From crontab
 Sometimes you want to only run during specific days or time periods. You can setup crontab entries to perform simple or complex scheduling of pi-timolo tasks.  The ***crontab @reboot*** commands below are an alternative to using ***/etc/rc.local***  It is recommended that you Do Not use Both methods but sometimes you want to control all settings using one method so controlling autostart from crontab can simplify admin. 
 
