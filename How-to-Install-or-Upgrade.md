@@ -6,7 +6,7 @@ Instructions for Easy curl or Manual Install
 * [Turn Off Camera LED](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#turn-off-camera-led)    
 * [Optional RPI Firmware Update](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional)  
 
-### Quick Install
+## Quick Install
 Will perform a ***New*** Install or ***Upgrade*** Existing Install. ***Note:*** Existing Configuration and plugin Files will Not be overwritten. Most recent config's will have ***.new*** extension to avoid loosing customization settings.
 
 ***Step 1*** Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
@@ -23,7 +23,7 @@ Command above will perform the following
 * Install rclone into **/usr/bin/rclone** if not already installed  
 * ***Note:*** You should run ***sudo apt-get update*** and ***sudo apt-get upgrade*** prior to install/upgrade since this is not longer included with the ***pi-timolo-install.sh*** script
 
-### Test Run pi-timolo
+## Test Run pi-timolo
 To Test Run pi-timolo and view logging perform the following commands.    
 
     cd ~/pi-timolo
@@ -39,7 +39,7 @@ ctrl-x y to Save changes, Then Test and review logging and images output for des
 
     ./pi-timolo.py
 
-### How To Upgrade
+## How To Upgrade
 To upgrade an existing pi-timolo installation you can
 
 * [Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) and select UPGRADE option from Main Menu ***Recommended***.  
@@ -49,7 +49,7 @@ To upgrade an existing pi-timolo installation you can
 ***Note*** An upgrade will Not overwrite existing configuration files. Latest GitHub configuration files will be copied with ***new*** in the filename.  If there are significant changes you will need to copy the newer configuration file and restore any customization settings.     
 To ***upgrade a plugin(s)*** delete/rename the desired plugin filename and run upgrade
 
-### Manual Install
+## Manual Install
 if you wish to review install script prior to execution
 
     cd ~
@@ -57,7 +57,7 @@ if you wish to review install script prior to execution
     chmod +x pi-timolo-install.sh
     ./pi-timolo-install.sh
 
-### Turn Off Camera LED
+## Turn Off Camera LED
 The default is for the Camera LED to be on when taking images.  To disable the camera LED you need to edit the /boot/config.txt file
 
     sudo nano /boot/config.txt
@@ -72,7 +72,7 @@ ctrl-x y to save change then reboot the Raspberry Pi for the change to take effe
 
 [How to Troubleshoot Basic Problems](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)
 
-### Update Firmware (optional)
+## Update Firmware (optional)
 
 ***IMPORTANT:***  The latest Raspbian versions should automatically update firmware as part of normal apt-get update and /or upgrade.  There may be situations where you may want to manually update firmware.
 
