@@ -37,7 +37,7 @@ Login and check if pi-timolo.sh and or webserver is running or verify they are r
     pgrep -f pi-timolo.py     # returns PID if running 
     ps -ef | grep python | grep -v grep  # Full List all python tasks
 
-or run menubox.sh to show status of pi-timolo.py and/or webserver.py
+or run ***menubox.sh*** to show status of pi-timolo.py and/or webserver.py
 
    cd ~/pi-timolo
    ./menubox.sh
