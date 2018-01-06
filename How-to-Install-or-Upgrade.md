@@ -72,6 +72,7 @@ Copy selected an entry below and paste into SSH or Terminal session while in the
      wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
      wget -O makevideo.sh https://raw.github.com/pageauc/pi-timolo/master/source/makevideo.sh
      wget -O convid.sh https://raw.github.com/pageauc/pi-timolo/master/source/convid.sh
+     wget -O mvleavelast.sh https://raw.github.com/pageauc/pi-timolo/master/source/mvleavelast
 
      wget -O config.py.new https://raw.github.com/pageauc/pi-timolo/master/source/config.py
      wget -O video.conf.new https://raw.github.com/pageauc/pi-timolo/master/source/video.conf
