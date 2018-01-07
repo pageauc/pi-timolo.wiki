@@ -17,7 +17,7 @@ Trigger motion or wait for timelapse and monitor screen messages. If it fails pl
 
 ## Trouble Shooting Suggestions
 * Does raspberry pi camera run OK from raspistill when pi-timolo is Not running. Make sure no other program is accessing the pi-camera since it ***can Not be shared***. Also verify that the pi-camera has been enabled from ***sudo raspi-config***. For More Detail See [pihut.com Tutorial - How to Install and Use the Raspberry Pi Camera](https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera)
-* I pi-timolo fails with a python syntax error check recent changes to config.py.  Verify closing brackets around string variables and Boolean variables are spelled ***True*** or ***False*** (first letter Must be capitalized)
+* If pi-timolo fails with a python syntax error check recent changes to config.py.  Verify closing brackets around string variables and Boolean variables are spelled ***True*** or ***False*** (first letter Must be capitalized)
 * If error message indicates variable not found after an upgrade then copy the config.py.new over config.py since you may have an older version of ***config.py***.
 * Rerun github curl script to ensure it completed successfully. Note any error messages.
 * Update firmware per wiki https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#update-firmware-optional
