@@ -44,10 +44,10 @@ Edit watch-app.sh using nano editor (or similar)
 
 Edit variables below per comments
 
-'''python    
-    #==================================
-    #   watch-app.sh User Settings
-    #==================================
+
+    \#==================================
+    \#   watch-app.sh User Settings
+    \#==================================
 
     watch_config_on=false    # true= Remotely Manage Files from Remote Storage  false=off
     watch_app_on=false       # true= Monitor watch_app_fname and attempt restart false=off
@@ -59,16 +59,15 @@ Edit variables below per comments
 
     sync_dir="mycam-config-sync"      # Name of folder to manage when watch_config_on=true
 
-    ==== List of file names to monitor for updates
+    \# List of file names to monitor for updates
     sync_files=("config.py" "pi-timolo.py" "video.conf" \
     "watch-app-err.log" "reboot.force" "remote-run.sh")
 
-    ==== Note: It is not recommended to set reboot.force and remote-run.sh at same time
+    \# Note: It is not recommended to set reboot.force and remote-run.sh at same time
 
-    ====== End User Setting Edits ======
-'''
+    \#====== End User Setting Edits ======
 
-ctrl-x y to save nano editor changes
+***ctrl-x y*** to save nano editor changes
  
 ***Note*** You can specify a unique identifier for ***sync_dir***. This allows managing multiple configurations eg I call one of mine tx-deck-conf-sync.  This folder will automatically be created locally using copies of files specified in ***sync_files*** list.  One copy will have a .done and another with .orig extension.  These will initially be identical. the folder specified by sync_dir will then be synced to the specified remote storage drive root folder and will have the same name and contents.  You can leave the ***sync_files*** list as default unless you want to be able to remotely edit other pi-timolo files.
 
