@@ -44,7 +44,7 @@ To configure one rclone remote storage service on a raspberry pi computer follow
 For a Full listing Select ***Storage Systems*** pull down menu at [top of rclone.org Home Page](https://rclone.org/).
 
 ### DropBox Setup Details
-***Note:*** When setting up rclone for DropBox you need to install rclone on a windows computer by downloading the appropriate zip file from ***https://rclone.org*** then unzip file. At the rclone unzipped folder press ***shift and mouse right click at same time*** then select ***Open command window here***. This should open a command window in the unzipped rclone folder. Make sure you are logged into DropBox from default web browser.  On command prompt window execute 
+***Note:*** When setting up rclone for DropBox on a headless RPI, you need to install rclone on a windows computer by downloading the appropriate zip file from ***https://rclone.org*** then unzip file. At the rclone unzipped folder press ***shift and mouse right click at same time*** then select ***Open command window here***. This should open a command window in the unzipped rclone folder. Make sure you are logged into DropBox from default web browser.  On command prompt window execute 
 
     rclone authorize "dropbox"
 
