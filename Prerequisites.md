@@ -54,7 +54,7 @@ This bash script will run the clone and compile source to executable per command
 ***NOTE*** After successful install you can delete the ***py3exiv2** folder per
 
     cd ~
-    rm -r py3exiv2 
+    sudo rm -r py3exiv2 
 
 ## Miscellaneous
 I have written the pi-timolo python script and bash sync scripts to make it
