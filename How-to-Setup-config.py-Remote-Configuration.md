@@ -62,7 +62,7 @@ Edit variables below per comments
 '
 ***ctrl-x y*** to save nano editor changes
  
-***Note*** You can specify a unique identifier value for ***sync_dir*** variable Eg ***birdcam-config-sync***. This allows managing multiple configurations eg I call one of mine tx-deck-conf-sync.  This folder will automatically be created locally using copies of files specified in ***sync_files*** list.  One copy will have a .done and another with .orig extension.  These will initially be identical. the folder specified by sync_dir will then be synced to the specified remote storage drive root folder and will have the same name and contents.  You can leave the ***sync_files*** list as default unless you want to be able to remotely edit other pi-timolo files.
+***Note*** You can specify a unique identifier value for ***sync_dir*** variable Eg ***birdcam-config-sync***. This allows managing multiple configurations eg I call one of mine tx-deck-conf-sync.  This folder will automatically be created locally using copies of files specified in ***sync_files*** list.  One copy will have a ***.done*** and another with ***.orig*** file name extension.  These will initially be identical. the folder specified by sync_dir will then be synced to the specified remote storage drive root folder and will have the same name and contents.  You can leave the ***sync_files*** list as default unless you want to be able to remotely edit other pi-timolo files.
 
 To Run watch-app.sh execute the following commands
 
