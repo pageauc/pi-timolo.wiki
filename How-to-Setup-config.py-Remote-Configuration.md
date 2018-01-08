@@ -57,7 +57,9 @@ Edit variables below per comments
     sync_dir="mycam-config-sync"      # Name of folder to manage when watch_config_on=true
 
     # List of file names to monitor for updates
-    sync_files=("config.py" "pi-timolo.py" "video.conf" "watch-app-err.log" "reboot.force" "remote-run.sh")
+    sync_files=("config.py" "pi-timolo.py" "video.conf" \
+    "watch-app-err.log" "reboot.force" "remote-run.sh")
+
 '
 
 ***ctrl-x y*** to save nano editor changes
