@@ -44,7 +44,7 @@ Edit watch-app.sh using nano editor (or similar)
 
 Edit variables below per comments
 
-'''
+'        
     # ==================================  
     #   watch-app.sh User Settings  
     # ==================================  
@@ -66,7 +66,7 @@ Edit variables below per comments
     # Note: It is not recommended to set reboot.force and remote-run.sh at same time
 
     #====== End User Setting Edits ======
-'''
+'
 
 ***ctrl-x y*** to save nano editor changes
  
