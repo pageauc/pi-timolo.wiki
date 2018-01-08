@@ -45,9 +45,9 @@ Edit watch-app.sh using nano editor (or similar)
 Edit variables below per comments
 
 '''        
-    watch_config_on=false    # true= Remotely Manage Files from Remote Storage  false=off
-    watch_app_on=false       # true= Monitor watch_app_fname and attempt restart false=off
-    watch_reboot_on=false    # true= Reboot RPI If watch_app_fname Down false=0ff
+watch_config_on=false    # true= Remotely Manage Files from Remote Storage  false=off
+watch_app_on=false       # true= Monitor watch_app_fname and attempt restart false=off
+watch_reboot_on=false    # true= Reboot RPI If watch_app_fname Down false=0ff
 
     watch_app_fname="pi-timolo.py"  # Filename of Program to Monitor for Run Status
 
