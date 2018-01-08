@@ -44,8 +44,7 @@ Edit watch-app.sh using nano editor (or similar)
 
 Edit variables below per comments
 
-'bash
-
+'
     watch_config_on=false    # true= Remotely Manage Files from Remote Storage  false=off
     watch_app_on=false       # true= Monitor watch_app_fname and attempt restart false=off
     watch_reboot_on=false    # true= Reboot RPI If watch_app_fname Down false=0ff
@@ -57,8 +56,7 @@ Edit variables below per comments
     sync_dir="mycam-config-sync"      # Name of folder to manage when watch_config_on=true
 
     # List of file names to monitor for updates
-    sync_files=("config.py" "pi-timolo.py" "video.conf" \
-    "watch-app-err.log" "reboot.force" "remote-run.sh")
+    sync_files=("config.py" "pi-timolo.py" "video.conf" "watch-app-err.log" "reboot.force" "remote-run.sh")
 '
 
 ***ctrl-x y*** to save nano editor changes
