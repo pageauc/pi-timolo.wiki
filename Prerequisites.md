@@ -35,6 +35,7 @@ pyexiv2 support is required to copy EXIF camera data when writing text to images
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/install-py3exiv2.sh | bash 
 
+This bash script will run the clone and compile source to executable per commands below.
 ### Manual Install py3exiv2
 
     cd ~
@@ -48,7 +49,12 @@ pyexiv2 support is required to copy EXIF camera data when writing text to images
     ./build.sh
     sudo ./build.sh -i
 
-***/usr/lib/python3/dist-packages/libexiv2python.so*** should be installed and you should be able to ***import pyexiv2*** in python3. pi-timolo will automatically use this library if available 
+***/usr/lib/python3/dist-packages/libexiv2python.so*** should be installed and you should be able to ***import pyexiv2*** in python3. pi-timolo will automatically use this library if available.
+
+***NOTE*** After successful install you can delete the ***py3exiv2** folder per
+
+    cd ~
+    rm -r py3exiv2 
 
 ## Miscellaneous
 I have written the pi-timolo python script and bash sync scripts to make it
