@@ -23,7 +23,7 @@ The ***pi-timolo-install.sh*** setup, rclone and watch-app.sh require an operati
 or wired connection. Wifi needs to be setup to work on boot with no desktop in
 order for the camera to optionally sync unattended with a remote storage service name.  
 Once installed an internet connection is not required to run pi-timolo.   
-***Note*** if you use rclone syncing, an internet connection will be required to upload files to your rclone remote storage drive name.
+***Note*** if you use rclone syncing, an internet connection will be required to upload files to your rclone remote storage service name.
 
 ## Optional Python 3 Support
 PI-TIMOLO release 9.x is now be compatible with python3 but will require opencv3 installed for python3.
