@@ -61,6 +61,6 @@ This bash script will run the clone and compile source to executable per command
 I have written the pi-timolo python script and bash sync scripts to make it
 somewhat independent of the folder names etc. This minimizes hard coding
 folder names in the scripts. If you run the script manually from the
-command line then logging messages can be enabled in config.py per ***verbose = True*** to display status and error information on the console.
+command line then logging messages can be enabled in config.py per ***verbose = True*** to display status and error information on the console to allow trouble shooting.
 
 [Installation or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
