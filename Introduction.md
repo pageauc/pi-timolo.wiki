@@ -49,7 +49,9 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
 
 ## File Management
-You may want to consider using a console file manager like Midnight Commander.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
+For managing or transferring files from an external windows or other network computer a good choice is [***filezilla***](https://filezilla-project.org/). This allows transferring files using SFTP protocol.  I use this quite a bit for development and transferring media files to my PC or NAS 
+
+For local RPI File management, I like to use Midnight Commander, although filezilla can also do some local file management tasks.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
 
     sudo apt-get -y install mc
     mc
