@@ -51,7 +51,7 @@ See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar
 ## File Management
 For managing or transferring files from an external windows or other network computer a good choice is [***filezilla***](https://filezilla-project.org/). This allows transferring files using SFTP protocol.  I use this quite a bit for development and transferring media files to my PC or NAS 
 
-For local RPI File management, I like to use Midnight Commander, although filezilla can also do some local file management tasks.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
+For local RPI File management, I like to use [***Midnight Commander***](https://linode.com/docs/tools-reference/tools/how-to-install-midnight-commander/), although filezilla can also do some local file management tasks.  This runs in an SSH console session and can use a mouse.  This makes managing folders and directories easier.  To install mc (Midnight Commander).  From a console session
 
     sudo apt-get -y install mc
     mc
