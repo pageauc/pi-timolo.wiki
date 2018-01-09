@@ -26,7 +26,7 @@ Once installed an internet connection is not required to run pi-timolo.
 ***Note*** if you use rclone syncing, an internet connection will be required to upload files to your rclone remote storage service name.
 
 ## Optional Python 3 Support
-PI-TIMOLO release 9.x is now be compatible with python3 but will require opencv3 installed for python3.
+PI-TIMOLO release 9.x is now compatible with python3 but will require opencv3 installed for python3.
 Opencv3 is Required If you plan to run ***pi-timolo.py*** with python3. For detailed information about compiling and installing python3 Opencv3 support see my GitHub [Opencv3 Setup project](https://github.com/pageauc/opencv3-setup)
 
 ## Optional pyexiv2 Support
