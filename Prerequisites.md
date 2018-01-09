@@ -27,10 +27,10 @@ Once installed an internet connection is not required to run pi-timolo.
 
 ## Optional Python 3 Support
 PI-TIMOLO release 9.x is now compatible with python3 but will require opencv3 installed for python3.
-Opencv3 is Required If you plan to run ***pi-timolo.py*** with python3. For detailed information about compiling and installing python3 Opencv3 support see my GitHub [Opencv3 Setup project](https://github.com/pageauc/opencv3-setup)
+Opencv3 is Required If you plan to run ***pi-timolo.py*** with python3. For detailed information about compiling and installing python3 Opencv3 support see my GitHub [***Opencv3 Setup project***](https://github.com/pageauc/opencv3-setup)
 
 ## Optional pyexiv2 Support
-pyexiv2 support is required to copy EXIF camera data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF data will be lost if writing text to images. You can built the python3 pyexiv2 library support per the following instructions below.  For more information see https://github.com/mcmclx/py3exiv2
+pyexiv2 support is required to copy EXIF camera data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF camera meta data will be lost if writing text to images. exiv2 is not required if text is not written to images. You can built the python3 pyexiv2 library support per instructions below.  For more information see GitHub Repo ***https://github.com/mcmclx/py3exiv2***
 
 ### Quick Install py3exiv2
 
