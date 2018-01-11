@@ -88,7 +88,7 @@ Using the nano editor add the following line to the end of the file.
 
     disable_camera_led=1
 
-ctrl-x y to save change then reboot the Raspberry Pi for the change to take effect.
+***ctrl-x y*** to save nano changes, then reboot the Raspberry Pi for the change to take effect.
 
 [How to Run Menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
 
