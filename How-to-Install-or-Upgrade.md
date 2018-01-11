@@ -63,7 +63,7 @@ You can upgrade selected pi-timolo files from the list below.  This assumes you 
 
     cd ~/pi-timolo
 
-Copy selected an entry below and paste into SSH or Terminal session while in the pi-timolo folder
+Highlight then Right Click, Copy selected entry below. Paste into SSH or Terminal session while in the pi-timolo folder.
 
      wget -O pi-timolo.py https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo.py
      wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
