@@ -9,7 +9,7 @@
 
 ## Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
- https://rclone.org/ and/or https://github.com/ncw/rclone
+ https://rclone.org and/or https://github.com/ncw/rclone
     
 ## How to Configure a Remote Storage Service
 To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one. The example below is for setting up a google drive. For other remote services see [listings for other services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services)
