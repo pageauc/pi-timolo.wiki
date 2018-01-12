@@ -26,8 +26,13 @@ Once installed an internet connection is not required to run pi-timolo.
 ***Note*** if you use rclone syncing, an internet connection will be required to upload files to your rclone remote storage service name.
 
 ## Optional Python 3 Support
-PI-TIMOLO release 9.x is now compatible with python3 but will require opencv3 installed for python3.
+PI-TIMOLO release 9.x is now compatible with python3 but will require opencv3 installed for python3 and optionally py3exiv library.
+
+## Opencv3 Install
 Opencv3 is Required If you plan to run ***pi-timolo.py*** with python3. For detailed information about compiling and installing python3 Opencv3 support see my GitHub [***Opencv3 Setup project***](https://github.com/pageauc/opencv3-setup)
+This is the quick install curl script from the Opencv3 Setup Project
+
+    curl -L https://raw.github.com/pageauc/opencv3-setup/master/setup.sh | bash
 
 ## Optional pyexiv2 Support
 pyexiv2 support is required to copy EXIF camera data when writing text to images. pi-timolo release 9.x will run under python3 without the pyexiv2 available but some EXIF camera meta data will be lost if writing text to images. exiv2 is not required if text is not written to images. You can built the python3 pyexiv2 library support per instructions below.  For more information see GitHub Repo ***https://github.com/mcmclx/py3exiv2***
