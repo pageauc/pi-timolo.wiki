@@ -2,7 +2,7 @@ What you Need for this Project
 * [Hardware](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#hardware)
 * [User Skill Level](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#user-skill-level)
 * [Internet Connection](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#internet-connection)
-* [Optional Python 3 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#optional-python-3-support)
+* [Optional Python 3 and Opencv3 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#optional-python-3-support)
 * [Optional Python 3 pyexiv2 Support](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#optional-pyexiv2-support)
 * [Miscellaneous](https://github.com/pageauc/pi-timolo/wiki/Prerequisites#miscellaneous)
 
