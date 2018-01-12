@@ -114,7 +114,7 @@ The best way to automate rclone is to add a crontab entry to run sync script(s) 
 
     sudo crontab -e
     
-Example entries to crontab per below. If using nano ctrl-x y to save changes and exit.
+Example entries to crontab per below. If using nano ***ctrl-x y*** to save changes and exit.
 
     */5 * * * * su pi -c "/home/pi/pi-timolo/rclone-recent.sh > /dev/null 2>&1"
     0 5 * * * su pi -c "/home/pi/pi-timolo/rclone-motion.sh > /dev/null 2>&1"
