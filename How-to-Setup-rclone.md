@@ -104,7 +104,7 @@ To avoid multiple instances of rclone running, a small batch file called rclone-
     nano rclone-sync.sh
 
 Edit variables for source, destination, remote storage name as required
-ctrl-x y to save and exit nano editor
+***ctrl-x y*** to save and exit nano editor
 
 Test script per commands below. After a short delay you should see sync progress.
 
