@@ -26,7 +26,8 @@ To implement edit ***config.py*** and Add a valid date and/or time to one of the
     nano config.py
 
 Use nano editor to customize one or more of the ***startAt*** variable settings for motion, timelapse or video repeat.    
-***Note*** If ***videoRepeatOn*** = ***True*** mode is enabled then it overrides Motion Track and Timelapse modes. The date and time entries are parsed to most valid date formats that are not ambiguous should work OK.  For clarity I use 24 hour clock settings.
+***Note*** If variable ***videoRepeatOn*** = ***True*** then it Will ***override*** Motion Track and Timelapse modes.    
+Also The date and time entries are parsed to most valid date formats that are not ambiguous should work OK.  For clarity I use 24 hour clock settings.
 
 ***Valid Examples***
 
