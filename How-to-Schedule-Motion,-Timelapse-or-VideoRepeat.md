@@ -9,7 +9,7 @@
 
 ## How to Upgrade
    The default is for ***pi-timolo-install.sh*** to not overwrite configuration files.  If you have upgraded you will have to save your original config.py   
-***IMPORTANT:*** pi-timolo.py ver 10.x Adds q Sched Start Feature and 
+***IMPORTANT:*** pi-timolo.py ver 10.x Adds a Sched Start Feature and 
            Requires latest config.py per commands below
 
     cd ~/pi-timolo
