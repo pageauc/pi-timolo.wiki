@@ -3,7 +3,9 @@
 * [How to Implement](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-implement)
 
 ## Description
-   ***pi-timolo.py*** release ***10.x*** now has a schedule start feature that delays starting of a Motion Track, Timelapse or Video Repeat sequence.  This allows customizing the start date and or time for a particular camera operations.  Once the sequence is started (start date/time passed) then pi-timolo.py will continue normally.  If specific ***StartAt*** variable has a date that is in the past then the current date will be substituted and the scheduled time will determine the start operation. If it is also past then particular camera operation will start immediately.
+   ***pi-timolo.py*** release ***10.x*** now has a schedule start feature that delays starting of a Motion Track, Timelapse or Video Repeat sequence.  This allows customizing the start date and or time for a particular camera operations.  Once the sequence is started (start date/time passed) then pi-timolo.py will continue normally.  If a specific ***StartAt*** variable has a date that is in the past then the current date will be substituted and the scheduled time will determine the start operation. If it is also past then particular camera operation will start immediately.
+
+***IMPORTANT***  The Scheduled Start feature is initialize only on a fresh start of ***pi-timolo.py***  If the Date and Time are passed pi-timolo.py will start normally depending on the settings.  If the date is past but the time is still in the future then today's date, with the future time will be used..
 
 ## How to Upgrade
    The default is for ***pi-timolo-install.sh*** to not overwrite configuration files.  If you have upgraded you will have to save your original config.py   
