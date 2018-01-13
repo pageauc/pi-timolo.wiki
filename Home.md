@@ -5,6 +5,7 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [How To Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 * [How To Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
+* [How to Use Schedule StartAt Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat)
 * [Basic Troubleshooting]( https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)      
 * [How to Tune config.py Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
 * [How To Run menubox.sh Admin Menu](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
