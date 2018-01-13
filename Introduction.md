@@ -24,26 +24,27 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 
 ## Program Features
 
-- Includes pi-timolo-install.sh script for Easy [install/upgrade of pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
-- pi-timolo.py can run Time lapse and motion tracking together or separately plus other video features like dashcam mode and motion quick timelapse.
-- Night Timelapse and Motion images use low light long exposure
-- pi-timolo.py auto detects day, night and twilight changes without using a clock. This is useful if the RPI reboots without an internet connection.
-- Image date/time and name can be put directly on images. Position and color can be specified.
-- Allows logging of summary data to a file or detailed verbose data when enabled 
-- [Configuration variables](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) are saved in a config.py or .conf files. This allows pi-timolo.py to be updated without having to redo variable values. This also allows swapping in different saved configurations.
-- [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) admin menuing system makes it easier to manage and run program features
-- Includes a standalone customizable [web server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) for viewing media files from another LAN connected computer via web browser.
-- watch-app.sh allows [remotely managing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) restart, reboot, running admin script, Etc using rclone sync folder on a remote storage service of your choice.  
-- Includes Rclone and sync scripts to [sync media files to a remote storage service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) like google drive, drop box, Etc. You can then remotely view media files from internet devices/computers via remote storage service web page interface or computer/android/IOS service Apps. I use google drive and dropbox and view from their secure web interface. You can also share links to media files if desired. 
-- Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to dynamically view files (images/videos) from a network computer web browser.
-- Has a number of [plugins[(https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) for specialized tasks that can overlay config.py settings.
-- Option to use threaded video streaming for opencv motion tracking detection that avoids most false positive events.  Threading also speeds image frame rate.  Option to take save a fast video frame image rather than a still image that would take time.  
-- Option for creating DateTime named motion and/or timelapse subfolders with new folder creation triggered by MaxFiles or MaxHours settings.
-- Option for maintaining a specified number of the most recent files in separate motion or timelapse recent folders
-- Option to manage disk space by deleting older files.  A free space setting is used as trigger for deletion of oldest files
-- Includes makevideo.sh script to help [create timelapse mp4 or avi videos from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
-- Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [remote storage service if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)
-- Includes mvleavelast.sh script to move all but last file (since may still be active)
+* Includes pi-timolo-install.sh script for Easy [install/upgrade of pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
+* pi-timolo.py can run Time lapse and motion tracking together or separately plus other video features like dashcam mode and motion quick timelapse.
+* Night Timelapse and Motion images use low light long exposure
+* pi-timolo.py auto detects day, night and twilight changes without using a clock. This is useful if the RPI reboots without an internet connection.
+* Image date/time and name can be put directly on images. Position and color can be specified.
+* Allows logging of summary data to a file or detailed verbose data when enabled 
+* [Configuration variables](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) are saved in a config.py or .conf files. This allows pi-timolo.py to be updated without having to redo variable values. This also allows swapping in different saved configurations.
+* Optional Schedule Start Feature for motion, timelapse or video repeat modes. Allows delaying these modes to a future date and or time
+* [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) admin menuing system makes it easier to manage and run program features
+* Includes a standalone customizable [web server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) for viewing media files from another LAN connected computer via web browser.
+* watch-app.sh allows [remotely managing](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) pi-timolo.py [config.py settings over the internet](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration) restart, reboot, running admin script, Etc using rclone sync folder on a remote storage service of your choice.  
+* Includes Rclone and sync scripts to [sync media files to a remote storage service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone) like google drive, drop box, Etc. You can then remotely view media files from internet devices/computers via remote storage service web page interface or computer/android/IOS service Apps. I use google drive and dropbox and view from their secure web interface. You can also share links to media files if desired. 
+* Includes a [one file webserver.py](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) to dynamically view files (images/videos) from a network computer web browser.
+* Has a number of [plugins[(https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) for specialized tasks that can overlay config.py settings.
+* Option to use threaded video streaming for opencv motion tracking detection that avoids most false positive events.  Threading also speeds image frame rate.  Option to take save a fast video frame image rather than a still image that would take time.  
+* Option for creating DateTime named motion and/or timelapse subfolders with new folder creation triggered by MaxFiles or MaxHours settings.
+* Option for maintaining a specified number of the most recent files in separate motion or timelapse recent folders
+* Option to manage disk space by deleting older files.  A free space setting is used as trigger for deletion of oldest files
+* Includes makevideo.sh script to help [create timelapse mp4 or avi videos from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
+* Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [remote storage service if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)
+* Includes mvleavelast.sh script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
  
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
