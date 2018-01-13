@@ -23,9 +23,9 @@ To implement edit ***config.py*** and Add a valid date and/or time to one of the
     cd ~/pi-timolo
     nano config.py
 
-Use nano editor to customize one or more of the ***startAt*** settings.  Note If videoRepeatOn mode is enabled then it overrides Motion Track and Timelapse modes.
+Use nano editor to customize one or more of the ***startAt*** settings.  Note If videoRepeatOn mode is enabled then it overrides Motion Track and Timelapse modes. The date and time entries are parsed to most valid date formats that are not ambiguous should work OK.  For clarity I use 24 hour clock settings.
 
-***Examples***
+***Valid Examples***
 
     motionStartAt = "13-jan-2018 08:00:00"  # starts on specified day and time.  if day past then day reset to today
 
