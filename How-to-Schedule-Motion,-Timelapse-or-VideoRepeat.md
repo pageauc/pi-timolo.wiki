@@ -35,11 +35,11 @@ Use nano editor to customize one or more of the ***startAt*** settings.  Note If
 
 ***Error Handling*** Examples of How Invalid entries are handled
 
-    videoStartAt = "13-xxx-2018 20:00"  # Invalid day so today used with valid time
+    videoStartAt = "13-xxx-2018 20:00"  # Invalid day. Today date used with valid time entry.
 
-    timelapseStartAt = "12-xxx-2018"  # Invalid day to today at current time will be used
+    timelapseStartAt = "12-xxx-2018"  # Invalid day.  Today date and current time will be used.
 
-    motionStartAt = "13-xxx-2018 99:21"  # Invalid day and time so error message will be displayed and now used
+    motionStartAt = "13-xxx-2018 99:21"  # Invalid day and time. Error message displayed and datetime(now) used
 
 
 
