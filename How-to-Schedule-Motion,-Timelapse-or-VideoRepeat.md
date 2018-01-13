@@ -1,5 +1,5 @@
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#description)
-* [How To Upgrade]()
+* [How To Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-upgrade)
 * [How to Implement]()
 
 ## Description
