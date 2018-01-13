@@ -33,7 +33,7 @@ Use nano editor to customize one or more of the ***startAt*** settings.  Note If
 
     timelapseStartAt = "06:21:00"     # If time is not past starts at specified time when pi-timolo.py is started.
 
-*** Error Handling*** Examples of How Invalid entries are handled
+***Error Handling*** Examples of How Invalid entries are handled
 
     videoStartAt = "13-xxx-2018 20:00"  # Invalid day so today used with valid time
 
