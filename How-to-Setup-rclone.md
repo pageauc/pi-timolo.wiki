@@ -92,6 +92,22 @@ To copy a sample sync script
 
 Edit the variables as desired then ***ctrl-x y*** to save and exit nano
 
+### Change sync to something Else   
+Sync makes the destination folder identical to the source folder. Files that are not in the source folder are sent to the destination remote name trash. You should be able to find them there. Rclone can do many things including copy. type ***rclone --help*** for all the commands. You can copy one of the rclone sample batch files and replace the sync command with the copy command.
+
+cd ~/pi-timolo
+cp rclone-motion.sh rclone-mo-copy.py
+nano rclone-mo-copy.py
+Use nano to edit per example below and change sync to copy then ctrl-x y to save and exit.
+
+echo "INFO  : /usr/bin/rclone copy -v $localSyncDir $rcloneName:$remoteSyncDir"
+echo "        One Moment Please ..."
+ /usr/bin/rclone copy -v $localSyncDir $rcloneName:$remoteSyncDir
+Test changes
+
+./rclone-mo-copy.sh
+This should copy only the differences and skip over anything that is already existing. Then change cron to run the new rclone batch file.
+
 #### Use menubox.sh to customize sync script Files
 You can also use menubox.sh to select and edit an existing rclone- sync script and use
 nano to customize and save it to a new filename.  You can also test execution of the script from menubox.sh
