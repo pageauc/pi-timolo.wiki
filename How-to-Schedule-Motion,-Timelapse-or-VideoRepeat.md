@@ -1,6 +1,6 @@
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#description)
 * [How To Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-upgrade)
-* [How to Implement]()
+* [How to Implement](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-implement)
 
 ## Description
    ***pi-timolo.py*** release ***10.x*** now has a schedule start feature that delays starting of a Motion Track, Timelapse or Video Repeat sequence.  This allows customizing the start date and or time for a particular camera operations.  Once the sequence is started (start date/time passed) then pi-timolo.py will continue normally.  If ***startAt*** variable has a date that is in the past then the current date will be substituted and the scheduled time will determine the start operation.
@@ -28,11 +28,12 @@ Use nano editor to customize one or more of the ***startAt*** settings.  Note If
 ***Examples***
 
    motionStartAt = "13-jan-2018 08:00:00"  # starts on specified day and time.  if day past then day reset to today
+
    motionStartAt = "12-January-2018"    # starts at 00:00:00 on specified day
 
    timelapseStartAt = "06:21:00"     # If time is not past starts at specified time when pi-timolo.py is started.
 
-Examples of How Invalid entries are handled
+*** Error Handling*** Examples of How Invalid entries are handled
 
    videoStartAt = "13-xxx-2018 20:00"  # Invalid day so today used with valid time
 
