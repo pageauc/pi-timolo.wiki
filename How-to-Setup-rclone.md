@@ -2,6 +2,7 @@
 * [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)   
 * [How to Test rclone sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Sample rclone- scripts](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#sample-rclone-scripts) 
+* [Change sync to Something Else](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#change-sync-to-something-else)  
 * [How to Automate using crontab](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
 * [Installation (optional if not already installed)](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh)  
 
