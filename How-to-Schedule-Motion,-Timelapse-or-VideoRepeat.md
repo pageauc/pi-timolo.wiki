@@ -1,4 +1,4 @@
-* [Description]()
+* [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#description)
 * [How To Upgrade]()
 * [How to Implement]()
 
