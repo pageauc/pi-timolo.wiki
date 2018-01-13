@@ -92,7 +92,7 @@ To copy a sample sync script
 
 Edit the variables as desired then ***ctrl-x y*** to save and exit nano
 
-### Change sync to something Else   
+## Change sync to Something Else   
 Sync makes the destination folder identical to the source folder. Files that are not in the source folder are sent to the destination remote name trash. You should be able to find them there. Rclone can do many things including copy. type ***rclone --help*** for all the commands. You can copy one of the rclone sample batch files and replace the sync command with the copy command.
 
     cd ~/pi-timolo
