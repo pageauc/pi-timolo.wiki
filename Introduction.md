@@ -25,7 +25,7 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 ## Program Features
 
 * Easy Installation using [pi-timolo-install.sh](https://github.com/pageauc/pi-timolo/blob/master/source/pi-timolo-install.sh) by cutting and pasting a curl command to [install/upgrade of pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
-* pi-timolo.py can run Time lapse and motion tracking together or separately plus other video features like dashcam mode and motion quick timelapse.
+* pi-timolo.py can run Time lapse and Motion tracking together or separately plus other video features like video repeat (dashcam mode) and motion quick timelapse.
 * Night Timelapse and Motion images use low light long exposure
 * pi-timolo.py auto detects day, night and twilight changes without using a clock. This is useful if the RPI reboots without an internet connection.
 * Image date/time and name can be put directly on images. Position and color can be specified. Option to flip color between night and day to allow for better visibility.
