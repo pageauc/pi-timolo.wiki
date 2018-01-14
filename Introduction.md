@@ -31,7 +31,7 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 * Image date/time and name can be put directly on images. Position and color can be specified. Option to flip color between night and day to allow for better visibility.
 * Allows logging of summary data to a file or detailed verbose data when enabled 
 * [Configuration variables](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) are saved in a config.py or video.conf files. This allows pi-timolo.py to be updated without having to redo variable values. This also allows swapping in different saved configurations.
-* Has a number of [plugins[(https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) for specialized tasks that can overlay config.py settings and leave config.py unchanged.  There are a variety of plugs for specialized tasks included or you can create your own.
+* Has a number of [plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) for specialized tasks that can overlay config.py settings and leave config.py unchanged.  There are a variety of plugs for specialized tasks included or you can create your own.
 * Optional Schedule Start Feature for motion, timelapse or video repeat modes. Allows delaying these modes to a future date and or time
 * [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) admin menuing system makes it easier to manage and run program features
 * Includes a standalone customizable [web server](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) for viewing media files from another LAN connected computer via web browser.
