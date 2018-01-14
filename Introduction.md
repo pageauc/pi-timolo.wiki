@@ -44,7 +44,7 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 * Option to manage disk space by deleting older files in specific folder tree with specified extensions.  A free space setting is used as trigger for deletion of oldest files in the specified folder tree.
 * Includes makevideo.sh script to help [create timelapse mp4 or avi videos from images](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images).
 * Includes convid.sh script [converts h264 videos to mp4 format](https://github.com/pageauc/pi-timolo/wiki/Utilities) and allows viewing videos from [local webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) or [remote storage service if sync'd](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)
-* Includes mvleavelast.sh script to move all but last file (since may still be active)
+* Includes [mvleavelast.sh](https://github.com/pageauc/pi-timolo/blob/master/source/mvleavelast.sh) script to move all but last file (since may still be active)
   This allows files to be moved to a folder mount point on a remote share if required.
  
 See [wiki main page](https://github.com/pageauc/pi-timolo/wiki) or wiki side bar menu for details on these features and more
