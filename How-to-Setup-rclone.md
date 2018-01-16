@@ -77,7 +77,7 @@ To remote service name gdmedia: and media/motion folder
 ***IMPORTANT :*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
 ## Sample rclone Scripts
-Several sample ***rclone-*** sync scripts have been provided with the filename prefix rclone- and .sh extension.  You can use or copy one of these bash script files and edit variables for your needs. Refer to rclone --help for command parameters. 
+Several sample ***rclone-*** sync scripts are stored in the ***rclone-samples** folder.  These are provided with the filename prefix ***rclone-*** and ***.sh*** extension.  You can use or copy one of these bash script files and edit variables for your needs. Refer to rclone --help for command parameters. 
 
     rclone --help
 
@@ -97,8 +97,8 @@ Edit the variables as desired then ***ctrl-x y*** to save and exit nano
 Sync makes the destination folder identical to the source folder. Files that are not in the source folder are sent to the destination remote name trash. You should be able to find them there. Rclone can do many things including copy. type ***rclone --help*** for all the commands. You can copy one of the rclone sample batch files and replace the sync command with the copy or another command.  Copy copy new files and won't delete files on the destination that do Not exist on the source.  Use with caution since this can generate more files and take more storage space on the remote storage name.
 
     cd ~/pi-timolo
-    cp rclone-motion.sh rclone-mo-copy.py
-    nano rclone-mo-copy.py
+    cp rclone-samples/rclone-mo-sync-lockfile.sh ./
+    nano rclone-mo-sync-lockfile.sh
 
 Use nano to edit per example below and change sync to copy then ctrl-x y to save and exit.
 
