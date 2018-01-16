@@ -135,12 +135,12 @@ The best way to automate rclone is to add a crontab entry to run sync script(s) 
     
 Example entries to crontab per below. If using nano ***ctrl-x y*** to save changes and exit.
 
-    */5 * * * * su pi -c "/home/pi/pi-timolo/rclone-recent.sh > /dev/null 2>&1"
-    0 5 * * * su pi -c "/home/pi/pi-timolo/rclone-motion.sh > /dev/null 2>&1"
+    */5 * * * * su pi -c "/home/pi/pi-timolo/rclone-mo-sync-recent.sh > /dev/null 2>&1"
+    0 5 * * * su pi -c "/home/pi/pi-timolo/rclone-mo-sync.sh > /dev/null 2>&1"
     0 5 * * MON su pi -c "/home/pi/pi-timolo/rclone-cleanup.sh > /dev/null 2>&1"
 
-* First entry runs ***rclone-recent.sh*** every five minutes and make the remote folder identical to the source folder.      
-* Second entry runs ***rclone-motion.sh*** at 5 am every day.    
+* First entry runs ***rclone-mo-sync-recent.sh*** every five minutes and make the remote folder identical to the source folder.      
+* Second entry runs ***rclone-mo-sync.sh*** at 5 am every day.    
 * Third entry runs ***rclone-cleanup.sh*** once a week at 5 am on Monday.     
 
 You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
