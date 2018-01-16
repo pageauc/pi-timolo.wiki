@@ -79,13 +79,13 @@ To remote service name gdmedia: and media/motion folder
 ## Sample rclone Scripts
 Several sample ***rclone-*** sync scripts are stored in the ***rclone-samples** folder.  These are provided with the filename prefix ***rclone-*** and ***.sh*** extension.  ***menubox.sh*** has a menu pick for managing rclone script files. You can Edit, Run or use nano to Save one of these bash script files to another name an/or folder. 
    
-* ***IMPORTANT*** The rclone-samples folder will be overwritten during an upgrade so it is highly recommended that you copy a sample script to another folder or into the pi-timolo main folder.  
+* ***IMPORTANT*** The rclone- sample files in the ***rclone-samples*** folder will be overwritten during an upgrade so it is highly recommended that you copy a sample script to another name and/or folder or into the pi-timolo main folder so changes will not be lost.  
 
 Edit variables for your needs. Refer to rclone --help for command parameters. 
 
     rclone --help
 
-***IMPORTANT :*** If you are syncing from several RPI's to the same remote storage service. You should change the variable ***remoteSyncDir*** to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
+* ***IMPORTANT :*** If you are syncing from several RPI's to the same remote storage service. You should change the variable ***remoteSyncDir*** to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
 
     rclone cleanup gdmedia:
 
