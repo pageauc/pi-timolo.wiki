@@ -168,14 +168,14 @@ Step 2 On RPI putty SSH or terminal session right click, select paste then Enter
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
 
-This will download latest rclone version ans rclone-samples folder to the current folder and install rclone in ***/usr/bin/rclone***
+This will download and install latest rclone version to ***/usr/bin/rclone*** and upgrade ***rclone-samples*** folder scripts to latest GitHub versions
 
 ### Manual Install   
 You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
 
-    wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
+    wget -O rclone-install.sh https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
     chmod +x rclone-install.sh
     ./rclone-install.sh
 
 ### Upgrade
-To upgrade/repair Rclone simply rerun the [Quick Install curl script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install-if-not-already-installed-by-pi-timolo-installsh) above, Run the [***pi-timolo-install.sh*** curl command](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or manual install.  You can also upgrade pi-timolo from ***menubox.sh*** UPGRADE Main Menu pick.  
+To upgrade/repair Rclone you can simply rerun the [Quick Install curl script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install-if-not-already-installed-by-pi-timolo-installsh) above, Run the [***pi-timolo-install.sh*** curl command](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or manual install.  You can also upgrade pi-timolo from ***menubox.sh*** UPGRADE Main Menu pick.  
