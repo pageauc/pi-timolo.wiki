@@ -153,12 +153,16 @@ You can change the frequency to what every you like.  Just make sure you leave e
 Rclone is installed with the **pi-timolo-install.sh** script. rclone is installed at ***/usr/bin/rclone***. If for some reason you want to run rclone-install.sh separately use the Quick Install curl script per below.
 
 ### Quick Install (if not already installed by pi-timolo-install.sh)
+Change to the folder where you want rclone-samples subfolder installed.  This will normally be the ***/home/pi/pi-timolo*** folder but if you can install to another folder if required by changing ***cd*** to folder of your choice.
+
+    cd ~/pi-timolo
+
 Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
 Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
 
-This will download latest rclone version and install in ***/usr/bin/rclone***
+This will download latest rclone version ans rclone-samples folder to the current folder and install rclone in ***/usr/bin/rclone***
 
 ### Manual Install   
 You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
