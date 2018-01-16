@@ -106,7 +106,7 @@ Use nano to edit per example below and change sync to copy then ctrl-x y to save
     echo "        One Moment Please ..."
     /usr/bin/rclone copy -v $localSyncDir $rcloneName:$remoteSyncDir
 
-Test changes
+#### Test changes
 
 ./rclone-mo-copy.sh
 This should copy only the differences and skip over anything that is already existing. Then change cron to run the new rclone batch file.
