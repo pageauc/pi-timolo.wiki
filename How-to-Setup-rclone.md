@@ -99,17 +99,22 @@ To copy a sample sync script
 Edit the variables as desired then ***ctrl-x y*** to save and exit nano
 
 ## Change sync to Something Else   
-Sync makes the destination folder identical to the source folder. Files that are not in the source folder are sent to the destination remote name trash. You should be able to find them there. Rclone can do many things including copy. type ***rclone --help*** for all the commands. You can copy one of the rclone sample batch files and replace the sync command with the copy or another command per variable ***rcloneParam***.  Copy copy new files and won't delete files on the destination that do Not exist on the source.  Use with caution since this can generate more files and take more storage space on the remote storage name.
+Sync makes the destination folder identical to the source folder. Files that are not in the source folder are sent to the destination remote name trash. You should be able to find them there. Rclone can do many things including copy. type ***rclone --help*** for all the commands. You can copy one of the rclone sample batch files and replace the sync command with the copy or another command per variable ***rcloneParam***.  Copy new files and won't delete files on the destination that do Not exist on the source.  Use with caution since this can generate more files and take more storage space on the remote storage name.
 
     cd ~/pi-timolo
     cp rclone-samples/rclone-mo-sync-lockfile.sh ./
     nano rclone-mo-sync-lockfile.sh
 
-Use nano to edit per example below and change sync to copy then ctrl-x y to save and exit.
+Use menubox.sh or nano to edit script variable ***rcloneParam=*** and change sync to copy or move per comments, then ***ctrl-x y*** to save and exit.
 
-    echo "INFO  : /usr/bin/rclone copy -v $localSyncDir $rcloneName:$remoteSyncDir"
-    echo "        One Moment Please ..."
-    /usr/bin/rclone copy -v $localSyncDir $rcloneName:$remoteSyncDir
+    lockFileCheck=false             # true= Checks for pi-timolo.sync file. false = No Check (case sensitive)
+    rcloneName="gdmedia"            # Name of Remote Storage Service
+    syncRoot="/home/pi/pi-timolo"   # Root Folder to Start
+    localDir="media/motion"         # Source Folder on Local
+    remoteDir="mycam/motion"       # Destination Folder on Remote
+    rcloneParam="sync"       # rclone option to perform  Eg  sync, copy, move
+                             # IMPORTANT: sync will make remoteDir identical to localDir
+                             # so remoteDir Files that do not exist on localDir will be Deleted.
 
 #### Test changes
 
