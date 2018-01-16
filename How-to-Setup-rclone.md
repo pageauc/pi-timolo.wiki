@@ -111,7 +111,7 @@ Use menubox.sh or nano to edit script variable ***rcloneParam=*** and change syn
     rcloneName="gdmedia"            # Name of Remote Storage Service
     syncRoot="/home/pi/pi-timolo"   # Root Folder to Start
     localDir="media/motion"         # Source Folder on Local
-    remoteDir="mycam/motion"       # Destination Folder on Remote
+    remoteDir="mycam/motion"        # Destination Folder on Remote
     rcloneParam="sync"       # rclone option to perform  Eg  sync, copy, move
                              # IMPORTANT: sync will make remoteDir identical to localDir
                              # so remoteDir Files that do not exist on localDir will be Deleted.
