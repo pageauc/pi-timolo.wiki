@@ -88,6 +88,8 @@ Edit variables for your needs. Refer to rclone --help for command parameters.
 
 * ***HINT:*** If you are syncing from several RPI's to the same remote storage service. You should change the variable ***remoteSyncDir*** to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
 
+To test cleanup of trash.  This was tested with google drive.  DropBox does not work.
+
     rclone cleanup gdmedia:
 
 To copy a sample sync script
