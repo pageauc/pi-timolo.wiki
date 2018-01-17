@@ -117,9 +117,11 @@ Use menubox.sh RCLONE, EDIT pick menu or nano directly and edit script variable 
                              # so remoteDir Files that do not exist on localDir will be Deleted.
 
 #### Test changes
+Test run the scripts to make sure they run OK before adding as a crontab entry.
 
-./rclone-mo-copy.sh
-This should copy only the differences and skip over anything that is already existing. Then change cron to run the new rclone batch file.
+    ./rclone-mo-copy.sh
+
+This script should copy only the differences and skip over anything that is already existing. 
 
 #### Use menubox.sh to customize sync script Files
 You can also use menubox.sh to select and edit an existing rclone- sync script and use
