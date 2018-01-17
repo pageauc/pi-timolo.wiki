@@ -157,7 +157,7 @@ Example entries to crontab per below. If using nano ***ctrl-x y*** to save chang
 You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
 
 ## How to Install rclone (if Not already installed by pi-timolo-install.sh)
-Rclone is installed with the **pi-timolo-install.sh** script. rclone is installed at ***/usr/bin/rclone***. If for some reason you want to run rclone-install.sh separately use the Quick Install curl script per below.
+Rclone is installed with the **pi-timolo-install.sh** script at ***/usr/bin/rclone***. If for some reason you want to run rclone-install.sh separately use the Quick Install curl script or manual install per below.
 
 ### Quick Install (if not already installed by pi-timolo-install.sh)
 Change to the folder where you want rclone-samples subfolder installed.  This will normally be the ***/home/pi/pi-timolo*** folder but if you can install to another folder if required by changing ***cd*** to folder of your choice.
