@@ -74,19 +74,19 @@ To remote service name gdmedia: and media/motion folder
 
     rclone sync -v /home/pi/pi-timolo/media/motion gdmedia:media/motion
 
-***IMPORTANT :*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
+* ***IMPORTANT:*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
 ## Sample rclone Scripts
 Several sample ***rclone-*** sync scripts are stored in the ***rclone-samples** folder.  These are provided with the filename prefix ***rclone-*** and ***.sh*** extension.  ***menubox.sh*** has the RCLONE menu pick for managing rclone script files. You can Edit, Run or use nano to Save one of these bash script files to another name an/or folder.   
-* ***HINT*** If you select EDIT menu pick for one of the rclone-samples scripts and want to save to another location or filename then open a file WriteOut ***ctrl-O*** then change the directory path and/or filename and save to new location.  If you then use RUN menu pick, the saved script it will be changed executable if required and run.
+* ***HINT:*** If you select EDIT menu pick for one of the rclone-samples scripts and want to save to another location or filename then open a file WriteOut ***ctrl-O*** then change the directory path and/or filename and save to new location.  If you then use RUN menu pick, the saved script it will be changed executable if required and run.
    
-* ***IMPORTANT*** The rclone- sample files in the ***rclone-samples*** folder will be overwritten during an upgrade so it is highly recommended that you copy a sample script to another name and/or folder or into the pi-timolo main folder so changes will not be lost.  
+* ***IMPORTANT:*** The rclone- sample files in the ***rclone-samples*** folder will be overwritten during an upgrade so it is highly recommended that you copy a sample script to another name and/or folder or into the pi-timolo main folder so changes will not be lost.  
 
 Edit variables for your needs. Refer to rclone --help for command parameters. 
 
     rclone --help
 
-* ***IMPORTANT :*** If you are syncing from several RPI's to the same remote storage service. You should change the variable ***remoteSyncDir*** to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
+* ***HINT:*** If you are syncing from several RPI's to the same remote storage service. You should change the variable ***remoteSyncDir*** to be unique for each Raspberry Pi computer syncing to the same remote storage service.  This will avoid sync conflicts.  It is also recommended that you clean remote Trash occasionally per example command below.
 
     rclone cleanup gdmedia:
 
