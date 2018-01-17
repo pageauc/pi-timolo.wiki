@@ -105,7 +105,7 @@ Sync makes the destination folder identical to the source folder. Files that are
     cp rclone-samples/rclone-mo-sync-lockfile.sh ./
     nano rclone-mo-sync-lockfile.sh
 
-Use menubox.sh RCLONE, EDIT pick menu or nano directly and edit script variable ***rcloneParam=***. Change sync to copy or move per comments, then ***ctrl-x y*** to save and exit.  See rclone --help for other possible options
+Use menubox.sh RCLONE, EDIT pick menu or nano directly and edit script variable ***rcloneParam***=. Change sync to copy or move per comments, then ***ctrl-x y*** to save and exit.  See rclone --help for other possible options
 
     lockFileCheck=false             # true= Checks for pi-timolo.sync file. false = No Check (case sensitive)
     rcloneName="gdmedia"            # Name of Remote Storage Service
