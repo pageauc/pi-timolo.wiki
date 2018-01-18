@@ -11,40 +11,46 @@ How to configure, Access and Manage the Local LAN webserver
 
 ## Description
 webserver.py is installed as part of the pi-timolo project and should work with No or minimal effort. I does not allow access to the Internet from the within the webserver root so internet links won't work from webserver.py.
-It is a LAN (local area network) console web server. You can access the web root images or files from another computer on the same LAN via a web browser. ***Note:*** Selecting a folder link on the right side listing will open a new browser in the selected folder.  The original tab will stay open.  There is no backward navigation so close tabs when you are done or switch between browser tabs as desired.
+It is a LAN (local area network) console web server. You can access the web root images or files from another computer on the same LAN via a web browser. 
 
 ## How To Edit Webserver Settings
 To customize webserver.py settings use nano editor or editor of your choice
 
     cd ~/pi-timolo
-    nano ./webserver.py
+    nano ./config.py
 
-Edit the webserver.py script variables per comments
+Edit the config.py web server settings per comments
 
-    # Left iFrame Image Settings
-    image_width = "1024"           # width of images to display in px
-    image_height = "768"           # height of images to display in px
-    image_frame_width = "100%"     # Desired frame width to display images. can be eg percent "80%" or px "1280"
-    image_frame_height = "100%"    # Desired frame height to display images. Scroll bars if image larger (percent or px) 
-    image_max_listing = 0          # 0 = All or Specify Max right side file entries to show (must be > 1)
+    #======================================
+    #       webserver.py Settings
+    #======================================
 
     # Web Server settings
-    web_server_root = "motion"     # webserver root path to webserver image folder
-    web_server_port = 8080         # Web server access port eg http://192.168.1.100:8090
-    web_page_title = "Pi-Timolo Motion Images"     # web page title that browser show (not displayed on web page)
-    web_page_refresh_on = True     # False=Off (never)  Refresh True=On (per seconds below)       
-    web_page_refresh_sec = "180"   # Refresh page time default=180 seconds (three minutes)
-    web_page_blank = True          # Start left image with a blank page until a right menu item is selected
-                                   # Otherwise False displays second list[1] item since first may be in progress
-    web_iframe_width = "80%"       # Left Pane - Sets % of screen width allowed for image frame with rest for right list
-    web_list_height = image_height # Right List - side menu height in px (link selection)
+    # -------------------
+    web_server_port = 8080        # default= 8080 Web server access port eg http://192.168.1.100:8080
+    web_server_root = "media"     # default= "media" webserver root path to webserver image/video sub-folders
+    web_page_title = "Pi-Timolo Media"  # web page title that browser show (not displayed on web page)
+    web_page_refresh_on = False   # False=Off (never)  Refresh True=On (per seconds below)
+    web_page_refresh_sec = "180"  # default= "180" seconds to wait for web page refresh  seconds (three minutes)
+    web_page_blank = True         # True Starts left image with a blank page until a right menu item is selected
+                              # False displays second list[1] item since first may be in progress
 
-    # Settings for right side files list
-    show_by_datetime = True         # True=datetime False=filename
-    sort_descending = True          # reverse sort order (filename or datetime per show_by_date setting
+    # Left iFrame Image Settings
+    # --------------------------
+    web_image_height = "768"       # default= "768" px height of images to display in iframe
+    web_iframe_width_usage = "75%" # Left Pane - Sets % of total screen width allowed for iframe. Rest for right list
+    web_iframe_width = "100%"      # Desired frame width to display images. can be eg percent "80%" or px "1280"
+    web_iframe_height = "100%"     # Desired frame height to display images. Scroll bars if image larger (percent or px)
+
+    # Right Side Files List
+    # ---------------------
+    web_max_list_entries = 0         # 0 = All or Specify Max right side file entries to show (must be > 1)
+    web_list_height = web_image_height  # Right List - side menu height in px (link selection)
+    web_list_by_datetime = True      # True=datetime False=filename
+    web_list_sort_descending = True  # reverse sort order (filename or datetime per web_list_by_datetime setting
 
 You can customize the web server root folder path, sort order, web port number (default 8080), max images to list Etc. per script variable comments.      
-**Note:** The web_server_root can be a relative path from the location of webserver.py (eg motion or motion/cam1) or a full path eg (/home/pi/pi-timolo/motion/cam1)
+**Note:** The web_server_root can be a relative path from the location of webserver.py (eg media/motion or media/timelapse) or a full path eg (/home/pi/pi-timolo/media)  default is "media"
 
 There is a setting to limit the max number of files to show in the right pane listing.  This feature works better if sorted by date descending (default) or by filename if named by number not date.  That way you can browse the last 100 .. 200 or so images Up to 500 works OK as well,  Note with a long list you may want to turn off refresh or set to a longer time period.  Default is 180 seconds (3 minutes).   Also you can setup a second web server by copying the existing webserver.py and sh to another name eg webserver-mo.py and sh.  Change the web_server_root and port number different from the first one.  You can then have two web servers pointing at two locations if you wish.
 
