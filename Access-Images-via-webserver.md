@@ -10,7 +10,7 @@ How to configure, Access and Manage the Local LAN webserver
 * [Optional Download](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#optional-download)
 
 ## Description
-***webserver.py*** is installed as part of the pi-timolo project and should work with No or minimal effort. It does not allow access to the Internet from the within the webserver root so internet links won't work. It is a LAN (local area network) console web server. You can access the web root images or files from another computer on the same LAN via a web browser. 
+***webserver.py*** is installed as part of the pi-timolo project and should work with No or minimal effort. It displays LAN (local area network) only content. You can access the web root folders and/or file content from another computer on the same LAN via a web browser. It does not allow access to the Internet from the within the webserver root so internet links won't work. 
 
 ## How To Edit Webserver Settings
 To customize webserver.py settings use [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) ***SETTINGS*** menu pick
