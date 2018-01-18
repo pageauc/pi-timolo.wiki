@@ -18,6 +18,7 @@
 * [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)  
 * [How To Mount USB External Storage Device](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [How To Mount a Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
+* [How to Manage Free Disk Space](https://github.com/pageauc/pi-timolo/wiki/How-to-Manage-Disk-Space)
 * [Utilities Summary](https://github.com/pageauc/pi-timolo/wiki/Utilities)    
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
   
