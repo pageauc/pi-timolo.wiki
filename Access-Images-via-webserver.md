@@ -83,7 +83,7 @@ Other than a port being blocked (by RPI, Browser, OS firewall, or used by anothe
 
 ## How To Access the webserver
 On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.   
-**Note** - The page defaults to refresh every 180 seconds.  To view an image select an image (or other file type) url on right side panel listing, and it will be displayed in the left side panel.
+To view an image select an image (or other file type) url on right side panel listing, and it will be displayed in the left side panel. If you select a directory the contents of the directory will be displayed.  Large directories may take a while to process.  To navigate to a previous directory select the <=BACK link on the right panel listing.  Note this link will not be displayed if you are in the webserver root.
 
 ## Accessing Other File Types
 Although this was mainly developed to view jpg files, it can be setup as a normal local area network web server to view other file types or download unrecognized file types. If you have an index.html then no right pane is displayed and the index.html takes up the whole page. If you create a folder and put txt, html (no index.html) or other similar files in the folder, then you can create a sub web server.  When you click on the folder the list of files is displayed. html files only seem to work locally, no access to internet. You could use this for looking at txt, html or other types of files besides jpg.  This server does work with javascript, css and most web content that is installed locally.  Enjoy
@@ -98,7 +98,11 @@ Of course if you want more than one webserver.py you can make a copy of webserve
 You can then edit it to set a different socket eg 8081 and folder so you can have two or more web server processes running.  Of course you would have to copy and edit a complementary webserver.sh script to run it as a background process.
 
 ## How to Use webserver.sh
-This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  In a console terminal session execute
+This script will run webserver.py as a background task daemon.  Make sure webserver.py runs properly before running webserver.sh.  Start the webserver from menubox.sh menu pick
+
+    ./menubox.sh
+
+In a console terminal session execute
 
     ./webserver.sh start
 
@@ -120,9 +124,9 @@ You can start webserver.py on boot using the webserver.sh script from an entry i
 
 Then add the following command before the exit 0 command. This will launch the webserver in the background under the pi user (not root). Note the webserver run on boot is optional.
 
-    su pi -c "nohup /home/pi/pi-timolo/webserver.sh start >/dev/null 2>&1 &"
+    su pi -c "nohup /home/pi/pi-timolo/webserver.sh start"
 
-ctrl-x y to save changes    
+***ctrl-x y*** to save changes    
 For Additional Details See Wiki [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)
 
 ## Optional Download
@@ -132,7 +136,8 @@ The webserver utility is automatically installed as part of the [pi-timolo proje
     makedir webserver
     cd webserver
     wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
-    wget -O webserver.sh https://raw.github.com/pageauc/pi-timolo/master/source/webserver.sh  
+    wget -O webserver.sh https://raw.github.com/pageauc/pi-timolo/master/source/webserver.sh 
+    wget -O config.py https://raw.github.com/pageauc/pi-timolo/master/source/config.py 
     chmod +x webserver.py
     chmod +x webserver.sh
 
