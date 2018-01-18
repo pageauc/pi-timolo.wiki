@@ -1,7 +1,7 @@
 ## Introduction
 Disk space management is primarily designed for smaller size SD cards or for video files where file recycling is not used.  Using this disk space management feature will avoid filling the storage device and causing Raspbian system problems due to lack of space.  If you are saving to an external device with a large capacity then you may not want to use this feature.  Also disk space checking will slow down motion tracking and timelapse functions.
 
-## config.py Disk Settings
+## config.py Disk Space Settings
 Disk space management is controlled from the config.py file per the following settings.
 
     spaceTimerHrs = 0           # default= 0  0=off or specify hours frequency to perform free disk space check
