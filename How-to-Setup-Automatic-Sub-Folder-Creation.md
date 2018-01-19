@@ -1,3 +1,8 @@
+Configure settings to auto create subfolders when specific condition is reached.
+* [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-Automatic-Sub-Folder-Creation#introduction)
+* [Automatically Create SubFolders](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-Automatic-Sub-Folder-Creation#automatically-create-subfolders)
+* [Test Changes](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-Automatic-Sub-Folder-Creation#test-changes)
+
 ## Introduction
 [***config.py***](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) has settings for automatically creating subfolders based on time or maximum number of files in a subfolder.  subfolders are created and named by date-time.  This can be very useful when dealing with a long timelapse, motion track or video repeat sequence.
 
