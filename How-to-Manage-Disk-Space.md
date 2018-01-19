@@ -1,3 +1,6 @@
+Manage free disk space when storage is limited.
+* [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Manage-Disk-Space#introduction)
+* [config.py Disk Space Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Manage-Disk-Space#configpy-disk-space-settings)
 ## Introduction
 Disk space management is primarily designed for smaller size SD cards or for video files where file recycling is not used.  Using this disk space management feature will reduce the chance of filling the storage device and causing Raspbian system problems due to lack of space.  If you are saving to an external device with a large capacity then you may not want to use this feature.  Also disk space checking will slow down motion tracking and timelapse functions.
 
