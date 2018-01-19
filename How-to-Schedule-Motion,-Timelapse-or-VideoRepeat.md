@@ -1,3 +1,4 @@
+Delay startup to a specified date and/or time for motion, timelapse or video repeat
 * [Description](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#description)
 * [How To Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-upgrade)
 * [How to Implement](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-implement)
