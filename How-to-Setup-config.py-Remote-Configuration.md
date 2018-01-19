@@ -1,5 +1,4 @@
-How to Remotely Manage Configuration Files and More. Remotely Manage picamera config changes and operation from your favorite rclone storage service. 
-
+Remotely Manage picamera config.py settings and camera operations from your favorite rclone storage service. 
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#introduction)
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#prerequisites)
 * [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables)   
