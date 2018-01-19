@@ -17,6 +17,7 @@
 * [Plugins Usage](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)  
 * [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 * [Mount Network Share](https://github.com/pageauc/pi-timolo/wiki/How-to-Mount-a-Network-Share)
+* [Auto SubFolder Creation](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-Automatic-Sub-Folder-Creation)
 * [Manage Disk Space](https://github.com/pageauc/pi-timolo/wiki/How-to-Manage-Disk-Space)
 * [Utilities Summary](https://github.com/pageauc/pi-timolo/wiki/Utilities)  
 * [GitHub Repo](https://github.com/pageauc/pi-timolo)
