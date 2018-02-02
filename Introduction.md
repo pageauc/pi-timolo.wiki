@@ -95,6 +95,9 @@ highly recommend application links below.  They are relatively easy to install
 and work well. But I still prefer pi-timolo for remote headless camera situations since I can
 upload to my google drive and run timelapse and motion simultaneously. 
 
+### Speed Camera with plugin
+The GitHub [Speed Camera](https://github.com/pageauc/speed-camera) project can be used as a motion tracking security camera. It will run using a webcam under windows, and Unix operating systems as well as Raspberry pi using webcam or picamera module. It is suggested you configure plugins and use secwebcam480.py or secpicam480.py plugin. webserver.py can be used to view files on local LAN. rclone can be configured to upload security images to a remote storage service of your choice so you can view files from an internet connected computer or device using a web browser or device remote service application Eg Google Drive, DropBox, Etc.
+
 ### RPI-Cam-Web-Interface
 The web interface below can sometimes be a little finicky and do not allow
 concurrent motion and time lapse as far as I can tell. for more details see [RPI-Cam-Web-Interface](http://elinux.org/RPi-Cam-Web-Interface)
