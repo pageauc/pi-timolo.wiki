@@ -10,7 +10,7 @@ How to configure, Access and Manage the Local LAN webserver
 * [Optional Download](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#optional-download)
 
 ## Description
-***webserver.py*** is single file python webserver that is installed as part of the pi-timolo project. Little or No configuration is required. If required webserver settings can be customized from the ***config.py*** file. The webserver displays LAN (local area network) only content. You can navigate folder structure and display media files using the right pane listing per the specified web root (default is ***media*** folder). From another computer on the same LAN use a web browser to access the RPI ***ip:port*** Eg 192.168.1.120:8080. Due to security you will not be allow to access Internet URL's so internet links won't work. 
+***webserver.py*** is a single file python webserver that is installed as part of the pi-timolo project. Little or No configuration is required. If required webserver settings can be customized from the ***config.py*** file. The webserver displays LAN (local area network) only content. You can navigate folder structure and display media files using the right pane listing per the specified web root (default is ***media*** folder). From another computer on the same LAN use a web browser to access the RPI ***ip:port*** Eg 192.168.1.120:8080. Due to security you will not be allow to access Internet URL's so internet links won't work. 
 
 ![pi-timolo webserver screen shot](https://github.com/pageauc/pi-timolo/blob/master/webserver.jpg)
 
