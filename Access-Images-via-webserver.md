@@ -12,7 +12,7 @@ How to configure, Access and Manage the Local LAN webserver
 ## Description
 ***webserver.py*** is installed as part of the pi-timolo project and should work with No or minimal effort. It displays LAN (local area network) only content. You can access the web root folders and/or file content from another computer on the same LAN via a web browser. It does not allow access to the Internet from the within the webserver root so internet links won't work. Configuration settings can be customized from the ***config.py*** file
 
-![webserver browser screen shot](https://github.com/pageauc/pi-timolo/webserver.jpg)
+![webserver browser screen shot](https://github.com/pageauc/pi-timolo/master/webserver.jpg)
 
 ## How To Edit Webserver Settings
 To customize webserver.py settings use [menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh) ***SETTINGS*** menu pick
