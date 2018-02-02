@@ -10,7 +10,7 @@ How to configure, Access and Manage the Local LAN webserver
 * [Optional Download](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver#optional-download)
 
 ## Description
-***webserver.py*** is single file python webserver that is installed as part of the pi-timolo project. Little or No configuration is required. If required webserver settings can be customized from the ***config.py*** file. The webserver displays LAN (local area network) only content. You can navigate folders and display media files from the specified web root (default is ***media*** folder). From another computer on the same LAN use a web browser to access the RPI IP:Port Eg 192.168.1.120:8080. Due to security you will not be allow to access Internet URL's so internet links won't work. 
+***webserver.py*** is single file python webserver that is installed as part of the pi-timolo project. Little or No configuration is required. If required webserver settings can be customized from the ***config.py*** file. The webserver displays LAN (local area network) only content. You can navigate folders and display media files from the specified web root (default is ***media*** folder). From another computer on the same LAN use a web browser to access the RPI ***ip:port*** Eg 192.168.1.120:8080. Due to security you will not be allow to access Internet URL's so internet links won't work. 
 
 ![pi-timolo webserver screen shot](https://github.com/pageauc/pi-timolo/blob/master/webserver.jpg)
 
@@ -87,7 +87,7 @@ Other than a port being blocked (by RPI, Browser, OS firewall, or used by anothe
 ***IMPORTANT:*** This will NOT run webserver.py in the background so if the terminal session is closed the webserver will stop.  Use webserver.sh or menubox.sh to run webserver.py as a background daemon.   
 
 ## How To Access the webserver
-On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address you can use the myip.sh script or the raspbian ifconfig command.   
+On another computer on the same network, open a web browser and access the rpi web server by entering the RPI's IP address and port in the URL box of the browser.  Eg. http://192.168.1.123:8080  If you are not sure of your IP address use the raspbian ifconfig command or if webserver.py is run in the foreground with verbose=True the ip:port will be displayed per startup message.   
 To view an image select an image (or other file type) url on right side panel listing, and it will be displayed in the left side panel. If you select a directory the contents of the directory will be displayed.  Large directories may take a while to process.  To navigate to a previous directory select the <=BACK link on the right panel listing.  Note this link will not be displayed if you are in the webserver root.
 
 ## Accessing Other File Types
