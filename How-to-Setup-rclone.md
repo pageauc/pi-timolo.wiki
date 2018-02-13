@@ -153,7 +153,7 @@ Example entries to crontab per below. If using nano ***ctrl-x y*** to save chang
     */6 * * * * su pi -c "/home/pi/pi-timolo/rclone-mo-sync-recent.sh" > /dev/null 2>&1
     */10 * * * * su pi -c "/home/pi/pi-timolo/rclone-mo-sync-lockfile.sh" > /dev/null 2>&1
     0 5 * * MON su pi -c "/home/pi/pi-timolo/rclone-cleanup.sh" > /dev/null 2>&1
-    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh" > /dev/nul 2>&1
+    */10 * * * * su pi -c "/home/pi/pi-timolo/watch-app.sh" > /dev/null 2>&1
 
 * First entry runs ***pi-timolo/rclone-mo-sync-recent.sh*** every six minutes and make the remote folder identical to the source folder.      
 * Second entry runs ***rclone-mo-sync-lockfile.sh*** at 10 minutes.  Checks is pi-timolo.sync file exists indicating files ready to sync.    
