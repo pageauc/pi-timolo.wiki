@@ -86,7 +86,7 @@ Configure a crontab entry to run ***watch-app.sh*** per your schedule needs eg e
 
 Add Entry below to Run ***watch-app.sh*** every 10 minutes as pi user.
 
-    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh  > /dev/nul 2>&1"
+    */10 * * * * su pi -c "/home/pi/pi-timolo/watch-app.sh"  > /dev/nul 2>&1
 
 ctrl-x y to save and exit.
 
