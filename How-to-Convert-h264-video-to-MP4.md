@@ -34,7 +34,7 @@ You can also run from a crontab
     
 Then add a line per sample below to execute convid.sh join once a day at 10pm as pi user
 
-    0 22 * * * su pi -c "/home/pi/pi-timolo/convid.sh join > /dev/null"
+    0 22 * * * su pi -c "/home/pi/pi-timolo/convid.sh join" > /dev/null
 
 It is recommended you test the script before adding a crontab entry.
 
@@ -112,10 +112,10 @@ Add the following line to the bottom of the crontab file to execute convid.sh jo
 
 To run convid.sh join as pi user 
 
-    0 22 * * * su pi -c "/home/pi/pi-timolo/convid.sh join >/dev/null"
+    0 22 * * * su pi -c "/home/pi/pi-timolo/convid.sh join" >/dev/null
     # Optional start sync.sh and makevideo.sh
-    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh > /dev/null"
-    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh > /dev/null"
+    */5 * * * * su pi -c "/home/pi/pi-timolo/sync.sh" > /dev/null
+    0 22 * * * su pi -c "/home/pi/pi-timolo/makevideo.sh" > /dev/null
 
 TIP -  To join two compatible videos (must be same resolution and framerate) use command similar to below
 
