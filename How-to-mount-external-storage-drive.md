@@ -78,9 +78,9 @@ sample fstab entry to mount ext4 formatted drive Modify as required
 
 or sample fstab entry to mount fat32 formatted drive. Modify as required
 
-    /dev/sda1      /home/pi/mnt/hd_usb1   vfat  auto,user,rw,uid=pi,gid=pi   0  0
+    /dev/sda1      /home/pi/mnt/hd_usb1   vfat  nofail,auto,user,rw,uid=pi,gid=pi   0  0
 
-mount the drive and check if it mounts OK. fix any issues.
+mount the drive and check if it mounts OK. fix any issues.  ***nofail*** option will continue booting even if drive is not plugged in
 
     mount  /dev/sda1
     cd ~/mnt/hd_usb1
