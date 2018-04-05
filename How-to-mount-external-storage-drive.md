@@ -77,13 +77,13 @@ Use nano to add a line in fstab file to mount your hard drive. In my case the li
 
     /dev/sda1     /home/pi/mnt/hd_usb1  ext4 nofail,rw,defaults 0  0
 
-### vfat sample fstab entry
-
-    /dev/sda1  /home/pi/mnt/hd_usb1  vfat  nofail,auto,user,rw,uid=pi,gid=pi 0 0
-
 ### ntfs sample fstab entry
 
     /dev/sda1  /home/pi/mnt/hd_usb1  ntfs-3g nofail,uid=1000,gid=1000,umask=007 0 0
+
+### vfat sample fstab entry
+
+    /dev/sda1  /home/pi/mnt/hd_usb1  vfat  nofail,auto,user,rw,uid=pi,gid=pi 0 0
 
 Test mount the drive per below and check if it mounts OK. fix any issues. Reboot to verify drive mounts on boot.  ***nofail*** option will continue booting even if drive is not plugged in.  This avoids problems with boot stopping and requiring manual intervention to fix.
 
