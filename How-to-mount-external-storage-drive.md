@@ -73,15 +73,15 @@ Now create an entry in the /etc/fstab to auto mount your new drive.
 
 Use nano to add a line in fstab file to mount your hard drive. In my case the line below. This will be different if you are using a fat32 formatted drive. Change parameters to suit your situation.  Google if you need more detail.
  
-#### ext4 sample fstab entry
+### ext4 sample fstab entry
 
     /dev/sda1     /home/pi/mnt/hd_usb1  ext4 nofail,rw,defaults 0  0
 
-#### vfat sample fstab entry
+### vfat sample fstab entry
 
     /dev/sda1  /home/pi/mnt/hd_usb1  vfat  nofail,auto,user,rw,uid=pi,gid=pi 0 0
 
-#### ntfs sample fstab entry
+### ntfs sample fstab entry
 
     /dev/sda1  /home/pi/mnt/hd_usb1  ntfs-3g nofail,uid=1000,gid=1000,umask=007 0 0
 
