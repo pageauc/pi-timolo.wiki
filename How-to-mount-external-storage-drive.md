@@ -71,16 +71,21 @@ Now create an entry in the /etc/fstab to auto mount your new drive.
 
     sudo nano /etc/fstab
 
-Use nano to add a line in fstab file to mount your hard drive. In my case the line below. This will be different if you are using a fat32 formatted drive. Google if you need more detail 
-sample fstab entry to mount ext4 formatted drive Modify as required
+Use nano to add a line in fstab file to mount your hard drive. In my case the line below. This will be different if you are using a fat32 formatted drive. Google if you need more detail
+ 
+#### ext4 sample fstab entry
 
-    /dev/sda1     /home/pi/mnt/hd_usb1  ext4 rw,defaults 0  0
+    /dev/sda1     /home/pi/mnt/hd_usb1  ext4 nofail,rw,defaults 0  0
 
-or sample fstab entry to mount fat32 formatted drive. Modify as required
+#### vfat sample fstab entry
 
-    /dev/sda1      /home/pi/mnt/hd_usb1   vfat  nofail,auto,user,rw,uid=pi,gid=pi   0  0
+    /dev/sda1  /home/pi/mnt/hd_usb1  vfat  nofail,auto,user,rw,uid=pi,gid=pi 0 0
 
-mount the drive and check if it mounts OK. fix any issues.  ***nofail*** option will continue booting even if drive is not plugged in
+#### ntfs sample fstab entry
+
+    /dev/sda1  /home/pi/mnt/hd_usb1  ntfs-3g nofail,uid=1000,gid=1000,umask=007 0 0
+
+Test mount the drive per below and check if it mounts OK. fix any issues. Reboot to verify drive mounts on boot.  ***nofail*** option will continue booting even if drive is not plugged in.  This avoids problems with boot stopping and requiring manual intervention to fix.
 
     mount  /dev/sda1
     cd ~/mnt/hd_usb1
