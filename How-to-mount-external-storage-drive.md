@@ -71,7 +71,7 @@ Now create an entry in the /etc/fstab to auto mount your new drive.
 
     sudo nano /etc/fstab
 
-Use nano to add a line in fstab file to mount your hard drive. In my case the line below. This will be different if you are using a fat32 formatted drive. Google if you need more detail
+Use nano to add a line in fstab file to mount your hard drive. In my case the line below. This will be different if you are using a fat32 formatted drive. Change parameters to suit your situation.  Google if you need more detail.
  
 #### ext4 sample fstab entry
 
