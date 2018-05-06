@@ -29,6 +29,7 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 * Night Timelapse and Motion images use low light long exposure
 * [pi-timolo.py](https://github.com/pageauc/pi-timolo/blob/master/source/pi-timolo.py) auto detects day, night and twilight changes without using a clock. This is useful if the RPI reboots without an internet connection or network ntp server.
 * Image date/time and name can be put directly on images. Position and color can be specified. Option to flip color between night and day to allow for better visibility.
+* Allows scheduled start date and/or time feature for timelapse, motion and video repeat modes. 
 * Allows logging of summary data to a file or detailed verbose data when enabled 
 * [Configuration variables](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) are saved in a config.py or video.conf files. This allows pi-timolo.py to be updated without having to redo variable values. This also allows swapping in different saved configurations.
 * Has a number of [plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins) for specialized tasks that can overlay config.py settings and leave config.py unchanged.  There are a variety of plugs for specialized tasks included or you can create your own.
