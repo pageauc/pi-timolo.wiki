@@ -22,7 +22,7 @@ To configure one rclone remote storage service on a raspberry pi computer follow
       rclone config
 
 * Select new, At ***name>*** prompt, Enter your choice of service name eg gdmedia   
-* At ***Storage>*** prompt enter number for google drive   
+* At ***Storage>*** prompt enter appropriate menu number selection for google drive   
 * Follow prompts and accept defaults where appropriate.  
 * At ***Use auto config?*** select n  
 * rclone will display a long url at **link:** prompt.    
