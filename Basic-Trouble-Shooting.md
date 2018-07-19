@@ -41,4 +41,17 @@ You can manually update pip on wheezy per https://pip.pypa.io/en/stable/installi
 
 In order to install python-dateutil using pip on wheezy without it failing due to ssl problem. I was able to update pip to the latest version on my Raspberry Pi running Raspbian Wheezy per commands above. Now pip does the installs OK without ssl failure. If you Rerun pi-timolo install curl script or menubox UPGRADE option the dateutil scheduled start feature will run.
 
+## Fixing Problems with Recent Folders
+If file locations for the symlinks are no longer there due to files being moved or deleted, Then the web browser will have problems displaying the images.
+This has may also happen if you rename a folder or folders. The Easiest way is to delete all the symlinks in the problem folder folder. Deleting symlinks will not delete the actual media image files, just the symlink.  
+
+***Example*** To clear the media/recent/motion folder symlinks
+
+    cd ~/pi-timolo/media/recent/motion
+    rm *
+
+Then restart pi-timolo.py You should see new symlinks getting created. Image files will still be in media/motion sub folders
+
+Note you may need to clear media/recent/motion or timelapse symlink files whenever you are deleting destination files that symlinks point to. This is a check on the web browser since it cannot display a symlink that does not have a destination file to display.
+
 [How to Run menubox.sh](https://github.com/pageauc/pi-timolo/wiki/How-To-Run-menubox.sh)
