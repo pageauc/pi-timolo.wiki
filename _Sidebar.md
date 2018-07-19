@@ -4,7 +4,7 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 * [Customize config.py](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration) 
-* [How to Align Camera for Motion Area](https://github.com/pageauc/pi-timolo/wiki/How-to-Align-Camera-for-Motion-Tracking-Stream-Area)  
+* [Align Camera Motion Area](https://github.com/pageauc/pi-timolo/wiki/How-to-Align-Camera-for-Motion-Tracking-Stream-Area)  
 * [Schedule StartAt](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat)    
 * [Basic Troubleshooting]( https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)
 * [Tuning Variable Settings](https://github.com/pageauc/pi-timolo/wiki/Variable-Tuning)
