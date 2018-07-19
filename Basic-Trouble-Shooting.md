@@ -2,7 +2,9 @@ Some basic trouble shooting steps to confirm correct operation
 
 * [Verify pi-timolo.py Runs Without Issues](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#verify-pi-timolopy-runs-without-issues)
 * [Some Trouble Shooting Suggestions](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#trouble-shooting-suggestions)
-* [python-dateutil pip install fails on Raspbian Wheezy](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#problems-with-python-pip-install-on-wheezy)
+* [python-dateutil pip install fails on Raspbian Wheezy](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#problems-with-python-pip-install-on-wheezy)  
+* [Fixing Problems with Recent Folders](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#fixing-problems-with-recent-folders)
+
 
 ## Verify pi-timolo.py Runs Without Issues
 Check if pi-timolo.py will Run from command prompt with config.py variable
