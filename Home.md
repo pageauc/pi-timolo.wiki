@@ -13,7 +13,7 @@
 * [How To View Files via Webserver](https://github.com/pageauc/pi-timolo/wiki/Access-images-via-webserver) 
 * [How To Make a Timelapse Video](https://github.com/pageauc/pi-timolo/wiki/How-to-Make-a-Timelapse-Video-from-Images)
 * [How To Join or Convert h264 Videos to MP4](https://github.com/pageauc/pi-timolo/wiki/How-to-Convert-h264-video-to-MP4)
-* [How To Run on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
+* [How To Run pi-timolo on Boot](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-pi-timolo-on-Boot)  
 * [How to Setup Rclone Media Sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone)    
 * [How To use watch-app.sh](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration)
 * [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)  
