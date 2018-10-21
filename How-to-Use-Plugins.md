@@ -93,11 +93,11 @@ if you do not need it per the following commands
 ### shopcam - Take a Series of Timelapse Images on Motion Tracking Event
 The shopcam settings below will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a sequence of
-time lapse images with motionQuickTLInterval seconds between images and continue
-for motionQuickTLTimer seconds duration then stop and monitor for another 
+time lapse images with ***motionQuickTLInterval*** seconds between images and continue
+for ***motionQuickTLTimer*** seconds duration then stop and monitor for another 
 motion tracking event.
 
-Once the camera is setup, you do not need to manage it for a each work session timelapse 
+Once the camera is setup, you do not need to manage it for each work session timelapse 
 sequence, since it is only when motion tracking is activated. If work takes longer than 
 motionQuickTLInterval then the next motion will trigger another timelapse sequence per settings.
 Ideal for a timelapse project that spans many days with work happening at different times.
