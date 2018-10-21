@@ -5,7 +5,7 @@
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [How To Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
 * [How To Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
-* [How to Run Your Own Script When Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-Your-Own-Script-after-Motion-Tracking-Activated)
+* [How to Run user_motion_code.py When Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-Your-Own-Script-after-Motion-Tracking-Activated)
 * [How to Align Camera for Motion Tracking Area](https://github.com/pageauc/pi-timolo/wiki/How-to-Align-Camera-for-Motion-Tracking-Stream-Area) 
 * [How to Use Schedule StartAt Settings](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat)
 * [Basic Troubleshooting]( https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting)      
