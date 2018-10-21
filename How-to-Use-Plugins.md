@@ -97,10 +97,11 @@ time lapse images with motionQuickTLInterval seconds between images and continue
 for motionQuickTLTimer seconds duration then stop and monitor for another 
 motion tracking event.
 
-Once the camera is setup you do not have to manage it for a each work session timelapse 
-sequence, since it is only activated when work motion is tracked.  If work takes longer than 
+Once the camera is setup, you do not need to manage it for a each work session timelapse 
+sequence, since it is only when motion tracking is activated. If work takes longer than 
 motionQuickTLInterval then the next motion will trigger another timelapse sequence per settings.
 Ideal for a timelapse project that spans many days with work happening at different times.
+Can also be useful for security monitoring.
 
 ### secfast - Takes Fast Video Stream Image on Motion Tracking Event
 This plugin will monitor camera view using motion tracking.
