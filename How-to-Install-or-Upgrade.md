@@ -106,5 +106,8 @@ If an update was done then reboot and perform a raspberry pi update and upgrade
 
     sudo apt-get update
     sudo apt-get upgrade
+    sudo apt-get dist-upgrade
+
+for more details see https://www.raspberrypi.org/documentation/raspbian/updating.md
 
 
