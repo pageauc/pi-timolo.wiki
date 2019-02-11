@@ -5,6 +5,12 @@ Some basic trouble shooting steps to confirm correct operation
 * [python-dateutil pip install fails on Raspbian Wheezy](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#problems-with-python-pip-install-on-wheezy)  
 * [Fixing symlink Problems with Recent Folders](https://github.com/pageauc/pi-timolo/wiki/Basic-Trouble-Shooting#fixing-problems-with-recent-folders)
 
+## Raspbian Stretch kernel panic and camera freeze
+Raspbian Stretch and pi-timolo.py ver 11.11 and earlier has long exposure low light camera freezing issue due to kernel panic that requires a reboot to gain control of camera back per https://github.com/waveform80/picamera/issues/528 Operation under Raspbian Jessie works fine. pi-timolo.py ver 11.12 has an adhoc fix to resolve issue but requires the latest firmware. If you encounter camera freeze with latest Stretch image then you will need to run command below to update Stretch to latest firmware. Normal backup precautions are advised before doing the firmware update.
+
+    sudo rpi-update 
+
+***Note:*** Raspbian Jessie works fine and does Not encounter freezing issue with long exposure low light operation.
 
 ## Verify pi-timolo.py Runs Without Issues
 Check if pi-timolo.py will Run from command prompt with config.py variable
