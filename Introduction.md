@@ -26,7 +26,8 @@ Here are some motion and time lapse [YouTube Videos](https://www.youtube.com/pla
 
 * Easy Installation using run [pi-timolo-install.sh](https://github.com/pageauc/pi-timolo/blob/master/source/pi-timolo-install.sh) by cutting and pasting a curl command to [install/upgrade of pi-timolo](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) code and dependencies.
 * Can run on single core RPI's including early Raspbian versions like Wheezy. If using the opencv motion tracking mode, a quad core processor will improve performance.
-* Release 12.0 Added Panoramic Image stitching using Pimoroni or Waveshare (or compatible) pantilthat hardware. Image Stitching does not use opencv.
+* Release 12.0 Added Panoramic Image stitching using Pimoroni or Waveshare (or compatible) pantilthat hardware. Image Stitching uses a modifed
+version of [OpenPan](https://github.com/pageauc/OpenPano) that is modified to accept Output file path as the first parameter.
 * pi-timolo.py can run Time lapse, Motion tracking and Pano together or separately plus other video features like video repeat (dashcam mode) and motion quick timelapse.
 * Night Timelapse and Motion images use low light long exposure
 * [pi-timolo.py](https://github.com/pageauc/pi-timolo/blob/master/source/pi-timolo.py) auto detects day, night and twilight changes without using a clock. This is useful if the RPI reboots without an internet connection or network ntp (time) server.
