@@ -31,13 +31,15 @@ To enable pi-timolo plugins perform the following commands From a logged in cons
     cd ~/pi-timolo
     nano config.py
 
-Edit ***pluginEnable =*** variable by setting value to True (default is False).  False means plugin option is disabled.
+Edit ***PLUGIN_ON =*** variable by setting value to True (default is False).  False means plugin option is disabled.
 
-    pluginEnable = True
+    PLUGIN_ON = True        # Default= False True reads customized settings from a custom.py file
 
 Then Edit ***pluginName=***  variable and enter a [valid plugin name](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins#description-of-available-plugins) in quotes. This will point to a plugin file in the pi-timolo/plugins subfolder.  It will be imported and plugin variables will overlay config.py variables. 
 
-    pluginName = "dashcam"
+    PLUGIN_ON = True        # Default= False True reads customized settings from a custom.py file
+    PLUGIN_NAME = "dashcam" # Specify filename in plugins subfolder without .py extension per below
+                            # TLlong, TLshort, secfast, secstill, strmvid, secvid, secQTL, shopcam, dashcam, slowmo
 
 Do Not include .py extension. Press ctrl-x y to save changes and exit nano editor.
 
@@ -94,7 +96,7 @@ if you do not need it per the following commands
 The shopcam settings below will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a sequence of
 time lapse images with ***motionQuickTLInterval*** seconds between images and continue
-for ***motionQuickTLTimer*** seconds duration then stop and monitor for another 
+for ***MOTION_TRACK_MINI_TL_TIMER_SEC*** seconds duration then stop and monitor for another 
 motion tracking event.
 
 Once the camera is setup, you do not need to manage it for each work session timelapse 
