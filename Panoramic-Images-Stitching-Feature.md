@@ -1,6 +1,6 @@
 ## Description
 
-The PANO feature takes multiple overlapping images in different directions using a Pimoroni, Waveshare or compatible Pan Tilt Hat.  Drivers and dependencies are installed during the curl ***pi-timolo-install.sh*** setup.  PANO feature can run in parallel with ***TIMELAPSE_ON*** = ***True*** including ***TIMELAPSE_PANTILT_ON*** and/or any of the Motion Tracking Options eg Still Full Size Still Image ***MOTION_TRACK_ON*** = ***True*** (Other Motion options Set to False) or one of ***MOTION_VIDEO_ON*** or ***MOTION_TRACK_MINI_TL_ON*** or ***MOTION_TRACK_QUICK_PIC_ON***.  See config.py comments for more details.
+The PANO feature takes multiple overlapping images in different directions using a Pimoroni, Waveshare or compatible Pan Tilt Hat.  Drivers and dependencies are installed during the curl ***pi-timolo-install.sh*** setup.  PANO feature can run in parallel with ***TIMELAPSE_ON*** = ***True*** including ***TIMELAPSE_PANTILT_ON*** and/or any of the Motion Tracking Options eg Full Size Still Image ***MOTION_TRACK_ON*** = ***True*** (Other Motion options Set to False) or one of ***MOTION_VIDEO_ON*** or ***MOTION_TRACK_MINI_TL_ON*** or ***MOTION_TRACK_QUICK_PIC_ON***.  See config.py comments for more details.
 
 ## Operation
 To Enable the Pano mode set the config.py variables below
