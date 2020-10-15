@@ -95,13 +95,13 @@ if you do not need it per the following commands
 ### shopcam - Take a Series of Timelapse Images on Motion Tracking Event
 The shopcam settings below will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a sequence of
-time lapse images with ***motionQuickTLInterval*** seconds between images and continue
-for ***MOTION_TRACK_MINI_TL_TIMER_SEC*** seconds duration then stop and monitor for another 
+time lapse images with ***MOTION_TRACK_MINI_TL_TIMER_SEC*** seconds between images and continue
+for ***MOTION_TRACK_MINI_TL_SEQ_SEC*** seconds duration then stop and monitor for another 
 motion tracking event.
 
 Once the camera is setup, you do not need to manage it for each work session timelapse 
 sequence, since it is only when motion tracking is activated. If work takes longer than 
-motionQuickTLInterval then the next motion will trigger another timelapse sequence per settings.
+MOTION_TRACK_MINI_TL_TIMER_SEC then the next motion will trigger another timelapse sequence per settings.
 Ideal for a timelapse project that spans many days with work happening at different times.
 Can also be useful for security monitoring.
 
@@ -118,7 +118,7 @@ of images will be created since image numbering is set to recycle when motionNum
 This configuration is suitable for a remote security camera or a project
 to capture images of faster moving objects.
 
-### secQTL - Security Camera with Quick Timelapse on Motion Track Event
+### secQTL - Security Camera with MOTION_TRACK_QUICK_PIC_ON on Motion Track Event
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a series of 
 quick timelapse images to capture motion in HD images.  This may be
@@ -143,7 +143,7 @@ to capture high quality images of slower moving objects.
 ### strmvid - Take Small Video Suitable for rclone sync
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a short video
-for motionVideoTimer seconds then stop and monitor for the next
+for MOTION_VIDEO_TIMER_SEC seconds then stop and monitor for the next
 motion tracking event. There will be a small delay for the camera to
 changeover from motion tracking to video mode
 
@@ -157,7 +157,7 @@ Add crontab for [***rclone-video.sh***](https://github.com/pageauc/pi-timolo/blo
 ### secvid - Takes a short HD Video on Motion Tracking Event
 This plugin will monitor camera view using motion tracking.
 When motion tracking is triggered, the camera will take a short video
-for motionVideoTimer= seconds then stop and monitor for the next
+for MOTION_VIDEO_TIMER_SEC = seconds then stop and monitor for the next
 motion tracking event. Video quality 
 
 Suitable for capturing video after a motion event
@@ -175,7 +175,7 @@ tracking and tigger a video at a high fps.  640x480 at 90 fps
 This would be suitable for example capturing humming birds or other
 fast moving objects in the camera view.
 
-**NOTE:** Slow Motion can also be done using videoRepeatOn=True (dashcam mode)
+**NOTE:** Slow Motion can also be done using VIDEO_REPEAT_ON = True (dashcam mode)
 but would Not be triggered by motion. It would save a series of
 slow motion videos when manually started.  
 
