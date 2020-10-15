@@ -3,7 +3,7 @@
 The PANO feature takes multiple overlapping images in different directions using a Pimoroni, Waveshare or compatible Pan Tilt Hat.  Drivers and dependencies are installed during the curl ***pi-timolo-install.sh*** setup.  PANO feature can run in parallel with ***TIMELAPSE_ON*** = ***True*** including ***TIMELAPSE_PANTILT_ON*** and/or any of the Motion Tracking Options eg Full Size Still Image ***MOTION_TRACK_ON*** = ***True*** (Other Motion options Set to False) or one of ***MOTION_VIDEO_ON*** or ***MOTION_TRACK_MINI_TL_ON*** or ***MOTION_TRACK_QUICK_PIC_ON***.  See config.py comments for more details.
 
 ## Operation
-Ensure your pan tilt hat has been assembled, installed and tested.  See my [waveshare.pantilthat Repo](https://github.com/pageauc/waveshare.pantilthat) or [Pimoroni instructions](https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat) for details. ***Make sure you Enable I2C and PiCamera per instructions.***
+Ensure your pan tilt hat has been assembled, installed and tested.  See my [waveshare.pantilthat Repo](https://github.com/pageauc/waveshare.pantilthat) or [Pimoroni instructions](https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat) for details. ***Make sure you Enable I2C and PiCamera using ***sudo raspi-config*** per instructions.***
 
 To Enable the pi-timolo pano feature, set the ***config.py*** variables below
 
