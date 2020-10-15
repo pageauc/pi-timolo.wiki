@@ -4,7 +4,7 @@ Delay startup to a specified date and/or time for motion, timelapse or video rep
 * [How to Implement](https://github.com/pageauc/pi-timolo/wiki/How-to-Schedule-Motion,-Timelapse-or-VideoRepeat#how-to-implement)
 
 ## Description
-   ***pi-timolo.py*** release ***10.x*** now has a schedule start feature that delays starting of a Motion Track, Timelapse or Video Repeat sequence.  This allows customizing the start date and or time for a particular camera operations.  Once the sequence is started (start date/time passed) then pi-timolo.py will continue normally.  If a specific ***StartAt*** variable has a date that is in the past then the current date will be substituted and the scheduled time will determine the start operation. If it is also past then particular camera operation will start immediately.
+   ***pi-timolo.py*** release ***10.x*** now has a schedule start feature that delays starting of a Motion Track, Timelapse or Video Repeat sequence.  This allows customizing the start date and or time for a particular camera operations.  Once the sequence is started (start date/time passed) then pi-timolo.py will continue normally.  If a specific ***START_AT*** variable has a date that is in the past then the current date will be substituted and the scheduled time will determine the start operation. If it is also past then particular camera operation will start immediately.
 
 ***IMPORTANT***  The Scheduled Start feature is initialize only on a fresh start of ***pi-timolo.py***  If the Date and Time are passed pi-timolo.py will start normally depending on the settings.  If the date is past but the time is still in the future then today's date, with the future time will be used..
 
@@ -27,7 +27,7 @@ To implement edit ***config.py*** and Add a valid date and/or time to one of the
     nano config.py
 
 Use nano editor to customize one or more of the ***startAt*** variable settings for motion, timelapse or video repeat.    
-***Note*** If variable ***videoRepeatOn*** = ***True*** then it Will ***override*** Motion Track and Timelapse modes.    
+***Note*** If variable ***VIDEO_REPEAT_ON*** = ***True*** then it Will ***override*** Motion Track and Timelapse modes.    
 Also The date and time entries are parsed to most valid date formats.  All unambiguous formats should work OK.  For clarity I use 24 hour clock settings.
 
 ***Valid Examples***
