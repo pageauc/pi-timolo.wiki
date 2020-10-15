@@ -3,7 +3,9 @@
 The PANO feature takes multiple overlapping images in different directions using a Pimoroni, Waveshare or compatible Pan Tilt Hat.  Drivers and dependencies are installed during the curl ***pi-timolo-install.sh*** setup.  PANO feature can run in parallel with ***TIMELAPSE_ON*** = ***True*** including ***TIMELAPSE_PANTILT_ON*** and/or any of the Motion Tracking Options eg Full Size Still Image ***MOTION_TRACK_ON*** = ***True*** (Other Motion options Set to False) or one of ***MOTION_VIDEO_ON*** or ***MOTION_TRACK_MINI_TL_ON*** or ***MOTION_TRACK_QUICK_PIC_ON***.  See config.py comments for more details.
 
 ## Operation
-To Enable the Pano mode set the config.py variables below
+Ensure your pan tilt hat has been assembled, installed and tested.  See my [waveshare.pantilthat Repo](https://github.com/pageauc/waveshare.pantilthat) or [Pimoroni instructions](https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat) for details
+
+To Enable the pi-timolo pano feature, set the ***config.py*** variables below
 
     PANTILT_ON = True           # True= Enable Pan Tilt Hat hardware,  False= Disable for TIMELAPSE_PANTILT_ON and PANO_ON
     PANO_ON = True              # True= Enable panoramic image using pantilt overlapping images
@@ -12,13 +14,21 @@ Depending on the brand of pantilthat eg Pimoroni, Waveshare or Compatible you wi
 
     PANTILT_IS_PIMORONI = True   # True= Use Pimoroni pantilehat, False= Use Waveshare pantilthat
 
-Pimoroni uses its own drivers (part of curl install) while the WaveShare my own custom [pantilthat driver](https://github.com/pageauc/pi-timolo/blob/master/source/pantilthat.py) and 
-[bcm2835](http://www.airspayce.com/mikem/bcm2835) 
-
+Pimoroni uses its own drivers (part of curl install) while the WaveShare my own custom [pantilthat driver](https://github.com/pageauc/pi-timolo/blob/master/source/pantilthat.py) and [bcm2835](http://www.airspayce.com/mikem/bcm2835) (Also part of curl install)
 
 You should review the other PANO options and edit to your needs.
 
-The default ***PANO_CAM_STOPS*** is configured to take three images around the pantilt pan center area 36 degrees apart based on a default 1280 x 720 image resolution.  This provides enough overlap (if there is sufficient lighting) to successfully stitch a Panoramic image.  These can be viewed using the pi-timolo webserver under pano, panos.  Scroll across image using the bottom slide bar to see rest of pano image to the right.
+    PANO_IMAGE_PREFIX = 'pano-'  # Prefix for pano images
+    PANO_TIMER_SEC = 300         # Default= 300 5min Duration between taking pano images (Allow enough time for stitching)
+                                 # Adjust timer To avoid multiple stitching operations at once per cpu and cores
+    PANO_NUM_START = 1000        # Default= 1000 Start of image numbering sequence
+    PANO_NUM_MAX   = 20          # Maximum number of pano's to take 0=Continuous.
+    PANO_NUM_RECYCLE = True      # True will Recycle numbering when NUM MAX exceeded
+    PANO_IMAGES_DIR = './media/pano/images'  # Dir for storing pantilt source images
+    PANO_DIR = './media/pano/panos'  # Dir for storing final panoramic images
+    PANO_PROG_PATH = '/usr/local/bin/image-stitching'  # Path to image stitching program config.cfg in pi-timolo dir.
+
+The default ***PANO_CAM_STOPS*** is configured to take three images. These pantilt positions are near the pantilt center area 36 degrees apart based on a default 1280 x 720 image resolution.  This provides enough overlap (if there is sufficient lighting) to successfully stitch a Panoramic image.  Panos can be viewed using the pi-timolo webserver under pano, panos folders.  Use the web page image horizontal scroll bar at bottom om image to see the rest of pano image to the right. 
 
 ***/usr/local/bin/image-stitching*** is a [modified version of OpenPano](https://github.com/pageauc/OpenPano) that I modified to allow for specifying an Output file path as the first parameter. ***/usr/local/bin/image-stitching*** needs a config.cfg file that is located in the main pi-timolo directory.  Do not delete or modify this file. It might be possible to edit some of the config.cfg options but make a backup copy or do a menubox UPGRADE to restore default settings.
 
