@@ -51,7 +51,7 @@ Example below will suppress taking mages during twilight/night conditions based 
 Low Light conditions can be due to Twilight, Night, overcast, interior lighting changes, Etc
 Day/Night lighting transitions can be tuned to avoid over bright or over dark images. Most lighting transitions are handled by the camera automatic settings.  
 
-Once the camera is below the capability of automatic adjustment the thresholds for twilight, dark and black settings use preset variables below. These variables can be used to tweak image brightness and quality. Verbose logging data using a short duration time lapse mode eg 10 seconds should be used to assist with low light variable changes.  The default settings should work OK in most situations and may only need minor adjustments.  These settings are not applicable to video or motionTrackQuickPic modes.
+Once the camera is below the capability of automatic adjustment the thresholds for twilight, dark and black settings use preset variables below. These variables can be used to tweak image brightness and quality. Verbose logging data using a short duration time lapse mode eg 10 seconds should be used to assist with low light variable changes.  The default settings should work OK in most situations and may only need minor adjustments.  These settings are not applicable to video or MOTION_TRACK_QUICK_PIC_ON modes.
 
     NIGHT_TWILIGHT_MODE_ON = True # Default= True Outside Lighting  False= Inside with No Twilight Lighting (reduce over exposures)
     NIGHT_TWILIGHT_THRESHOLD = 90 # Default= 90 dayPixAve where twilight starts (framerate_range shutter)
