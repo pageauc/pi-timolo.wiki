@@ -13,7 +13,7 @@ Disk space management is controlled from the config.py file per the following se
     SPACE_TARGET_EXT = 'jpg'     # Default= 'jpg' File extension to Delete Oldest Files
 
 
-To turn on disk space management set ***spaceTimerHrs*** to number of hours to check disk space. If you just want to check disk space every day set ***SPACE_TIMER_HOURS*** = ***24***.  this will check once a day and delete the oldest ***SPACE_TARGET_EXT*** files in the ***SPACE_MEDIA_DIR*** folder tree until the required ***SPACE_TARGET_MB*** is reached.  Only 25 percent of total files will be deleted in one session.
+To turn on disk space management set ***SPACE_TIMER_HOURS*** to number of hours to check disk space. If you just want to check disk space every day set ***SPACE_TIMER_HOURS*** = ***24***.  this will check once a day and delete the oldest ***SPACE_TARGET_EXT*** files in the ***SPACE_MEDIA_DIR*** folder tree until the required ***SPACE_TARGET_MB*** is reached.  Only 25 percent of total files will be deleted in one session.
 
 If you do not want files deleted you may wish to archive files to a local network share or rclone remote storage name using rclone.
 
