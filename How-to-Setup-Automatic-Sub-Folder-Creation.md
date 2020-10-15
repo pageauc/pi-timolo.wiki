@@ -18,12 +18,14 @@ or edit directly with nano
 
 Select the section(s) (motion track, timelapse or video repeat) you want to have sub folders.  Review the settings  Below is a typical configuration that creates timelapse images based on maximum files in a subfolder. 
 
-    timelapseNumRecycle = False  # default= True Restart Numbering at NumStart  False= Surpress Timelapse at NumMax
-    timelapseNumStart = 100000  # default= 1000 Start of timelapse number sequence
-    timelapseNumMax = 0         # default= 2000 Max number of timelapse images desired. 0=Continuous
-    timelapseExitSec = 0        # default= 0 seconds Surpress Timelapse after specified Seconds  0=Continuous
-    timelapseSubDirMaxFiles = 10000 # 0=off or specify MaxFiles - Creates New dated sub-folder if MaxFiles exceeded
-    timelapseSubDirMaxHours = 0 # 0=off or specify MaxHours - Creates New dated sub-folder if MaxHours exceeded
+    TIMELAPSE_NUM_RECYCLE_ON = False # Default= True Restart Numbering at NumStart  False= Surpress Timelapse at NumMax
+    TIMELAPSE_NUM_START = 100000   # Default= 1000 Start of timelapse number sequence
+    TIMELAPSE_NUM_MAX = 0         # Default= 2000 Max number of timelapse images desired. 0=Continuous
+    TIMELAPSE_EXIT_SEC = 0        # Default= 0 seconds Surpress Timelapse after specified Seconds  0=Continuous
+    TIMELAPSE_MAX_FILES = 0       # Default= 0 off or specify MaxFiles to maintain then oldest are deleted  Default=0 (off)
+    TIMELAPSE_SUBDIR_MAX_FILES = 10000 # Default= 0 off or specify MaxFiles - Creates New dated sub-folder if MaxFiles exceeded
+    TIMELAPSE_SUBDIR_MAX_HOURS = 0 # Default= 0 off or specify MaxHours - Creates New dated sub-folder if MaxHours exceeded
+    TIMELAPSE_PANTILT_ON = False   # True= Move pantilt to next TIMELAPSE_PANTILT_STOPS position for
 
 This will run a continuous timelapse sequence starting at the image number sequence at 100000.  No Exist by max number or elapsed seconds is set.  A new date/time named timelapse subfolder will be created when there are ten thousand files in the folder.  You will need to ensure there is sufficient disk space (external storage drive is recommended)
 
