@@ -38,6 +38,6 @@ To Test changes ensure ***verbose*** = ***True*** in config.py stop and restart 
     ./pi-timolo.sh stop
     ./pi-timolo.py
 
-If everything runs OK and a subfolder is created then you can set ***verbose*** = ***False*** and restart pi-timolo as a background task.  Note you may want to restart the image name number sequences by deleting ***.dat*** files.  When the number of files in a subfolder reaches the timelapseSubDirMaxFiles setting then a new date/time stamped subfolder will be created.  You may restart pi-timolo.py at any time without affecting the current subfolder since it will continue to be used until the trigger condition is reached (max files or max seconds).
+If everything runs OK and a subfolder is created then you can set ***VERBOSE_ON*** = ***False*** and restart pi-timolo as a background task.  Note you may want to restart the image name number sequences by deleting ***data/*.dat*** files.  When the number of files in a subfolder reaches the ***TIMELAPSE_SUBDIR_MAX_FILES*** setting then a new date/time stamped subfolder will be created.  You may restart pi-timolo.py at any time without affecting the current subfolder since it will continue to be used until the trigger condition is reached (max files or max seconds).
 
 
