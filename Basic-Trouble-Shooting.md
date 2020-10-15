@@ -15,7 +15,7 @@ Raspbian Stretch and pi-timolo.py ver 11.11 and earlier has long exposure low li
 ## Verify pi-timolo.py Runs Without Issues
 Check if pi-timolo.py will Run from command prompt with config.py variable
    
-    verbose = True    
+    VERBOSE_ON = True    
 
 From a logged in Putty SSH (secure shell) or desktop terminal session run the following commands 
 
