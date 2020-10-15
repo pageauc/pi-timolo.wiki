@@ -3,7 +3,7 @@
 The PANO feature takes multiple overlapping images in different directions using a Pimoroni, Waveshare or compatible Pan Tilt Hat.  Drivers and dependencies are installed during the curl ***pi-timolo-install.sh*** setup.  PANO feature can run in parallel with ***TIMELAPSE_ON*** = ***True*** including ***TIMELAPSE_PANTILT_ON*** and/or any of the Motion Tracking Options eg Full Size Still Image ***MOTION_TRACK_ON*** = ***True*** (Other Motion options Set to False) or one of ***MOTION_VIDEO_ON*** or ***MOTION_TRACK_MINI_TL_ON*** or ***MOTION_TRACK_QUICK_PIC_ON***.  See config.py comments for more details.
 
 ## Operation
-Ensure your pan tilt hat has been assembled, installed and tested.  See my [waveshare.pantilthat Repo](https://github.com/pageauc/waveshare.pantilthat) or [Pimoroni instructions](https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat) for details.
+Ensure your pan tilt hat has been assembled, installed and tested.  See my [waveshare.pantilthat Repo](https://github.com/pageauc/waveshare.pantilthat) or [Pimoroni instructions](https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat) for details. ***Make sure you Enable I2C and PiCamera per instructions.***
 
 To Enable the pi-timolo pano feature, set the ***config.py*** variables below
 
@@ -34,11 +34,11 @@ Note: Stitching will run as a background task.  If you run ./pi-timolo.py with c
 
 ***/usr/local/bin/image-stitching*** is a [modified version of OpenPano](https://github.com/pageauc/OpenPano) that I modified to allow for specifying an Output file path as the first parameter. ***/usr/local/bin/image-stitching*** needs a config.cfg file that is located in the main pi-timolo directory.  Do not delete or modify this file. It might be possible to edit some of the config.cfg options but make a backup copy or do a menubox UPGRADE to restore default settings.
 
-I have tested pano, timelapse and motion tracking simultaneously on a single core RPI.  It takes several minutes to stitch three images so I had to set the PANO_TIMER_SEC longer than 180 seconds or you would get multiple overlapping image-stitching's operations at the same time.  This brought the single core system to a crawl (ok if you set PANO_TIMER_SEC to a long time.  I like to take a pano once every hour or 3600 seconds.  I advise at least a quad core RPI since stitching will happen in it's own cpu core. 
+A quad core Raspberry pi is recommended with latest Buster OS. RPI4 took seconds to do a stitch. I did test pano, timelapse and motion tracking simultaneously on a single core RPI. It takes several minutes to stitch three images so I had to set the PANO_TIMER_SEC longer than 180 seconds or you would get multiple overlapping image-stitching's operations at the same time.  This brought the single core system to a crawl (ok if you set PANO_TIMER_SEC to a long time.  I like to take a pano once every hour or 3600 seconds.  
 
 See pi-timolo [config.py](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) file details per variable comments.
 
-NOTE: If you change the image resolution you may have to adjust the ***PANO_CAM_STOPS*** to ensure images are overlapping enough.  You can increase the number of stops but make sure ***PANO_TIMER_SEC***  
+***NOTE:*** If you change the image resolution you may have to adjust the ***PANO_CAM_STOPS*** to ensure images are overlapping enough.  You can increase the number of stops but make sure ***PANO_TIMER_SEC***  
 
 Successful stitching requires good lighting so it is advised to run only during the day.  I may add a PANO_NO_NIGHT option (Let Me Know) 
 
