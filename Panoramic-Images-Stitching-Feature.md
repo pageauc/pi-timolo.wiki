@@ -8,7 +8,7 @@ To Enable the Pano mode set the config.py variables below
     PANTILT_ON = True           # True= Enable Pan Tilt Hat hardware,  False= Disable for TIMELAPSE_PANTILT_ON and PANO_ON
     PANO_ON = True              # True= Enable panoramic image using pantilt overlapping images
 
-Depending on the type of pantilthat Pimoroni, Waveshare or Compatible you will need to set 
+Depending on the type of pantilthat Pimoroni, Waveshare or Compatible you will need to set the variable below accordingly.
 
     PANTILT_IS_PIMORONI = True   # True= Use Pimoroni pantilehat, False= Use Waveshare pantilthat
 
