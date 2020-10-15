@@ -14,7 +14,7 @@ Depending on the brand of pantilthat eg Pimoroni, Waveshare (or compatible), you
 
     PANTILT_IS_PIMORONI = True   # True= Use Pimoroni pantilehat, False= Use Waveshare pantilthat
 
-Pimoroni uses its own drivers (part of curl install) while the WaveShare my own custom [pantilthat driver](https://github.com/pageauc/pi-timolo/blob/master/source/pantilthat.py) and [bcm2835](http://www.airspayce.com/mikem/bcm2835) (Also part of curl install)
+Pimoroni uses its own drivers (part of curl install). WaveShare uses a modified [Waveshare pantilthat driver](https://github.com/pageauc/pi-timolo/blob/master/source/pantilthat.py) and [bcm2835](http://www.airspayce.com/mikem/bcm2835) (Also part of curl install)
 
 You should review the other PANO options and edit to your needs.
 
