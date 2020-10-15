@@ -32,19 +32,19 @@ Also The date and time entries are parsed to most valid date formats.  All unamb
 
 ***Valid Examples***
 
-    motionStartAt = "13-jan-2018 08:00:00"  # starts on specified day and time.  if day past then day reset to today
+    MOTION_START_AT = "13-jan-2018 08:00:00"  # starts on specified day and time.  if day past then day reset to today
 
-    motionStartAt = "12-January-2018"    # starts at 00:00:00 on specified day
+    MOTION_START_AT = "12-January-2018"    # starts at 00:00:00 on specified day
 
-    timelapseStartAt = "06:21:00"     # If time is not past starts at specified time when pi-timolo.py is started.
+    TIMELAPSE_START_AT = "06:21:00"     # If time is not past starts at specified time when pi-timolo.py is started.
 
 ***Error Handling*** Examples of How Invalid entries are handled
 
-    videoStartAt = "13-xxx-2018 20:00"  # Invalid day. Today date used with valid time entry.
+    VIDEO_START_AT = "13-xxx-2018 20:00"  # Invalid day. Today date used with valid time entry.
 
-    timelapseStartAt = "12-xxx-2018"  # Invalid day.  Today date and current time will be used.
+    TIMELAPSE_START_AT = "12-xxx-2018"  # Invalid day.  Today date and current time will be used.
 
-    motionStartAt = "13-xxx-2018 99:21"  # Invalid day and time. Error message displayed and datetime(now) used
+    MOTION_START_AT = "13-xxx-2018 99:21"  # Invalid day and time. Error message displayed and datetime(now) used
 
 
 
