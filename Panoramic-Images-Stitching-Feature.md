@@ -45,6 +45,7 @@ See pi-timolo [config.py](https://github.com/pageauc/pi-timolo/blob/master/sourc
 Successful stitching requires good lighting so it is advised to run only during the day. The ***PANO_DAYONLY_ON*** option defaults to True so pano images will only work with daytime or equivalent indoor lighting. Set to False per comments to enable day/night operation.  You will find the source images are taken but stitching will fail to generate a pano image if there is not enough lighting to detect stitch image overlap features.
 
 ***Note:*** I have another pano project that uses multiple RPI's to take simultaneous images that are transmitted to a Hub RPI for stitching (Can be one of the Sender RPI's)  For Details see https://github.com/pageauc/panopi
+
 Good Luck  
 
 
