@@ -40,7 +40,7 @@ A quad core Raspberry pi is recommended with latest Buster OS. RPI4 took seconds
 
 See pi-timolo [config.py](https://github.com/pageauc/pi-timolo/blob/master/source/config.py) file details per variable comments.
 
-***NOTE:*** If you change the image resolution you may have to adjust the ***PANO_CAM_STOPS*** to ensure images are overlapping enough.  You can increase the number of stops but make sure ***PANO_TIMER_SEC***  
+***NOTE:*** If you change the image resolution you may have to adjust the ***PANO_CAM_STOPS*** to ensure images are overlapping enough.  You can increase the number of stops but make sure ***PANO_TIMER_SEC*** is long enough to avoid multiple parallel stitching tasks.  Use htop to view the Raspberry Pi active processes, cpu usage, memory, Etc. 
 
 Successful stitching requires good lighting so it is advised to run only during the day.  I may add a PANO_NO_NIGHT option (Let Me Know) 
 
