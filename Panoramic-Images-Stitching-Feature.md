@@ -32,7 +32,9 @@ The default ***PANO_CAM_STOPS*** is configured to take three images. These panti
 
 Note: Stitching will run as a background task.  If you run ./pi-timolo.py with config.py VERBOSE_ON = True you will see the image-stitching progress messages interleaved with the pi-timolo logging messages.  This is normal.  You can run htop from another terminal to view cpu usage.
 
-***/usr/local/bin/image-stitching*** is a [modified version of OpenPano](https://github.com/pageauc/OpenPano) that I modified to allow for specifying an Output file path as the first parameter. ***/usr/local/bin/image-stitching*** needs a config.cfg file that is located in the main pi-timolo directory.  Do not delete or modify this file. It might be possible to edit some of the config.cfg options but make a backup copy or do a menubox UPGRADE to restore default settings.
+***/usr/local/bin/image-stitching*** is a [modified version of OpenPano](https://github.com/pageauc/OpenPano) that I modified to allow for specifying an Output file path as the first parameter. ***/usr/local/bin/image-stitching*** needs a config.cfg file that is located in the main pi-timolo directory.  
+
+***IMPORTANT:*** Do not delete or modify ***config.cfg** file. It might be possible to edit some of the ***config.cfg*** options but make a backup copy first, or do a menubox.sh UPGRADE to restore default settings.
 
 A quad core Raspberry pi is recommended with latest Buster OS. RPI4 took seconds to do a stitch. I did test pano, timelapse and motion tracking simultaneously on a single core RPI. It takes several minutes to stitch three images so I had to set the PANO_TIMER_SEC longer than 180 seconds or you would get multiple overlapping image-stitching's operations at the same time.  This brought the single core system to a crawl (ok if you set PANO_TIMER_SEC to a long time.  I like to take a pano once every hour or 3600 seconds.  
 
