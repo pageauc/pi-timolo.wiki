@@ -24,9 +24,12 @@ You should review the other PANO options and edit to your needs.
     PANO_NUM_START = 1000        # Default= 1000 Start of image numbering sequence
     PANO_NUM_MAX   = 20          # Maximum number of pano's to take 0=Continuous.
     PANO_NUM_RECYCLE = True      # True will Recycle numbering when NUM MAX exceeded
+    PANO_DAYONLY_ON = True       # Default= True Take Pano only during day.  False= Day and Night
     PANO_IMAGES_DIR = './media/pano/images'  # Dir for storing pantilt source images
     PANO_DIR = './media/pano/panos'  # Dir for storing final panoramic images
     PANO_PROG_PATH = '/usr/local/bin/image-stitching'  # Path to image stitching program config.cfg in pi-timolo dir.
+
+Alternatively you can us the pano plugin to set the various variables for a pano only settings.  See [How to Use Plugins](https://github.com/pageauc/pi-timolo/wiki/How-to-Use-Plugins)
 
 The default ***PANO_CAM_STOPS*** is configured to take three images. These pantilt positions are near the pantilt center area 36 degrees apart based on a default 1280 x 720 image resolution.  This provides enough overlap (if there is sufficient lighting) to successfully stitch a Panoramic image.  Panos can be viewed using the pi-timolo webserver under ***pano/panos*** folder.  Use the web page image horizontal scroll bar at bottom of image to see the rest of pano image to the right. Source pano images are store in ***pano/images*** folder (within webserver directory structure)
 
