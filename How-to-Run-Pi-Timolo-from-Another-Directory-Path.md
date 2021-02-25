@@ -24,10 +24,9 @@ mount disk per
     cd ~   
     sudo mount /dev/sda1 mnt
 
-Verify that disk is mounted and link was created
+Verify that disk is mounted
 
     cd ~
-    ls -al
     ls -al mnt
 
 ## Install pi-timolo normally
@@ -41,7 +40,7 @@ Move the ~/pi-timolo folder to the mounted disk per example below
 
     cd ~   
     mv -r pi-timolo mmt
-    ls /mnt/pi-timolo   # you should see pi-timolo files
+    ls -al /mnt/pi-timolo   # you should see pi-timolo files
 
 ##  Create a symbolic link to the mount directory location per example
 
@@ -49,7 +48,7 @@ Move the ~/pi-timolo folder to the mounted disk per example below
     ln -s /home/pi/mnt/pi-timolo pi-timolo
     ls -al   # verify symbolic link was created.
 
-pi-timolo will now run from the mounted hard drive.
+pi-timolo will now run from the mounted hard drive per.
 
     cd ~/mnt/pi-timolo    
     ./menubox.sh  
@@ -58,5 +57,5 @@ or
     cd ~/pi-timolo    
     ./menubox.sh  
 
-You can now run a pi-timolo upgrade and the files will be updated on the mounted hard drive.
+You can now run a pi-timolo menubox.sh UPGRADE and the files will be updated on the mounted hard drive.
        
