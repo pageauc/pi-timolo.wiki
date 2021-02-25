@@ -8,7 +8,7 @@ to run pi-timolo from a mounted hard drive.  This will be an example of the step
 
 * Create a mount point and mount hard drive
 
-    cd ~
+    cd ~   
     mkdir mnt
    
     sudo nano /etc/fstab
@@ -18,7 +18,8 @@ Add the drive mounting instructions appropriate for the drive file system.  Belo
     /dev/sda1 /home/pi/mnt ext4 defaults,noatime,nofail 0 0
 
 mount disk per
-    cd ~
+
+    cd ~   
     sudo mount /dev/sda1 mnt
 
 Verify that disk is mounted eg ls -al mnt
@@ -29,7 +30,7 @@ Verify that disk is mounted eg ls -al mnt
 * Once installed check to make sure pi-timolo runs OK.  See wiki for details
 * Move the ~/pi-timolo folder to the mounted disk
 
-    cd ~
+    cd ~   
     mv -r pi-timolo mmt
     ls /mnt/pi-timolo   # you should see pi-timolo files
 
