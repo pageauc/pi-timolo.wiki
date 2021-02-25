@@ -24,7 +24,10 @@ mount disk per
     cd ~   
     sudo mount /dev/sda1 mnt
 
-Verify that disk is mounted eg ls -al mnt
+Verify that disk is mounted and link was created
+
+    cd ~
+    ls -al mnt
 
 ## Install pi-timolo normally
 
