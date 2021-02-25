@@ -41,12 +41,12 @@ Verify that disk is mounted eg ls -al mnt
 
 * pi-timolo will now run from the mounted hard drive.
 
-    cd ~/mnt/pi-timolo
-    ./menubox.sh
+    cd ~/mnt/pi-timolo    
+    ./menubox.sh  
 
 or
-    cd ~/pi-timolo
-    ./menubox.sh
+    cd ~/pi-timolo    
+    ./menubox.sh  
 
 You can now run a pi-timolo upgrade and the files will be updated on the mounted hard drive.
        
