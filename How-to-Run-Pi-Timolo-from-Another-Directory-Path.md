@@ -1,7 +1,9 @@
 ## How to Run Pi-Timolo from Another Directory Path
 
-There may be time you want to run pi-timolo from another directory such as a drive mount point.  I often want
-to run pi-timolo from a mounted hard drive.  This will be an example of the steps.
+There may be times when you want to run pi-timolo from another directory such as a drive mount point.  I often want
+to run pi-timolo from a mounted hard drive and have the upgrade work properly.  This will be an example of the steps for
+mounting an ext4 usb drive and moving pi-timolo to the drive mount point.  This is sample code and you most likely
+will need to make changes to suit your situation.
 
 ### Mount usb disk
 * Insert a usb disk drive.  Normally this will be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
