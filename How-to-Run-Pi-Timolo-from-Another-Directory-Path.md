@@ -9,7 +9,7 @@ to run pi-timolo from a mounted hard drive.  This will be an example of the step
 * Create a mount point and mount hard drive
 
     cd ~   
-    mkdir mnt
+    mkdir mnt   
    
     sudo nano /etc/fstab
     
