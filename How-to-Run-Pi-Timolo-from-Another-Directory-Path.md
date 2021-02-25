@@ -26,9 +26,12 @@ Verify that disk is mounted eg ls -al mnt
 
 ## Install pi-timolo normally
 
-* Run the pi-timolo github curl script. By default this will install to ~/pi-timolo folder
+* Run the pi-timolo github curl script. By default this will install to ~/pi-timolo folder    
+
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash 
+
 * Once installed check to make sure pi-timolo runs OK.  See wiki for details
-* Move the ~/pi-timolo folder to the mounted disk
+* Move the ~/pi-timolo folder to the mounted disk per example below
 
     cd ~   
     mv -r pi-timolo mmt
@@ -51,6 +54,3 @@ or
 
 You can now run a pi-timolo upgrade and the files will be updated on the mounted hard drive.
        
-
-
-5
