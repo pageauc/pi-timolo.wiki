@@ -27,6 +27,7 @@ mount disk per
 Verify that disk is mounted and link was created
 
     cd ~
+    ls -al
     ls -al mnt
 
 ## Install pi-timolo normally
