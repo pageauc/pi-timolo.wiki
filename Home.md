@@ -4,6 +4,7 @@
 * [Introduction](https://github.com/pageauc/pi-timolo/wiki/Introduction)    
 * [Prerequisites](https://github.com/pageauc/pi-timolo/wiki/Prerequisites)  
 * [How To Install or Upgrade](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade)
+* [How to Run pi-timolo from a drive mnt](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-Pi-Timolo-from-Another-Directory-Path)  
 * [How To Customize Configuration Settings](https://github.com/pageauc/pi-timolo/wiki/Customize-Configuration)
 * [How to Take Panoramic Images](https://github.com/pageauc/pi-timolo/wiki/Panoramic-Images-Stitching-Feature)   
 * [How to Run user_motion_code.py When Motion Tracking Triggered](https://github.com/pageauc/pi-timolo/wiki/How-to-Run-Your-Own-Script-after-Motion-Tracking-Activated)
