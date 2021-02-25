@@ -6,7 +6,7 @@ mounting an ext4 usb drive and moving pi-timolo to the drive mount point.  This 
 will need to make changes to suit your situation.
 
 ### Mount usb disk
-* Insert a usb disk drive.  Normally this will be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+* Insert a usb disk drive.  The first hard drive will normally be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 
 * Create a mount point and mount hard drive
 
