@@ -4,8 +4,9 @@ There may be time you want to run pi-timolo from another directory such as a dri
 to run pi-timolo from a mounted hard drive.  This will be an example of the steps.
 
 ### Mount usb disk
-1 Insert a usb disk drive.  Normally this will be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
-2 Create a mount point and mount hard drive
+* Insert a usb disk drive.  Normally this will be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
+
+* Create a mount point and mount hard drive
 
     cd ~
     mkdir mnt
@@ -24,24 +25,24 @@ Verify that disk is mounted eg ls -al mnt
 
 ## Install pi-timolo normally
 
-1 Run the pi-timolo github curl script. By default this will install to ~/pi-timolo folder
-2 Once installed check to make sure pi-timolo runs OK.  See wiki for details
-3 Move the ~/pi-timolo folder to the mounted disk
+* Run the pi-timolo github curl script. By default this will install to ~/pi-timolo folder
+* Once installed check to make sure pi-timolo runs OK.  See wiki for details
+* Move the ~/pi-timolo folder to the mounted disk
 
     cd ~
     mv -r pi-timolo mmt
     ls /mnt/pi-timolo   # you should see pi-timolo files
 
-4  Create a symbolic link to the mount directory location per example
+##  Create a symbolic link to the mount directory location per example
 
     cd ~
     ln -s /home/pi/mnt/pi-timolo pi-timolo
     ls -al   # verify symbolic link was created.
 
-5 pi-timolo will now run from the mounted hard drive.
+* pi-timolo will now run from the mounted hard drive.
 
-   cd ~/mnt/pi-timolo
-   ./menubox.sh
+    cd ~/mnt/pi-timolo
+    ./menubox.sh
 
 or
     cd ~/pi-timolo
