@@ -5,6 +5,15 @@ to run pi-timolo from a mounted hard drive and have the upgrade work properly.  
 mounting an ext4 usb drive and moving pi-timolo to the drive mount point.  This is sample code and you most likely
 will need to make changes to suit your situation.
 
+
+## Install pi-timolo normally
+
+Run the pi-timolo github curl script. By default this will install to ~/pi-timolo folder    
+
+    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash 
+
+Once installed check to make sure pi-timolo runs OK.  See wiki for details
+
 ### Mount usb disk drive (Optional)
 Insert a usb disk drive.  The first hard drive will normally be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 
@@ -29,20 +38,13 @@ Verify that disk is mounted
     cd ~
     ls -al mnt
 
-## Install pi-timolo normally
-
-Run the pi-timolo github curl script. By default this will install to ~/pi-timolo folder    
-
-    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash 
-
-Once installed check to make sure pi-timolo runs OK.  See wiki for details
-Move the ~/pi-timolo folder to the mounted disk per example below
+## Move the ~/pi-timolo folder new directory path
 
     cd ~   
     mv -r pi-timolo mmt
     ls -al /mnt/pi-timolo   # you should see pi-timolo files
 
-##  Create a symbolic link to the mount directory location per example
+##  Create a symbolic link to the new mount directory path
 
     cd ~
     ln -s /home/pi/mnt/pi-timolo pi-timolo
