@@ -12,7 +12,7 @@ Run the pi-timolo github curl script. By default this will install to ~/pi-timol
 
     curl -L https://raw.github.com/pageauc/pi-timolo/master/source/pi-timolo-install.sh | bash 
 
-Once installed check to make sure pi-timolo runs OK.  See wiki for details
+Once installed check to make sure pi-timolo runs OK.  [See wiki for details](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#test-run-pi-timolo)
 
 ### Mount usb disk drive (Optional)
 Insert a usb disk drive.  The first hard drive will normally be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
