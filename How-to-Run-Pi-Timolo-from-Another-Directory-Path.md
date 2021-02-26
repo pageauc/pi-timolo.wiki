@@ -5,7 +5,7 @@ to run pi-timolo from a mounted hard drive and have the upgrade work properly.  
 mounting an ext4 usb drive and moving pi-timolo to the drive mount point.  This is sample code and you most likely
 will need to make changes to suit your situation.
 
-### Mount usb disk
+### Mount usb disk drive (Optional)
 Insert a usb disk drive.  The first hard drive will normally be /dev/sda1.  For details See Wiki [Mount USB Storage](https://github.com/pageauc/pi-timolo/wiki/How-to-mount-external-storage-drive)
 
 Create a mount point and mount hard drive   
