@@ -38,7 +38,7 @@ Verify that disk is mounted
     cd ~
     ls -al mnt
 
-## Move the ~/pi-timolo folder new directory path
+## Move ~/pi-timolo folder to new directory path
 
     cd ~   
     mv -r pi-timolo mmt
