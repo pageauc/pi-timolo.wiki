@@ -13,7 +13,7 @@ Mount switch and Connect each wire per below.
 * Connect control wire from one switch terminal to RPI GPIO control pin 5   (default)  
 * Connect ground wire from second switch terminal to RPI GPIO ground pin 6 (default)  
 or 
-set gpio_pin variable below to desired control pin
+set gpio_pin variable below to desired control pin and connect control wire as appropriate
 
 Note: If desired set button_hold_sec variable below to number of seconds to
 hold down momentary switch before action taken
