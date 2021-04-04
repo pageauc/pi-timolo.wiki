@@ -15,8 +15,8 @@ Mount switch and Connect each wire per below.
 or 
 set gpio_pin variable below to desired control pin and connect control wire as appropriate
 
-Note: If desired set button_hold_sec variable below to number of seconds to
-hold down momentary switch before action taken
+***Note:*** If desired set button_hold_sec variable by editing shutdown.py and change button_hold_sec variable
+to desired number of seconds required to hold down momentary switch before RPI halt action is taken.    
 default is 2 seconds.  0=No delay
 
 ### Software Install
