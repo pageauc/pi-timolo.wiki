@@ -13,7 +13,7 @@ Mount switch and Connect each wire per below.
 * Connect control wire from one switch terminal to RPI GPIO control pin 5   (default)  
 * Connect ground wire from second switch terminal to RPI GPIO ground pin 6 (default)  
 or 
-set gpio_pin variable below to desired control pin and connect control wire as appropriate
+set gpio_pin variable by editing shutdown.py and setting gpio_pin = variable to desired control pin, then connect control wire as appropriate
 
 ***Note:*** If desired set button_hold_sec variable by editing shutdown.py and changing button_hold_sec = variable
 to desired number of seconds required to hold down momentary switch before RPI halt action is taken.    
