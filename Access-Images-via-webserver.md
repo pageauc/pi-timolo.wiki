@@ -138,7 +138,7 @@ For Additional Details See Wiki [How To Run on Boot](https://github.com/pageauc/
 The webserver utility is automatically installed as part of the [pi-timolo project](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade) but if you wish to download only webserver, then the following commands from logged in SSH or Desktop terminal session will copy and setup the files.  You can modify the folder name or change to an existing folder if you wish.
 
     cd ~
-    makedir webserver
+    mkdir webserver
     cd webserver
     wget -O webserver.py https://raw.github.com/pageauc/pi-timolo/master/source/webserver.py
     wget -O webserver.sh https://raw.github.com/pageauc/pi-timolo/master/source/webserver.sh 
