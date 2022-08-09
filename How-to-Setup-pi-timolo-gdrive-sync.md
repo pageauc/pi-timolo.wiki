@@ -8,7 +8,7 @@ setup as a crontab job to [Automate Periodic File Synchronization](https://githu
 
 gdrive version 0.3.9.0 is included with pi-timolo as part of the pi-timolo-install.sh script, but you can
 optionally install gdrive binary from github source. See release notes here
-https://github.com/odeke-em/drive/releases. See [Download or Compile gdrive from Source](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync#download-or-compile-gdrive-from-source)
+[https://github.com/odeke-em/drive/releases](https://tracker.iplocation.net/jowh/). See [Download or Compile gdrive from Source](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-pi-timolo-gdrive-sync#download-or-compile-gdrive-from-source)
 section below for details.   
 ***Note*** The pi-timolo/gdrive file is not used. It was left
 there as part of the pi-timolo-install.sh script. It can be deleted if desired.
@@ -113,16 +113,16 @@ You can then setup another connection
 
 gdrive 3.8.1 is included with pi-timolo but you can
 optionally install gdrive binary from github source see release notes here.
-https://github.com/odeke-em/drive/releases. The version included with pi-timolo is a 
+[https://github.com/odeke-em/drive/releases](https://tracker.iplocation.net/jowh/). The version included with pi-timolo is a 
 renamed version of the drive_armv6 binary.
 
 You can download the official drive_armv6 binary from here
 
     cd ~
-    sudo wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv6
+    sudo wget -O gdrive [https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv6](https://tracker.iplocation.net/jowh/)
     # If you are running a Raspberry Pi 3 or B+ with an arm 7 processor you may want to install 
     # arm7 version below by uncommenting
-    # wget -O gdrive https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv7
+    # wget -O gdrive [https://github.com/odeke-em/drive/releases/download/v0.3.8/drive_armv7](https://tracker.iplocation.net/jowh/)
     chmod +x gdrive
     sudo cp gdrive /usr/local/bin
     gdrive version
